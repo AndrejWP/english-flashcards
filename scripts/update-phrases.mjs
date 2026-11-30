@@ -40,7 +40,7 @@ export function extractPhrases(response, query) {
   const cards = [];
   for (const row of rows) {
     const english = row.text?.trim();
-    if (!english || english.length > 100 || !allowedSentence.test(english) || excluded.test(english)
+    if (!english || english.length > 100 || english.split(/\s+/).length > 11 || !allowedSentence.test(english) || excluded.test(english)
         || !english.toLowerCase().includes(query) || !/^\d+$/.test(String(row.id))) continue;
     const translation = russianTranslation(row.translations);
     if (!translation) continue;
@@ -53,15 +53,34 @@ export function extractPhrases(response, query) {
   return cards;
 }
 
+async function requestPhrases(search, query) {
+  const response = await fetch(search, { signal: AbortSignal.timeout(14000) });
+  if (!response.ok) {
+    const body = await response.text();
+    const summary = body.startsWith("<") ? "" : body.replace(/\s+/g, " ").slice(0, 250);
+    throw new Error("Tatoeba returned HTTP " + response.status + " " + summary);
+  }
+  return extractPhrases(await response.json(), query);
+}
+
 async function fetchPhrases(query) {
   const search = new URL("https://api.tatoeba.org/v1/sentences");
   search.search = new URLSearchParams({
-    lang: "eng", q: '"' + query + '"', word_count: "4-10",
-    "trans:lang": "rus", "trans:is_direct": "yes", is_native: "yes",
+    lang: "eng", q: '"' + query + '"', "trans:lang": "rus",
   });
-  const response = await fetch(search, { signal: AbortSignal.timeout(14000) });
-  if (!response.ok) throw new Error("Tatoeba returned HTTP " + response.status);
-  return extractPhrases(await response.json(), query);
+  try {
+    const cards = await requestPhrases(search, query);
+    if (cards.length) return cards;
+  } catch (error) {
+    console.warn("Tatoeba v1 · " + error.message);
+  }
+
+  const compatible = new URL("https://tatoeba.org/en/api_v0/search");
+  compatible.search = new URLSearchParams({
+    from: "eng", to: "rus", trans_to: "rus", trans_filter: "limit", trans_link: "direct",
+    query: '"' + query + '"', word_count_min: "4", word_count_max: "10",
+  });
+  return requestPhrases(compatible, query);
 }
 
 async function update() {
