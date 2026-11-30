@@ -1,0 +1,25 @@
+name: Cloud sync check
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/cloud-sync.yml"
+      - "tests/cloud-sync.mjs"
+      - "firebase-config.js"
+      - "firestore.rules"
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node tests/cloud-sync.mjs

@@ -175,6 +175,8 @@ function activate(account, demo = false) {
 
   if (!account && !demo) {
     session = null;
+    get("password").value = "";
+    setAuthMode(false);
     render();
     return;
   }
@@ -381,8 +383,8 @@ get("sign-out").addEventListener("click", async () => {
     showStatus("sync-status", "Не удалось выйти. Попробуй ещё раз.");
   }
 });
-get("auth-toggle").addEventListener("click", () => {
-  registering = !registering;
+function setAuthMode(create) {
+  registering = create;
   get("nickname-field").hidden = !registering;
   get("nickname").required = registering;
   get("password").autocomplete = registering ? "new-password" : "current-password";
@@ -390,7 +392,9 @@ get("auth-toggle").addEventListener("click", () => {
   get("auth-toggle").textContent = registering ? "Уже есть профиль" : "Создать профиль";
   get("reset-password").hidden = registering;
   showStatus("auth-status", "");
-});
+}
+
+get("auth-toggle").addEventListener("click", () => setAuthMode(!registering));
 authForm.addEventListener("submit", async (event) => {
   event.preventDefault();
   const nickname = get("nickname").value.trim();
