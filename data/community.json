@@ -342,6 +342,348 @@
           "license": "CC BY 2.0 FR"
         }
       ]
+    },
+    {
+      "key": "1126684",
+      "topic": "community",
+      "english": "Help me!",
+      "translation": "Помогите мне!",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 1126684",
+          "url": "https://tatoeba.org/en/sentences/show/1126684",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 2092396",
+          "url": "https://tatoeba.org/en/sentences/show/2092396",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "266065",
+      "topic": "community",
+      "english": "Help me.",
+      "translation": "Помогите мне.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 266065",
+          "url": "https://tatoeba.org/en/sentences/show/266065",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 662822",
+          "url": "https://tatoeba.org/en/sentences/show/662822",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "12803296",
+      "topic": "community",
+      "english": "Help me remember.",
+      "translation": "Помоги мне вспомнить.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 12803296",
+          "url": "https://tatoeba.org/en/sentences/show/12803296",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 12906543",
+          "url": "https://tatoeba.org/en/sentences/show/12906543",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10244548",
+      "topic": "community",
+      "english": "Help me choose.",
+      "translation": "Помогите мне выбрать.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 10244548",
+          "url": "https://tatoeba.org/en/sentences/show/10244548",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10963895",
+          "url": "https://tatoeba.org/en/sentences/show/10963895",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8054479",
+      "topic": "community",
+      "english": "Help me understand.",
+      "translation": "Помоги мне понять.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 8054479",
+          "url": "https://tatoeba.org/en/sentences/show/8054479",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 3632415",
+          "url": "https://tatoeba.org/en/sentences/show/3632415",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11929302",
+      "topic": "community",
+      "english": "Could you smile?",
+      "translation": "Ты не мог бы улыбнуться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 11929302",
+          "url": "https://tatoeba.org/en/sentences/show/11929302",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 13198119",
+          "url": "https://tatoeba.org/en/sentences/show/13198119",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11920786",
+      "topic": "community",
+      "english": "Could you drive?",
+      "translation": "Ты не мог бы сесть за руль?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 11920786",
+          "url": "https://tatoeba.org/en/sentences/show/11920786",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 12513507",
+          "url": "https://tatoeba.org/en/sentences/show/12513507",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6097937",
+      "topic": "community",
+      "english": "Could you repeat?",
+      "translation": "Вы не могли бы повторить?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 6097937",
+          "url": "https://tatoeba.org/en/sentences/show/6097937",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 4327434",
+          "url": "https://tatoeba.org/en/sentences/show/4327434",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2245237",
+      "topic": "community",
+      "english": "Could you explain?",
+      "translation": "Мог бы ты объяснить?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 2245237",
+          "url": "https://tatoeba.org/en/sentences/show/2245237",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 2525520",
+          "url": "https://tatoeba.org/en/sentences/show/2525520",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2185195",
+      "topic": "community",
+      "english": "How could you?",
+      "translation": "Как ты мог?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 2185195",
+          "url": "https://tatoeba.org/en/sentences/show/2185195",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 2576240",
+          "url": "https://tatoeba.org/en/sentences/show/2576240",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1556500",
+      "topic": "community",
+      "english": "Could you help?",
+      "translation": "Ты не мог бы помочь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 1556500",
+          "url": "https://tatoeba.org/en/sentences/show/1556500",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 4447394",
+          "url": "https://tatoeba.org/en/sentences/show/4447394",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1437123",
+      "topic": "community",
+      "english": "The train station is nearby.",
+      "translation": "Вокзал здесь рядом.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 1437123",
+          "url": "https://tatoeba.org/en/sentences/show/1437123",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 709194",
+          "url": "https://tatoeba.org/en/sentences/show/709194",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "638544",
+      "topic": "community",
+      "english": "Where is the train station?",
+      "translation": "Где железнодорожная станция?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 638544",
+          "url": "https://tatoeba.org/en/sentences/show/638544",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 675942",
+          "url": "https://tatoeba.org/en/sentences/show/675942",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13404380",
+      "topic": "community",
+      "english": "Call me from the train station.",
+      "translation": "Позвони мне с вокзала.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 13404380",
+          "url": "https://tatoeba.org/en/sentences/show/13404380",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 8851040",
+          "url": "https://tatoeba.org/en/sentences/show/8851040",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9958170",
+      "topic": "community",
+      "english": "I live near the train station.",
+      "translation": "Я живу рядом со станцией.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 9958170",
+          "url": "https://tatoeba.org/en/sentences/show/9958170",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 9958279",
+          "url": "https://tatoeba.org/en/sentences/show/9958279",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9399029",
+      "topic": "community",
+      "english": "Tom lives near the train station.",
+      "translation": "Том живёт рядом с железнодорожной станцией.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 9399029",
+          "url": "https://tatoeba.org/en/sentences/show/9399029",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 9443260",
+          "url": "https://tatoeba.org/en/sentences/show/9443260",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8889582",
+      "topic": "community",
+      "english": "I ran to the train station.",
+      "translation": "Я побежал на станцию.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 8889582",
+          "url": "https://tatoeba.org/en/sentences/show/8889582",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 8889948",
+          "url": "https://tatoeba.org/en/sentences/show/8889948",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1806390",
+      "topic": "community",
+      "english": "Which way is the train station?",
+      "translation": "В какой стороне находится вокзал?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 1806390",
+          "url": "https://tatoeba.org/en/sentences/show/1806390",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 4997050",
+          "url": "https://tatoeba.org/en/sentences/show/4997050",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
     }
   ]
 }
