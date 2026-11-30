@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owns(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function validCard() {
+      let data = request.resource.data;
+      return data.keys().hasOnly(['english', 'translation', 'example'])
+        && data.english is string && data.english.size() > 0
+        && data.translation is string && data.translation.size() > 0
+        && data.example is string;
+    }
+
+    function validReview() {
+      let data = request.resource.data;
+      return data.keys().hasOnly(['step', 'nextAt', 'rating'])
+        && data.step is int && data.step >= 0 && data.step <= 5
+        && data.nextAt is int && data.nextAt > 0
+        && data.rating in ['known', 'again'];
+    }
+
+    match /users/{uid}/cards/{cardId} {
+      allow read, delete: if owns(uid);
+      allow create, update: if owns(uid) && validCard();
+    }
+
+    match /users/{uid}/reviews/{cardId} {
+      allow read, delete: if owns(uid);
+      allow create, update: if owns(uid) && validReview();
+    }
+  }
+}
