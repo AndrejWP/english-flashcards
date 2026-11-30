@@ -1,3 +1,7 @@
-// Replace null with the web app configuration object from Firebase.
-// The web app configuration is public. Service-account keys belong outside this repository.
-export const firebaseConfig = null;
+// Public web app settings. Personal data is protected by Firebase Authentication and Firestore rules.
+export const firebaseConfig = {
+  "apiKey": "AIzaSyCKWjI0nKzEVEZvscbZRSmevETnXqGnyIs",
+  "authDomain": "english-flashcards-443b3.firebaseapp.com",
+  "projectId": "english-flashcards-443b3",
+  "appId": "1:1027047229357:web:93be57882ab3d7b7850324"
+};
