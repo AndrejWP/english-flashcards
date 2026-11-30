@@ -1,0 +1,3070 @@
+[
+  {
+    "topic": "irregular",
+    "english": "be",
+    "translation": "быть, находиться",
+    "example": "I have been here before.",
+    "forms": [
+      "be",
+      "was / were",
+      "been"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "beat",
+    "translation": "бить, побеждать",
+    "example": "Our team beat them by two points.",
+    "forms": [
+      "beat",
+      "beat",
+      "beaten"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "become",
+    "translation": "становиться",
+    "example": "She became a doctor last year.",
+    "forms": [
+      "become",
+      "became",
+      "become"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "begin",
+    "translation": "начинать(ся)",
+    "example": "The lesson began at nine.",
+    "forms": [
+      "begin",
+      "began",
+      "begun"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "bend",
+    "translation": "сгибать(ся)",
+    "example": "Bend your knees when you lift the box.",
+    "forms": [
+      "bend",
+      "bent",
+      "bent"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "bet",
+    "translation": "держать пари",
+    "example": "I bet five pounds on the race.",
+    "forms": [
+      "bet",
+      "bet",
+      "bet"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "bite",
+    "translation": "кусать",
+    "example": "The dog has never bitten anyone.",
+    "forms": [
+      "bite",
+      "bit",
+      "bitten"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "bleed",
+    "translation": "кровоточить",
+    "example": "My finger bled for a few minutes.",
+    "forms": [
+      "bleed",
+      "bled",
+      "bled"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "blow",
+    "translation": "дуть, сдувать",
+    "example": "The wind blew my hat away.",
+    "forms": [
+      "blow",
+      "blew",
+      "blown"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "break",
+    "translation": "ломать(ся)",
+    "example": "I broke my favourite mug.",
+    "forms": [
+      "break",
+      "broke",
+      "broken"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "bring",
+    "translation": "приносить",
+    "example": "She brought sandwiches for everyone.",
+    "forms": [
+      "bring",
+      "brought",
+      "brought"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "build",
+    "translation": "строить",
+    "example": "They built a school next to the park.",
+    "forms": [
+      "build",
+      "built",
+      "built"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "burn",
+    "translation": "гореть, обжигать",
+    "example": "I burnt the toast this morning.",
+    "forms": [
+      "burn",
+      "burnt / burned",
+      "burnt / burned"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "buy",
+    "translation": "покупать",
+    "example": "We bought tickets online.",
+    "forms": [
+      "buy",
+      "bought",
+      "bought"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "catch",
+    "translation": "ловить, успевать на транспорт",
+    "example": "I caught the last train home.",
+    "forms": [
+      "catch",
+      "caught",
+      "caught"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "choose",
+    "translation": "выбирать",
+    "example": "We chose a table by the window.",
+    "forms": [
+      "choose",
+      "chose",
+      "chosen"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "come",
+    "translation": "приходить, приезжать",
+    "example": "He came to the office early.",
+    "forms": [
+      "come",
+      "came",
+      "come"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "cost",
+    "translation": "стоить",
+    "example": "The repair cost more than we expected.",
+    "forms": [
+      "cost",
+      "cost",
+      "cost"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "cut",
+    "translation": "резать",
+    "example": "She cut the cake into six pieces.",
+    "forms": [
+      "cut",
+      "cut",
+      "cut"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "deal",
+    "translation": "иметь дело, справляться",
+    "example": "We dealt with the problem yesterday.",
+    "forms": [
+      "deal",
+      "dealt",
+      "dealt"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "dig",
+    "translation": "копать",
+    "example": "They dug a hole for the tree.",
+    "forms": [
+      "dig",
+      "dug",
+      "dug"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "do",
+    "translation": "делать",
+    "example": "Have you done your homework yet?",
+    "forms": [
+      "do",
+      "did",
+      "done"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "draw",
+    "translation": "рисовать, чертить",
+    "example": "He drew a map on a piece of paper.",
+    "forms": [
+      "draw",
+      "drew",
+      "drawn"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "dream",
+    "translation": "мечтать, видеть сон",
+    "example": "I dreamt about my old school.",
+    "forms": [
+      "dream",
+      "dreamt / dreamed",
+      "dreamt / dreamed"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "drink",
+    "translation": "пить",
+    "example": "She drank a glass of water.",
+    "forms": [
+      "drink",
+      "drank",
+      "drunk"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "drive",
+    "translation": "водить, ехать за рулём",
+    "example": "Dad drove us to the airport.",
+    "forms": [
+      "drive",
+      "drove",
+      "driven"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "eat",
+    "translation": "есть",
+    "example": "We ate lunch outside.",
+    "forms": [
+      "eat",
+      "ate",
+      "eaten"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "fall",
+    "translation": "падать",
+    "example": "The keys fell under the table.",
+    "forms": [
+      "fall",
+      "fell",
+      "fallen"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "feed",
+    "translation": "кормить",
+    "example": "I fed the cat before work.",
+    "forms": [
+      "feed",
+      "fed",
+      "fed"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "feel",
+    "translation": "чувствовать",
+    "example": "I felt better after some sleep.",
+    "forms": [
+      "feel",
+      "felt",
+      "felt"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "fight",
+    "translation": "драться, бороться",
+    "example": "They fought to keep the library open.",
+    "forms": [
+      "fight",
+      "fought",
+      "fought"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "find",
+    "translation": "находить",
+    "example": "I found my wallet in my coat.",
+    "forms": [
+      "find",
+      "found",
+      "found"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "fit",
+    "translation": "подходить по размеру, помещаться",
+    "example": "The box fit under the seat.",
+    "forms": [
+      "fit",
+      "fit / fitted",
+      "fit / fitted"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "fly",
+    "translation": "лететь",
+    "example": "We flew to Edinburgh last May.",
+    "forms": [
+      "fly",
+      "flew",
+      "flown"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "forget",
+    "translation": "забывать",
+    "example": "I've forgotten his phone number.",
+    "forms": [
+      "forget",
+      "forgot",
+      "forgotten"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "forgive",
+    "translation": "прощать",
+    "example": "She forgave me for being late.",
+    "forms": [
+      "forgive",
+      "forgave",
+      "forgiven"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "freeze",
+    "translation": "замерзать, замораживать",
+    "example": "The lake froze overnight.",
+    "forms": [
+      "freeze",
+      "froze",
+      "frozen"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "get",
+    "translation": "получать, становиться, добираться",
+    "example": "I got home at about six.",
+    "forms": [
+      "get",
+      "got",
+      "got / gotten"
+    ],
+    "note": "Got обычно используется в британском английском, gotten — в американском."
+  },
+  {
+    "topic": "irregular",
+    "english": "give",
+    "translation": "давать",
+    "example": "They gave us two extra chairs.",
+    "forms": [
+      "give",
+      "gave",
+      "given"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "go",
+    "translation": "идти, ехать",
+    "example": "He has gone to the shops.",
+    "forms": [
+      "go",
+      "went",
+      "gone"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "grow",
+    "translation": "расти, выращивать",
+    "example": "These tomatoes grew well last summer.",
+    "forms": [
+      "grow",
+      "grew",
+      "grown"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "hang",
+    "translation": "вешать, висеть",
+    "example": "She hung her jacket by the door.",
+    "forms": [
+      "hang",
+      "hung",
+      "hung"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "have",
+    "translation": "иметь, есть, проводить",
+    "example": "We had a quick lunch.",
+    "forms": [
+      "have",
+      "had",
+      "had"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "hear",
+    "translation": "слышать",
+    "example": "I heard a knock at the door.",
+    "forms": [
+      "hear",
+      "heard",
+      "heard"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "hide",
+    "translation": "прятать(ся)",
+    "example": "The children hid behind the sofa.",
+    "forms": [
+      "hide",
+      "hid",
+      "hidden"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "hit",
+    "translation": "ударять, попадать",
+    "example": "The ball hit the wall.",
+    "forms": [
+      "hit",
+      "hit",
+      "hit"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "hold",
+    "translation": "держать",
+    "example": "She held my bag while I paid.",
+    "forms": [
+      "hold",
+      "held",
+      "held"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "hurt",
+    "translation": "делать больно, болеть",
+    "example": "I hurt my ankle on the stairs.",
+    "forms": [
+      "hurt",
+      "hurt",
+      "hurt"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "keep",
+    "translation": "хранить, продолжать",
+    "example": "I kept the receipt in my wallet.",
+    "forms": [
+      "keep",
+      "kept",
+      "kept"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "know",
+    "translation": "знать",
+    "example": "I've known him since school.",
+    "forms": [
+      "know",
+      "knew",
+      "known"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "lay",
+    "translation": "класть, накрывать на стол",
+    "example": "She laid the books on the desk.",
+    "forms": [
+      "lay",
+      "laid",
+      "laid"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "lead",
+    "translation": "вести, возглавлять",
+    "example": "This road led us back to the village.",
+    "forms": [
+      "lead",
+      "led",
+      "led"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "learn",
+    "translation": "учить, узнавать",
+    "example": "I learnt two new expressions today.",
+    "forms": [
+      "learn",
+      "learnt / learned",
+      "learnt / learned"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "leave",
+    "translation": "уходить, оставлять",
+    "example": "He left his umbrella at work.",
+    "forms": [
+      "leave",
+      "left",
+      "left"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "lend",
+    "translation": "давать взаймы",
+    "example": "She lent me her umbrella.",
+    "forms": [
+      "lend",
+      "lent",
+      "lent"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "let",
+    "translation": "позволять",
+    "example": "They let us use their kitchen.",
+    "forms": [
+      "let",
+      "let",
+      "let"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "lie",
+    "translation": "лежать",
+    "example": "The letter lay on my desk for days.",
+    "forms": [
+      "lie",
+      "lay",
+      "lain"
+    ],
+    "note": "Lie «лежать»: lie – lay – lain. Lie «лгать»: lie – lied – lied."
+  },
+  {
+    "topic": "irregular",
+    "english": "light",
+    "translation": "зажигать, освещать",
+    "example": "We lit a candle when the power went out.",
+    "forms": [
+      "light",
+      "lit / lighted",
+      "lit / lighted"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "lose",
+    "translation": "терять, проигрывать",
+    "example": "I lost my keys on the bus.",
+    "forms": [
+      "lose",
+      "lost",
+      "lost"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "make",
+    "translation": "делать, создавать",
+    "example": "I made soup for dinner.",
+    "forms": [
+      "make",
+      "made",
+      "made"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "mean",
+    "translation": "означать, иметь в виду",
+    "example": "I meant to call you yesterday.",
+    "forms": [
+      "mean",
+      "meant",
+      "meant"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "meet",
+    "translation": "встречать, знакомиться",
+    "example": "We met at the station.",
+    "forms": [
+      "meet",
+      "met",
+      "met"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "pay",
+    "translation": "платить",
+    "example": "I paid for the coffee.",
+    "forms": [
+      "pay",
+      "paid",
+      "paid"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "put",
+    "translation": "класть, ставить",
+    "example": "She put the milk back in the fridge.",
+    "forms": [
+      "put",
+      "put",
+      "put"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "read",
+    "translation": "читать",
+    "example": "I've read the first two chapters.",
+    "forms": [
+      "read",
+      "read",
+      "read"
+    ],
+    "note": "Первая форма произносится /riːd/, две остальные — /red/."
+  },
+  {
+    "topic": "irregular",
+    "english": "ride",
+    "translation": "ехать верхом или на велосипеде",
+    "example": "We rode our bikes to the river.",
+    "forms": [
+      "ride",
+      "rode",
+      "ridden"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "ring",
+    "translation": "звонить",
+    "example": "Someone rang the doorbell.",
+    "forms": [
+      "ring",
+      "rang",
+      "rung"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "rise",
+    "translation": "подниматься",
+    "example": "The sun rose just before seven.",
+    "forms": [
+      "rise",
+      "rose",
+      "risen"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "run",
+    "translation": "бежать, управлять",
+    "example": "I ran to catch the bus.",
+    "forms": [
+      "run",
+      "ran",
+      "run"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "say",
+    "translation": "говорить, сказать",
+    "example": "She said she was ready.",
+    "forms": [
+      "say",
+      "said",
+      "said"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "see",
+    "translation": "видеть, встречаться",
+    "example": "I saw Anna outside the cinema.",
+    "forms": [
+      "see",
+      "saw",
+      "seen"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "seek",
+    "translation": "искать, обращаться за",
+    "example": "They sought advice before signing.",
+    "forms": [
+      "seek",
+      "sought",
+      "sought"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "sell",
+    "translation": "продавать",
+    "example": "He sold his old bicycle.",
+    "forms": [
+      "sell",
+      "sold",
+      "sold"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "send",
+    "translation": "отправлять",
+    "example": "I sent you the link yesterday.",
+    "forms": [
+      "send",
+      "sent",
+      "sent"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "set",
+    "translation": "устанавливать, задавать",
+    "example": "I set an alarm for seven.",
+    "forms": [
+      "set",
+      "set",
+      "set"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "shake",
+    "translation": "трясти, встряхивать",
+    "example": "He shook the bottle before opening it.",
+    "forms": [
+      "shake",
+      "shook",
+      "shaken"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "shine",
+    "translation": "светить, блестеть",
+    "example": "The sun shone all afternoon.",
+    "forms": [
+      "shine",
+      "shone",
+      "shone"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "shoot",
+    "translation": "снимать фото или видео, стрелять",
+    "example": "They shot the video in one afternoon.",
+    "forms": [
+      "shoot",
+      "shot",
+      "shot"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "show",
+    "translation": "показывать",
+    "example": "She showed me how to use the app.",
+    "forms": [
+      "show",
+      "showed",
+      "shown"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "shut",
+    "translation": "закрывать",
+    "example": "He shut the window at midnight.",
+    "forms": [
+      "shut",
+      "shut",
+      "shut"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "sing",
+    "translation": "петь",
+    "example": "We sang on the way home.",
+    "forms": [
+      "sing",
+      "sang",
+      "sung"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "sink",
+    "translation": "тонуть, опускаться",
+    "example": "The stone sank to the bottom.",
+    "forms": [
+      "sink",
+      "sank",
+      "sunk"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "sit",
+    "translation": "сидеть, садиться",
+    "example": "We sat near the front.",
+    "forms": [
+      "sit",
+      "sat",
+      "sat"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "sleep",
+    "translation": "спать",
+    "example": "I slept for eight hours.",
+    "forms": [
+      "sleep",
+      "slept",
+      "slept"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "smell",
+    "translation": "пахнуть, нюхать",
+    "example": "The kitchen smelt of fresh bread.",
+    "forms": [
+      "smell",
+      "smelt / smelled",
+      "smelt / smelled"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "speak",
+    "translation": "говорить, беседовать",
+    "example": "I spoke to my teacher after class.",
+    "forms": [
+      "speak",
+      "spoke",
+      "spoken"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "spend",
+    "translation": "тратить, проводить время",
+    "example": "We spent the weekend at home.",
+    "forms": [
+      "spend",
+      "spent",
+      "spent"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "spill",
+    "translation": "проливать",
+    "example": "I spilt tea on the table.",
+    "forms": [
+      "spill",
+      "spilt / spilled",
+      "spilt / spilled"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "split",
+    "translation": "разделять(ся)",
+    "example": "We split the bill equally.",
+    "forms": [
+      "split",
+      "split",
+      "split"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "spread",
+    "translation": "распространять(ся), намазывать",
+    "example": "She spread butter on the toast.",
+    "forms": [
+      "spread",
+      "spread",
+      "spread"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "stand",
+    "translation": "стоять",
+    "example": "We stood outside in the rain.",
+    "forms": [
+      "stand",
+      "stood",
+      "stood"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "steal",
+    "translation": "красть",
+    "example": "Someone stole my bicycle.",
+    "forms": [
+      "steal",
+      "stole",
+      "stolen"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "stick",
+    "translation": "приклеивать(ся), застревать",
+    "example": "The photo stuck to the glass.",
+    "forms": [
+      "stick",
+      "stuck",
+      "stuck"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "swear",
+    "translation": "клясться, ругаться",
+    "example": "He swore he had locked the door.",
+    "forms": [
+      "swear",
+      "swore",
+      "sworn"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "sweep",
+    "translation": "подметать",
+    "example": "I swept the kitchen floor.",
+    "forms": [
+      "sweep",
+      "swept",
+      "swept"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "swim",
+    "translation": "плавать",
+    "example": "We swam in the sea every morning.",
+    "forms": [
+      "swim",
+      "swam",
+      "swum"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "take",
+    "translation": "брать, отвозить, занимать время",
+    "example": "I took the bus to work.",
+    "forms": [
+      "take",
+      "took",
+      "taken"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "teach",
+    "translation": "преподавать, учить",
+    "example": "She taught me how to swim.",
+    "forms": [
+      "teach",
+      "taught",
+      "taught"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "tear",
+    "translation": "рвать",
+    "example": "He tore the envelope open.",
+    "forms": [
+      "tear",
+      "tore",
+      "torn"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "tell",
+    "translation": "рассказывать, сообщать",
+    "example": "I told her the good news.",
+    "forms": [
+      "tell",
+      "told",
+      "told"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "think",
+    "translation": "думать, считать",
+    "example": "I thought the shop was still open.",
+    "forms": [
+      "think",
+      "thought",
+      "thought"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "throw",
+    "translation": "бросать",
+    "example": "She threw the keys to me.",
+    "forms": [
+      "throw",
+      "threw",
+      "thrown"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "understand",
+    "translation": "понимать",
+    "example": "I understood the question this time.",
+    "forms": [
+      "understand",
+      "understood",
+      "understood"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "wake",
+    "translation": "просыпаться, будить",
+    "example": "I woke up just before the alarm.",
+    "forms": [
+      "wake",
+      "woke",
+      "woken"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "wear",
+    "translation": "носить одежду",
+    "example": "She wore a blue coat yesterday.",
+    "forms": [
+      "wear",
+      "wore",
+      "worn"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "win",
+    "translation": "выигрывать",
+    "example": "Our team won the match.",
+    "forms": [
+      "win",
+      "won",
+      "won"
+    ]
+  },
+  {
+    "topic": "irregular",
+    "english": "write",
+    "translation": "писать",
+    "example": "He wrote a note and left it on the fridge.",
+    "forms": [
+      "write",
+      "wrote",
+      "written"
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "can",
+    "translation": "мочь, уметь",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "умение",
+        "example": "I can swim across the pool."
+      },
+      {
+        "translation": "",
+        "pos": "просьба",
+        "example": "Can you open the window, please?"
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "could",
+    "translation": "мог, не могли бы, возможно",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "умение в прошлом",
+        "example": "I could run faster when I was younger."
+      },
+      {
+        "translation": "",
+        "pos": "вежливая просьба",
+        "example": "Could you speak a little more slowly?"
+      },
+      {
+        "translation": "",
+        "pos": "возможность",
+        "example": "It could rain this afternoon."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "may",
+    "translation": "можно, возможно",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "разрешение",
+        "example": "May I sit here?"
+      },
+      {
+        "translation": "",
+        "pos": "предположение",
+        "example": "The train may be late."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "might",
+    "translation": "возможно, может быть",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "неуверенное предположение",
+        "example": "I might stay home tonight."
+      },
+      {
+        "translation": "",
+        "pos": "прошлая возможность",
+        "example": "She might have missed the bus."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "must",
+    "translation": "должен, должно быть",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "обязанность",
+        "example": "You must show your ticket."
+      },
+      {
+        "translation": "",
+        "pos": "уверенный вывод",
+        "example": "You must be tired after the journey."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "mustn't",
+    "translation": "нельзя",
+    "example": "",
+    "senses": [
+      {
+        "translation": "нельзя",
+        "pos": "запрет",
+        "example": "You mustn't park here."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "have to",
+    "translation": "приходится, нужно",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "необходимость",
+        "example": "I have to get up early tomorrow."
+      },
+      {
+        "translation": "",
+        "pos": "форма прошлого времени",
+        "example": "We had to leave the house at six."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "don't have to",
+    "translation": "не нужно, необязательно",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "отсутствие необходимости",
+        "example": "You don't have to bring anything."
+      },
+      {
+        "translation": "",
+        "pos": "сравнение",
+        "example": "You mustn't come in means that coming in is forbidden."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "needn't",
+    "translation": "нет необходимости",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "можно обойтись без действия",
+        "example": "You needn't wait for me."
+      },
+      {
+        "translation": "",
+        "pos": "действие оказалось лишним",
+        "example": "We needn't have bought so much food."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "should",
+    "translation": "следует, стоит, ожидается",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "совет",
+        "example": "You should write this word down."
+      },
+      {
+        "translation": "",
+        "pos": "ожидание",
+        "example": "The parcel should arrive tomorrow."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "ought to",
+    "translation": "следует, стоит",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "совет, моральное обязательство",
+        "example": "We ought to be more careful with our time."
+      },
+      {
+        "translation": "",
+        "pos": "ожидание",
+        "example": "He ought to be home by now."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "will",
+    "translation": "буду, сделаю",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "решение в момент речи",
+        "example": "I'll answer the phone."
+      },
+      {
+        "translation": "",
+        "pos": "обещание",
+        "example": "I'll help you with your homework."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "would",
+    "translation": "бы, не могли бы",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "вежливая просьба",
+        "example": "Would you close the door, please?"
+      },
+      {
+        "translation": "",
+        "pos": "воображаемая ситуация",
+        "example": "I would travel more if I had time."
+      },
+      {
+        "translation": "",
+        "pos": "повторяющееся действие в прошлом",
+        "example": "On Sundays we would walk along the river."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "shall",
+    "translation": "давай, не сделать ли",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "предложение",
+        "example": "Shall we go for a walk?"
+      },
+      {
+        "translation": "",
+        "pos": "предложение помощи",
+        "example": "Shall I carry your bag?"
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "be able to",
+    "translation": "быть в состоянии, суметь",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "там, где неудобно can",
+        "example": "I won't be able to come tomorrow."
+      },
+      {
+        "translation": "",
+        "pos": "конкретный успех в прошлом",
+        "example": "We were able to fix the bike before dark."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "be allowed to",
+    "translation": "иметь разрешение",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "правила и разрешение",
+        "example": "Are we allowed to take photos here?"
+      },
+      {
+        "translation": "",
+        "pos": "разрешение в прошлом",
+        "example": "We weren't allowed to use our phones in class."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "had better",
+    "translation": "лучше бы, стоит",
+    "example": "",
+    "senses": [
+      {
+        "translation": "лучше бы, стоит",
+        "pos": "совет с последствием",
+        "example": "You'd better take an umbrella. It looks like rain."
+      }
+    ]
+  },
+  {
+    "topic": "modals",
+    "english": "would rather",
+    "translation": "предпочёл бы",
+    "example": "",
+    "senses": [
+      {
+        "translation": "",
+        "pos": "личное предпочтение",
+        "example": "I'd rather stay in tonight."
+      },
+      {
+        "translation": "",
+        "pos": "предпочтение о другом человеке",
+        "example": "I'd rather you called before you came."
+      }
+    ]
+  },
+  {
+    "topic": "phrases",
+    "english": "How's it going?",
+    "translation": "Как дела?",
+    "example": "How's it going? I haven't seen you for a while.",
+    "note": "При неформальном приветствии."
+  },
+  {
+    "topic": "phrases",
+    "english": "Nice to meet you.",
+    "translation": "Приятно познакомиться.",
+    "example": "Hi, I'm Ben. Nice to meet you.",
+    "note": "При первой встрече."
+  },
+  {
+    "topic": "phrases",
+    "english": "It's good to see you.",
+    "translation": "Рад тебя видеть.",
+    "example": "It's good to see you. How was your trip?",
+    "note": "Когда вы уже знакомы."
+  },
+  {
+    "topic": "phrases",
+    "english": "What have you been up to?",
+    "translation": "Чем ты занимался в последнее время?",
+    "example": "We haven't talked in ages. What have you been up to?",
+    "note": "Дружеский вопрос после перерыва в общении."
+  },
+  {
+    "topic": "phrases",
+    "english": "I see what you mean.",
+    "translation": "Понимаю, что ты имеешь в виду.",
+    "example": "I see what you mean. We may need more time.",
+    "note": "Показывает, что ты понял точку зрения."
+  },
+  {
+    "topic": "phrases",
+    "english": "That makes sense.",
+    "translation": "Это понятно, в этом есть смысл.",
+    "example": "Now that you've explained it, that makes sense.",
+    "note": "В ответ на логичное объяснение."
+  },
+  {
+    "topic": "phrases",
+    "english": "It depends on …",
+    "translation": "Это зависит от …",
+    "example": "It depends on how long the meeting lasts.",
+    "note": "После on укажи условие."
+  },
+  {
+    "topic": "phrases",
+    "english": "I'm not sure yet.",
+    "translation": "Пока не уверен.",
+    "example": "I'm not sure yet. I'll let you know in the evening.",
+    "note": "Когда решение ещё не принято."
+  },
+  {
+    "topic": "phrases",
+    "english": "Let me think about it.",
+    "translation": "Дай мне подумать.",
+    "example": "Let me think about it. Can I tell you tomorrow?",
+    "note": "Просьба о времени для решения."
+  },
+  {
+    "topic": "phrases",
+    "english": "That sounds like a plan.",
+    "translation": "Хороший план, договорились.",
+    "example": "Meet at six? That sounds like a plan.",
+    "note": "Реакция на подходящее предложение."
+  },
+  {
+    "topic": "phrases",
+    "english": "I'm up for it.",
+    "translation": "Я за, я не против поучаствовать.",
+    "example": "A walk after work? I'm up for it.",
+    "note": "Неформальное согласие."
+  },
+  {
+    "topic": "phrases",
+    "english": "Count me in.",
+    "translation": "Я с вами, рассчитывай на меня.",
+    "example": "If you're booking a table for Friday, count me in.",
+    "note": "Когда хочешь присоединиться."
+  },
+  {
+    "topic": "phrases",
+    "english": "I can't make it.",
+    "translation": "У меня не получится прийти.",
+    "example": "I'm afraid I can't make it to dinner tonight.",
+    "note": "О встрече или мероприятии."
+  },
+  {
+    "topic": "phrases",
+    "english": "Can we reschedule?",
+    "translation": "Можем перенести встречу?",
+    "example": "Can we reschedule our lesson for Thursday?",
+    "note": "Когда нужно выбрать другое время."
+  },
+  {
+    "topic": "phrases",
+    "english": "How about …?",
+    "translation": "Как насчёт …?",
+    "example": "How about meeting near the station?",
+    "note": "Дальше существительное или глагол с -ing."
+  },
+  {
+    "topic": "phrases",
+    "english": "Would you mind …?",
+    "translation": "Ты не мог бы …?",
+    "example": "Would you mind closing the window?",
+    "note": "Для просьбы о действии используется форма -ing."
+  },
+  {
+    "topic": "phrases",
+    "english": "Could you say that again?",
+    "translation": "Можешь повторить?",
+    "example": "Sorry, could you say that again?",
+    "note": "Если не расслышал или не понял."
+  },
+  {
+    "topic": "phrases",
+    "english": "What do you mean by …?",
+    "translation": "Что ты имеешь в виду под …?",
+    "example": "What do you mean by a flexible schedule?",
+    "note": "Просьба уточнить значение."
+  },
+  {
+    "topic": "phrases",
+    "english": "How do you spell it?",
+    "translation": "Как это пишется?",
+    "example": "Is it your surname? How do you spell it?",
+    "note": "Попросить назвать буквы по порядку."
+  },
+  {
+    "topic": "phrases",
+    "english": "What is … like?",
+    "translation": "Какой …? Что он из себя представляет?",
+    "example": "What is your new neighbourhood like?",
+    "note": "Вопрос об общем впечатлении."
+  },
+  {
+    "topic": "phrases",
+    "english": "So far, so good.",
+    "translation": "Пока всё хорошо.",
+    "example": "We've finished half of the work. So far, so good.",
+    "note": "О ходе дела к текущему моменту."
+  },
+  {
+    "topic": "phrases",
+    "english": "It's up to you.",
+    "translation": "Тебе решать.",
+    "example": "We can walk or take the tube. It's up to you.",
+    "note": "Передаёт решение собеседнику."
+  },
+  {
+    "topic": "phrases",
+    "english": "Help yourself.",
+    "translation": "Угощайся, бери сам.",
+    "example": "There's cake on the table. Help yourself.",
+    "note": "Когда можно взять еду или напиток."
+  },
+  {
+    "topic": "phrases",
+    "english": "Make yourself at home.",
+    "translation": "Чувствуй себя как дома.",
+    "example": "Take a seat and make yourself at home.",
+    "note": "Приглашение гостю расположиться поудобнее."
+  },
+  {
+    "topic": "phrases",
+    "english": "Can I get …?",
+    "translation": "Можно мне …?",
+    "example": "Can I get a cup of tea, please?",
+    "note": "Разговорная форма заказа."
+  },
+  {
+    "topic": "phrases",
+    "english": "Could we have the bill?",
+    "translation": "Можно нам счёт?",
+    "example": "Could we have the bill, please?",
+    "note": "В ресторане. Bill характерно для британского варианта."
+  },
+  {
+    "topic": "phrases",
+    "english": "Let's split the bill.",
+    "translation": "Давай разделим счёт.",
+    "example": "Let's split the bill and leave a tip.",
+    "note": "О совместной оплате."
+  },
+  {
+    "topic": "phrases",
+    "english": "Is this seat taken?",
+    "translation": "Это место занято?",
+    "example": "Excuse me, is this seat taken?",
+    "note": "Перед тем как сесть рядом с кем-то."
+  },
+  {
+    "topic": "phrases",
+    "english": "How do I get to …?",
+    "translation": "Как мне добраться до …?",
+    "example": "How do I get to the nearest underground station?",
+    "note": "Вопрос о маршруте."
+  },
+  {
+    "topic": "phrases",
+    "english": "Am I going the right way?",
+    "translation": "Я иду в правильную сторону?",
+    "example": "I'm looking for the library. Am I going the right way?",
+    "note": "Когда хочешь проверить маршрут."
+  },
+  {
+    "topic": "phrases",
+    "english": "Could you do me a favour?",
+    "translation": "Можешь оказать мне услугу?",
+    "example": "Could you do me a favour and hold this door?",
+    "note": "Вступление перед просьбой."
+  },
+  {
+    "topic": "phrases",
+    "english": "No worries.",
+    "translation": "Ничего страшного, без проблем.",
+    "example": "No worries. I only just arrived myself.",
+    "note": "Дружеская реакция на извинение или благодарность."
+  },
+  {
+    "topic": "phrases",
+    "english": "I'm afraid …",
+    "translation": "Боюсь, что …",
+    "example": "I'm afraid we're fully booked tonight.",
+    "note": "Вежливое начало отказа или неприятного сообщения."
+  },
+  {
+    "topic": "phrases",
+    "english": "My bad.",
+    "translation": "Моя ошибка, извини.",
+    "example": "My bad. I sent you the wrong address.",
+    "note": "Неформальное признание ошибки."
+  },
+  {
+    "topic": "phrases",
+    "english": "Never mind.",
+    "translation": "Ничего, забудь об этом.",
+    "example": "Never mind. I've found it now.",
+    "note": "Чтобы снять просьбу или показать, что проблема не важна."
+  },
+  {
+    "topic": "phrases",
+    "english": "Thanks for letting me know.",
+    "translation": "Спасибо, что предупредил.",
+    "example": "Thanks for letting me know that the train is delayed.",
+    "note": "Реакция на полезное сообщение."
+  },
+  {
+    "topic": "phrases",
+    "english": "I'll keep you posted.",
+    "translation": "Буду держать тебя в курсе.",
+    "example": "I don't know when it will be ready, but I'll keep you posted.",
+    "note": "Когда ещё появятся новости."
+  },
+  {
+    "topic": "phrases",
+    "english": "I'll get back to you.",
+    "translation": "Я отвечу тебе позже.",
+    "example": "I'll check the price and get back to you this afternoon.",
+    "note": "Когда нужно уточнить детали перед ответом."
+  },
+  {
+    "topic": "phrases",
+    "english": "Let's call it a day.",
+    "translation": "На сегодня закончим.",
+    "example": "It's nearly six. Let's call it a day.",
+    "note": "Когда работы на сегодня достаточно."
+  },
+  {
+    "topic": "phrases",
+    "english": "Take your time.",
+    "translation": "Не торопись.",
+    "example": "Take your time. The bus doesn't leave for another hour.",
+    "note": "Когда собеседник может спокойно закончить дело."
+  },
+  {
+    "topic": "phrases",
+    "english": "See you around.",
+    "translation": "Ещё увидимся.",
+    "example": "I'm heading home now. See you around!",
+    "note": "Неформальное прощание без точной договорённости."
+  },
+  {
+    "topic": "phrases",
+    "english": "Have a good one.",
+    "translation": "Хорошего дня или вечера.",
+    "example": "Thanks for coming. Have a good one!",
+    "note": "Неформальное прощание."
+  },
+  {
+    "topic": "phrases",
+    "english": "Hang on a sec.",
+    "translation": "Подожди секунду.",
+    "example": "Hang on a sec. I'll grab my jacket.",
+    "note": "Неформальная просьба немного подождать."
+  },
+  {
+    "topic": "phrases",
+    "english": "I didn't catch that.",
+    "translation": "Я не расслышал или не понял.",
+    "example": "Sorry, I didn't catch that. Which platform is it?",
+    "note": "О только что сказанном."
+  },
+  {
+    "topic": "phrases",
+    "english": "I'm running late.",
+    "translation": "Я опаздываю.",
+    "example": "I'm running late, but I'll be there in ten minutes.",
+    "note": "Когда ожидаешь прийти позже назначенного."
+  },
+  {
+    "topic": "phrases",
+    "english": "It slipped my mind.",
+    "translation": "У меня это вылетело из головы.",
+    "example": "I meant to call you, but it slipped my mind.",
+    "note": "Когда забыл сделать то, о чём знал."
+  },
+  {
+    "topic": "phrases",
+    "english": "That's a good point.",
+    "translation": "Верное замечание.",
+    "example": "That's a good point. We should check the train times first.",
+    "note": "В ответ на уместный аргумент."
+  },
+  {
+    "topic": "phrases",
+    "english": "I wouldn't say that.",
+    "translation": "Я бы так не сказал.",
+    "example": "I wouldn't say that. The second test was easier for me.",
+    "note": "Спокойное несогласие."
+  },
+  {
+    "topic": "phrasal",
+    "english": "bring up",
+    "translation": "поднять тему",
+    "example": "",
+    "senses": [
+      {
+        "translation": "поднять тему",
+        "example": "She brought up the cost of the trip."
+      },
+      {
+        "translation": "воспитывать",
+        "example": "Her grandparents brought her up."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "break down",
+    "translation": "сломаться",
+    "example": "",
+    "senses": [
+      {
+        "translation": "сломаться",
+        "example": "Our car broke down on the way home."
+      },
+      {
+        "translation": "разбить на части",
+        "example": "Let's break the task down into smaller steps."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "call off",
+    "translation": "отменить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "отменить",
+        "example": "They called off the match because of the rain."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "carry on",
+    "translation": "продолжать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "продолжать",
+        "example": "Carry on reading while I make tea."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "catch up",
+    "translation": "догнать, наверстать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "догнать, наверстать",
+        "example": "I need to catch up on my coursework."
+      },
+      {
+        "translation": "обсудить новости",
+        "example": "Let's catch up over coffee."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "check in",
+    "translation": "зарегистрироваться в отеле или аэропорту",
+    "example": "",
+    "senses": [
+      {
+        "translation": "зарегистрироваться в отеле или аэропорту",
+        "example": "We checked in online before the flight."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "check out",
+    "translation": "выехать из отеля",
+    "example": "",
+    "senses": [
+      {
+        "translation": "выехать из отеля",
+        "example": "We have to check out by eleven."
+      },
+      {
+        "translation": "посмотреть, ознакомиться",
+        "example": "Check out this new library near the station."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "cheer up",
+    "translation": "взбодриться, развеселиться",
+    "example": "",
+    "senses": [
+      {
+        "translation": "взбодриться, развеселиться",
+        "example": "This song always cheers me up."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "come across",
+    "translation": "случайно найти или встретить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "случайно найти или встретить",
+        "example": "I came across an old photo in a drawer."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "come up with",
+    "translation": "придумать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "придумать",
+        "example": "We came up with a better plan."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "cut down on",
+    "translation": "сократить потребление",
+    "example": "",
+    "senses": [
+      {
+        "translation": "сократить потребление",
+        "example": "I'm trying to cut down on coffee."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "drop off",
+    "translation": "подвезти и высадить, доставить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "подвезти и высадить, доставить",
+        "example": "I'll drop you off at the station."
+      },
+      {
+        "translation": "задремать",
+        "example": "I dropped off during the film."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "end up",
+    "translation": "в итоге оказаться или сделать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "в итоге оказаться или сделать",
+        "example": "We ended up taking a taxi home."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "figure out",
+    "translation": "разобраться, понять",
+    "example": "",
+    "senses": [
+      {
+        "translation": "разобраться, понять",
+        "example": "I can't figure out how this lock works."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "fill in",
+    "translation": "заполнять форму",
+    "example": "",
+    "senses": [
+      {
+        "translation": "заполнять форму",
+        "example": "Please fill in your name and address."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "find out",
+    "translation": "узнать, выяснить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "узнать, выяснить",
+        "example": "I found out what time the shop closes."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "get along",
+    "translation": "ладить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "ладить",
+        "example": "I get along well with my neighbours."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "get back",
+    "translation": "вернуться",
+    "example": "",
+    "senses": [
+      {
+        "translation": "вернуться",
+        "example": "What time did you get back yesterday?"
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "get over",
+    "translation": "оправиться, пережить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "оправиться, пережить",
+        "example": "It took me a week to get over the cold."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "get rid of",
+    "translation": "избавиться от",
+    "example": "",
+    "senses": [
+      {
+        "translation": "избавиться от",
+        "example": "We need to get rid of these old boxes."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "give up",
+    "translation": "перестать, сдаться",
+    "example": "",
+    "senses": [
+      {
+        "translation": "перестать, сдаться",
+        "example": "She gave up drinking coffee for a month."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "go ahead",
+    "translation": "начать, продолжить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "начать, продолжить",
+        "example": "Go ahead and book the tickets."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "grow up",
+    "translation": "вырасти",
+    "example": "",
+    "senses": [
+      {
+        "translation": "вырасти",
+        "example": "I grew up in a small town."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "hang out",
+    "translation": "проводить время вместе",
+    "example": "",
+    "senses": [
+      {
+        "translation": "проводить время вместе",
+        "example": "We hung out at Sam's place after school."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "keep up with",
+    "translation": "успевать за, следить за",
+    "example": "",
+    "senses": [
+      {
+        "translation": "успевать за, следить за",
+        "example": "I can't keep up with all these messages."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "look after",
+    "translation": "присматривать, заботиться",
+    "example": "",
+    "senses": [
+      {
+        "translation": "присматривать, заботиться",
+        "example": "Can you look after my plants this weekend?"
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "look for",
+    "translation": "искать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "искать",
+        "example": "I'm looking for my glasses."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "look forward to",
+    "translation": "ждать с нетерпением",
+    "example": "",
+    "senses": [
+      {
+        "translation": "ждать с нетерпением",
+        "example": "I'm looking forward to meeting your friends."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "look into",
+    "translation": "разобраться в вопросе",
+    "example": "",
+    "senses": [
+      {
+        "translation": "разобраться в вопросе",
+        "example": "We'll look into the problem this afternoon."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "look up",
+    "translation": "найти в справочнике",
+    "example": "",
+    "senses": [
+      {
+        "translation": "найти в справочнике",
+        "example": "I looked up the word in a dictionary."
+      },
+      {
+        "translation": "улучшаться",
+        "example": "Things are looking up now."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "make up",
+    "translation": "выдумать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "выдумать",
+        "example": "He made up an excuse for being late."
+      },
+      {
+        "translation": "помириться",
+        "example": "They made up after the argument."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "pick up",
+    "translation": "поднять, забрать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "поднять, забрать",
+        "example": "Can you pick me up at the station?"
+      },
+      {
+        "translation": "подхватить навык",
+        "example": "She picked up some Spanish on holiday."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "point out",
+    "translation": "указать, обратить внимание",
+    "example": "",
+    "senses": [
+      {
+        "translation": "указать, обратить внимание",
+        "example": "She pointed out a mistake in the form."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "put off",
+    "translation": "отложить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "отложить",
+        "example": "We put off the trip until next month."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "put on",
+    "translation": "надеть",
+    "example": "",
+    "senses": [
+      {
+        "translation": "надеть",
+        "example": "Put on your coat before you go out."
+      },
+      {
+        "translation": "набрать",
+        "example": "I put on a little weight over the holidays."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "run into",
+    "translation": "случайно встретить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "случайно встретить",
+        "example": "I ran into an old classmate at the supermarket."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "run out of",
+    "translation": "израсходовать, остаться без",
+    "example": "",
+    "senses": [
+      {
+        "translation": "израсходовать, остаться без",
+        "example": "We've run out of milk."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "set up",
+    "translation": "организовать, настроить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "организовать, настроить",
+        "example": "I set up the printer yesterday."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "show up",
+    "translation": "появиться, прийти",
+    "example": "",
+    "senses": [
+      {
+        "translation": "появиться, прийти",
+        "example": "Only five people showed up for the meeting."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "sort out",
+    "translation": "решить, привести в порядок",
+    "example": "",
+    "senses": [
+      {
+        "translation": "решить, привести в порядок",
+        "example": "I'll sort out the tickets this evening."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "take off",
+    "translation": "снять одежду",
+    "example": "",
+    "senses": [
+      {
+        "translation": "снять одежду",
+        "example": "Take off your wet shoes at the door."
+      },
+      {
+        "translation": "взлететь",
+        "example": "Our plane took off on time."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "take up",
+    "translation": "начать заниматься",
+    "example": "",
+    "senses": [
+      {
+        "translation": "начать заниматься",
+        "example": "She took up running last year."
+      },
+      {
+        "translation": "занимать место или время",
+        "example": "That chair takes up too much space."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "try on",
+    "translation": "примерить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "примерить",
+        "example": "Can I try on these trousers?"
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "turn down",
+    "translation": "сделать тише",
+    "example": "",
+    "senses": [
+      {
+        "translation": "сделать тише",
+        "example": "Could you turn the music down?"
+      },
+      {
+        "translation": "отклонить",
+        "example": "He turned down the job offer."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "turn up",
+    "translation": "сделать громче",
+    "example": "",
+    "senses": [
+      {
+        "translation": "сделать громче",
+        "example": "Turn up the radio. I can barely hear it."
+      },
+      {
+        "translation": "появиться",
+        "example": "He turned up twenty minutes late."
+      }
+    ]
+  },
+  {
+    "topic": "phrasal",
+    "english": "work out",
+    "translation": "потренироваться",
+    "example": "",
+    "senses": [
+      {
+        "translation": "потренироваться",
+        "example": "I work out three times a week."
+      },
+      {
+        "translation": "разобраться, вычислить",
+        "example": "We worked out how much the trip would cost."
+      },
+      {
+        "translation": "сложиться удачно",
+        "example": "Everything worked out in the end."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "get",
+    "translation": "получать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "получать",
+        "example": "I got a message from Anna."
+      },
+      {
+        "translation": "становиться",
+        "example": "It's getting dark outside."
+      },
+      {
+        "translation": "добираться",
+        "example": "How do you get to work?"
+      },
+      {
+        "translation": "понимать, улавливать",
+        "example": "I don't get the joke."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "take",
+    "translation": "брать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "брать",
+        "example": "Take a map before you leave."
+      },
+      {
+        "translation": "занимать время",
+        "example": "The journey takes twenty minutes."
+      },
+      {
+        "translation": "ездить на транспорте",
+        "example": "I take the train to work."
+      },
+      {
+        "translation": "принимать лекарство",
+        "example": "She takes this medicine every morning."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "make",
+    "translation": "делать, создавать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "делать, создавать",
+        "example": "Let's make a list."
+      },
+      {
+        "translation": "заставлять, вызывать состояние",
+        "example": "That story made me laugh."
+      },
+      {
+        "translation": "успеть, суметь прийти",
+        "example": "Can you make it to the meeting?"
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "run",
+    "translation": "бежать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "бежать",
+        "example": "He runs before breakfast."
+      },
+      {
+        "translation": "управлять",
+        "example": "She runs a small café."
+      },
+      {
+        "translation": "курсировать",
+        "example": "Buses run every fifteen minutes."
+      },
+      {
+        "translation": "пролить воду, пустить струю",
+        "example": "Run the tap until the water gets warm."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "light",
+    "translation": "свет",
+    "example": "",
+    "senses": [
+      {
+        "translation": "свет",
+        "example": "Turn on the light, please."
+      },
+      {
+        "translation": "лёгкий",
+        "example": "This bag is quite light."
+      },
+      {
+        "translation": "зажигать",
+        "example": "He lit the candle."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "right",
+    "translation": "правильный",
+    "example": "",
+    "senses": [
+      {
+        "translation": "правильный",
+        "example": "Is this the right answer?"
+      },
+      {
+        "translation": "правый",
+        "example": "Turn right at the traffic lights."
+      },
+      {
+        "translation": "право",
+        "example": "Everyone has the right to speak."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "kind",
+    "translation": "добрый",
+    "example": "",
+    "senses": [
+      {
+        "translation": "добрый",
+        "example": "That was very kind of you."
+      },
+      {
+        "translation": "тип, вид",
+        "example": "What kind of music do you like?"
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "mean",
+    "translation": "означать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "означать",
+        "example": "What does this word mean?"
+      },
+      {
+        "translation": "намереваться",
+        "example": "I meant to tell you earlier."
+      },
+      {
+        "translation": "недобрый, грубый",
+        "example": "It was mean to laugh at him."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "book",
+    "translation": "книга",
+    "example": "",
+    "senses": [
+      {
+        "translation": "книга",
+        "example": "I borrowed a book from the library."
+      },
+      {
+        "translation": "бронировать",
+        "example": "Shall I book a table for two?"
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "order",
+    "translation": "заказ",
+    "example": "",
+    "senses": [
+      {
+        "translation": "заказ",
+        "example": "Your order is ready."
+      },
+      {
+        "translation": "заказывать",
+        "example": "I'd like to order some soup."
+      },
+      {
+        "translation": "порядок",
+        "example": "Put the cards in alphabetical order."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "miss",
+    "translation": "пропускать, не успевать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "пропускать, не успевать",
+        "example": "I missed the last bus."
+      },
+      {
+        "translation": "скучать",
+        "example": "I miss my family when I'm away."
+      },
+      {
+        "translation": "не заметить, упустить",
+        "example": "I missed that detail in the email."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "point",
+    "translation": "точка, место",
+    "example": "",
+    "senses": [
+      {
+        "translation": "точка, место",
+        "example": "Let's meet at this point on the map."
+      },
+      {
+        "translation": "мысль, аргумент",
+        "example": "I see your point."
+      },
+      {
+        "translation": "показывать пальцем",
+        "example": "She pointed to the empty seat."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "set",
+    "translation": "набор",
+    "example": "",
+    "senses": [
+      {
+        "translation": "набор",
+        "example": "We bought a set of cups."
+      },
+      {
+        "translation": "устанавливать",
+        "example": "Set a timer for ten minutes."
+      },
+      {
+        "translation": "заходить, о солнце",
+        "example": "The sun sets earlier in winter."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "change",
+    "translation": "менять(ся)",
+    "example": "",
+    "senses": [
+      {
+        "translation": "менять(ся)",
+        "example": "I need to change my password."
+      },
+      {
+        "translation": "сдача, мелочь",
+        "example": "Have you got change for a five-pound note?"
+      },
+      {
+        "translation": "пересадка, менять транспорт",
+        "example": "We have to change at the next station."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "leave",
+    "translation": "покидать, уходить",
+    "example": "",
+    "senses": [
+      {
+        "translation": "покидать, уходить",
+        "example": "The last train leaves at eleven."
+      },
+      {
+        "translation": "оставлять",
+        "example": "You can leave your bag here."
+      },
+      {
+        "translation": "отпуск, отгул",
+        "example": "She's on annual leave this week."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "pick",
+    "translation": "выбирать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "выбирать",
+        "example": "Pick a colour you like."
+      },
+      {
+        "translation": "срывать, собирать",
+        "example": "We picked apples in the garden."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "fine",
+    "translation": "хорошо, в порядке",
+    "example": "",
+    "senses": [
+      {
+        "translation": "хорошо, в порядке",
+        "example": "I'm fine, thanks."
+      },
+      {
+        "translation": "штраф",
+        "example": "He paid a fine for parking there."
+      },
+      {
+        "translation": "мелкий, тонкий",
+        "example": "There was a layer of fine dust on the shelf."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "bill",
+    "translation": "счёт к оплате",
+    "example": "",
+    "senses": [
+      {
+        "translation": "счёт к оплате",
+        "example": "Could we have the bill, please?"
+      },
+      {
+        "translation": "законопроект",
+        "example": "Parliament discussed the new bill."
+      },
+      {
+        "translation": "банкнота в американском английском",
+        "example": "She paid with a ten-dollar bill."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "train",
+    "translation": "поезд",
+    "example": "",
+    "senses": [
+      {
+        "translation": "поезд",
+        "example": "The train was ten minutes late."
+      },
+      {
+        "translation": "тренироваться, обучать",
+        "example": "She trains three times a week."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "break",
+    "translation": "ломать, разбивать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "ломать, разбивать",
+        "example": "Be careful not to break the glass."
+      },
+      {
+        "translation": "перерыв",
+        "example": "Let's take a short break."
+      },
+      {
+        "translation": "нарушать",
+        "example": "We can't break the rules."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "close",
+    "translation": "закрывать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "закрывать",
+        "example": "Could you close the window?"
+      },
+      {
+        "translation": "близкий",
+        "example": "We're close friends."
+      },
+      {
+        "translation": "рядом",
+        "example": "The hotel is close to the station."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "watch",
+    "translation": "часы",
+    "example": "",
+    "senses": [
+      {
+        "translation": "часы",
+        "example": "My watch has stopped."
+      },
+      {
+        "translation": "смотреть, наблюдать",
+        "example": "We watched a film last night."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "play",
+    "translation": "играть",
+    "example": "",
+    "senses": [
+      {
+        "translation": "играть",
+        "example": "They play football on Sundays."
+      },
+      {
+        "translation": "пьеса",
+        "example": "We saw a play at the theatre."
+      },
+      {
+        "translation": "воспроизводить",
+        "example": "Can you play that song again?"
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "charge",
+    "translation": "взимать плату",
+    "example": "",
+    "senses": [
+      {
+        "translation": "взимать плату",
+        "example": "They charge five pounds for delivery."
+      },
+      {
+        "translation": "заряжать",
+        "example": "I need to charge my phone."
+      },
+      {
+        "translation": "плата",
+        "example": "There's an extra charge for breakfast."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "cover",
+    "translation": "накрывать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "накрывать",
+        "example": "Cover the soup to keep it warm."
+      },
+      {
+        "translation": "обложка",
+        "example": "I liked the cover of the book."
+      },
+      {
+        "translation": "освещать тему",
+        "example": "This lesson covers the present perfect."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "hard",
+    "translation": "трудный",
+    "example": "",
+    "senses": [
+      {
+        "translation": "трудный",
+        "example": "That was a hard question."
+      },
+      {
+        "translation": "твёрдый",
+        "example": "The bread was hard by morning."
+      },
+      {
+        "translation": "усердно",
+        "example": "She works hard every day."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "fair",
+    "translation": "справедливый",
+    "example": "",
+    "senses": [
+      {
+        "translation": "справедливый",
+        "example": "That sounds like a fair price."
+      },
+      {
+        "translation": "ярмарка",
+        "example": "We went to the book fair."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "bear",
+    "translation": "медведь",
+    "example": "",
+    "senses": [
+      {
+        "translation": "медведь",
+        "example": "We saw a bear from a distance."
+      },
+      {
+        "translation": "терпеть, выносить",
+        "example": "I can't bear that noise."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "present",
+    "translation": "подарок",
+    "example": "",
+    "senses": [
+      {
+        "translation": "подарок",
+        "example": "I got a present for my sister."
+      },
+      {
+        "translation": "присутствующий",
+        "example": "Everyone was present at the meeting."
+      },
+      {
+        "translation": "представлять",
+        "example": "I'll present the idea at the next meeting."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "record",
+    "translation": "запись, рекорд",
+    "example": "",
+    "senses": [
+      {
+        "translation": "запись, рекорд",
+        "example": "She broke the school record."
+      },
+      {
+        "translation": "записывать",
+        "example": "Can I record the lesson?"
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "matter",
+    "translation": "иметь значение",
+    "example": "",
+    "senses": [
+      {
+        "translation": "иметь значение",
+        "example": "It doesn't matter which bus you take."
+      },
+      {
+        "translation": "вопрос, дело",
+        "example": "We should discuss this matter tomorrow."
+      }
+    ]
+  },
+  {
+    "topic": "meanings",
+    "english": "turn",
+    "translation": "поворачивать",
+    "example": "",
+    "senses": [
+      {
+        "translation": "поворачивать",
+        "example": "Turn left at the bridge."
+      },
+      {
+        "translation": "очередь",
+        "example": "It's your turn to speak."
+      },
+      {
+        "translation": "становиться, менять цвет",
+        "example": "Leaves turn yellow in autumn."
+      }
+    ]
+  }
+]

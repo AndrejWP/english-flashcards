@@ -1,0 +1,965 @@
+[
+  {
+    "id": "present-simple",
+    "title": "Present Simple",
+    "group": "Present",
+    "description": "Привычки, факты и расписания.",
+    "pattern": "I work. He works. Do you work? She doesn't work.",
+    "exercises": [
+      {
+        "id": "present-simple-1",
+        "sentence": "She ___ to class by bus every day.",
+        "verb": "go",
+        "answers": [
+          [
+            "goes"
+          ]
+        ],
+        "explanation": "Every day указывает на привычку. С she добавляем -es к go."
+      },
+      {
+        "id": "present-simple-2",
+        "sentence": "They ___ coffee after dinner.",
+        "verb": "not drink",
+        "answers": [
+          [
+            "do not drink",
+            "don't drink"
+          ]
+        ],
+        "explanation": "В отрицании с they используем do not и начальную форму."
+      },
+      {
+        "id": "present-simple-3",
+        "sentence": "___ your brother ___ English?",
+        "verb": "speak",
+        "answers": [
+          [
+            "Does"
+          ],
+          [
+            "speak"
+          ]
+        ],
+        "explanation": "С your brother используем does, а speak остаётся в начальной форме."
+      },
+      {
+        "id": "present-simple-4",
+        "sentence": "The library ___ at ten on Saturdays.",
+        "verb": "open",
+        "answers": [
+          [
+            "opens"
+          ]
+        ],
+        "explanation": "Это расписание. Library в единственном числе, поэтому opens."
+      },
+      {
+        "id": "present-simple-5",
+        "sentence": "I usually ___ dinner at home.",
+        "verb": "have",
+        "answers": [
+          [
+            "have"
+          ]
+        ],
+        "explanation": "Usually обозначает обычное действие. С I окончание -s не нужно."
+      },
+      {
+        "id": "present-simple-6",
+        "sentence": "He ___ where the station is.",
+        "verb": "not know",
+        "answers": [
+          [
+            "does not know",
+            "doesn't know"
+          ]
+        ],
+        "explanation": "Know обозначает состояние. Для отрицания с he нужны does not и know."
+      }
+    ]
+  },
+  {
+    "id": "present-continuous",
+    "title": "Present Continuous",
+    "group": "Present",
+    "description": "Действие идёт сейчас или ситуация временная.",
+    "pattern": "I am working. She is working. Are they working?",
+    "exercises": [
+      {
+        "id": "present-continuous-1",
+        "sentence": "Look! It ___ outside.",
+        "verb": "snow",
+        "answers": [
+          [
+            "is snowing"
+          ]
+        ],
+        "explanation": "Look обращает внимание на действие, происходящее сейчас. С it используем is."
+      },
+      {
+        "id": "present-continuous-2",
+        "sentence": "We ___ with friends this week while our flat is being repaired.",
+        "verb": "stay",
+        "answers": [
+          [
+            "are staying"
+          ]
+        ],
+        "explanation": "Проживание у друзей временное. С we используем are и staying."
+      },
+      {
+        "id": "present-continuous-3",
+        "sentence": "I can't talk now. I ___ dinner.",
+        "verb": "cook",
+        "answers": [
+          [
+            "am cooking"
+          ]
+        ],
+        "explanation": "Действие идёт прямо сейчас. С I используем am."
+      },
+      {
+        "id": "present-continuous-4",
+        "sentence": "Why ___ you ___ a coat indoors right now?",
+        "verb": "wear",
+        "answers": [
+          [
+            "are"
+          ],
+          [
+            "wearing"
+          ]
+        ],
+        "explanation": "В вопросе с you are ставится перед подлежащим."
+      },
+      {
+        "id": "present-continuous-5",
+        "sentence": "The children ___ right now. They're in the garden.",
+        "verb": "not study",
+        "answers": [
+          [
+            "are not studying",
+            "aren't studying"
+          ]
+        ],
+        "explanation": "Right now указывает на текущий момент. С children нужны are not и studying."
+      },
+      {
+        "id": "present-continuous-6",
+        "sentence": "Your English ___ all the time this term.",
+        "verb": "improve",
+        "answers": [
+          [
+            "is improving"
+          ]
+        ],
+        "explanation": "Здесь важен текущий процесс улучшения в течение этого семестра."
+      }
+    ]
+  },
+  {
+    "id": "present-perfect",
+    "title": "Present Perfect",
+    "group": "Present",
+    "description": "Прошлое действие связано с настоящим.",
+    "pattern": "I have finished. She has finished. Have you finished?",
+    "exercises": [
+      {
+        "id": "present-perfect-1",
+        "sentence": "I ___ my keys, so I can't get inside.",
+        "verb": "lose",
+        "answers": [
+          [
+            "have lost"
+          ]
+        ],
+        "explanation": "Ключи потеряны раньше, но важен результат сейчас. Нужна третья форма lost."
+      },
+      {
+        "id": "present-perfect-2",
+        "sentence": "She ___ this book before.",
+        "verb": "read",
+        "answers": [
+          [
+            "has read"
+          ]
+        ],
+        "explanation": "Указывается опыт к настоящему моменту без точной даты. С she используем has."
+      },
+      {
+        "id": "present-perfect-3",
+        "sentence": "___ you ever ___ to Scotland?",
+        "verb": "be",
+        "answers": [
+          [
+            "Have"
+          ],
+          [
+            "been"
+          ]
+        ],
+        "explanation": "Ever спрашивает об опыте. Been — третья форма be."
+      },
+      {
+        "id": "present-perfect-4",
+        "sentence": "We ___ dinner yet.",
+        "verb": "not have",
+        "answers": [
+          [
+            "have not had",
+            "haven't had"
+          ]
+        ],
+        "explanation": "Yet указывает на ожидаемый результат к текущему моменту. Had — третья форма have."
+      },
+      {
+        "id": "present-perfect-5",
+        "sentence": "He ___ Anna since school.",
+        "verb": "know",
+        "answers": [
+          [
+            "has known"
+          ]
+        ],
+        "explanation": "Состояние началось в прошлом и продолжается. Know обычно не употребляется в Continuous."
+      },
+      {
+        "id": "present-perfect-6",
+        "sentence": "They ___ three exercises so far.",
+        "verb": "do",
+        "answers": [
+          [
+            "have done"
+          ]
+        ],
+        "explanation": "So far означает «к этому моменту». Done — третья форма do."
+      }
+    ]
+  },
+  {
+    "id": "present-perfect-continuous",
+    "title": "Present Perfect Continuous",
+    "group": "Present",
+    "description": "Действие началось раньше и всё ещё длится или только что закончилось.",
+    "pattern": "I have been working. She has been working.",
+    "exercises": [
+      {
+        "id": "present-perfect-continuous-1",
+        "sentence": "I ___ for over an hour, and the bus still isn't here.",
+        "verb": "wait",
+        "answers": [
+          [
+            "have been waiting"
+          ]
+        ],
+        "explanation": "Важна длительность ожидания, которое продолжается."
+      },
+      {
+        "id": "present-perfect-continuous-2",
+        "sentence": "She ___ all morning, so she's covered in paint.",
+        "verb": "paint",
+        "answers": [
+          [
+            "has been painting"
+          ]
+        ],
+        "explanation": "Прошедший процесс объясняет видимый результат сейчас."
+      },
+      {
+        "id": "present-perfect-continuous-3",
+        "sentence": "They ___ French for three years and are still taking lessons.",
+        "verb": "learn",
+        "answers": [
+          [
+            "have been learning"
+          ]
+        ],
+        "explanation": "Указана длительность продолжающегося процесса."
+      },
+      {
+        "id": "present-perfect-continuous-4",
+        "sentence": "___ you ___ the phone all this time?",
+        "verb": "use",
+        "answers": [
+          [
+            "Have"
+          ],
+          [
+            "been using"
+          ]
+        ],
+        "explanation": "Вопрос о том, сколько времени длится действие. После you остаётся been using."
+      },
+      {
+        "id": "present-perfect-continuous-5",
+        "sentence": "He ___ much recently, and he looks tired.",
+        "verb": "not sleep",
+        "answers": [
+          [
+            "has not been sleeping",
+            "hasn't been sleeping"
+          ]
+        ],
+        "explanation": "Речь о повторяющейся ситуации за последнее время, важен процесс."
+      },
+      {
+        "id": "present-perfect-continuous-6",
+        "sentence": "We've got flour on our hands because we ___ bread.",
+        "verb": "make",
+        "answers": [
+          [
+            "have been making"
+          ]
+        ],
+        "explanation": "Следы работы сейчас объясняются недавним процессом."
+      }
+    ]
+  },
+  {
+    "id": "past-simple",
+    "title": "Past Simple",
+    "group": "Past",
+    "description": "Законченные события в прошлом.",
+    "pattern": "I worked. She went. Did you work? He didn't go.",
+    "exercises": [
+      {
+        "id": "past-simple-1",
+        "sentence": "I ___ her at the station yesterday.",
+        "verb": "see",
+        "answers": [
+          [
+            "saw"
+          ]
+        ],
+        "explanation": "Yesterday указывает на законченный период. Saw — вторая форма see."
+      },
+      {
+        "id": "past-simple-2",
+        "sentence": "He ___ the email last night.",
+        "verb": "not send",
+        "answers": [
+          [
+            "did not send",
+            "didn't send"
+          ]
+        ],
+        "explanation": "После did not ставится начальная форма send."
+      },
+      {
+        "id": "past-simple-3",
+        "sentence": "What time ___ the film ___ yesterday?",
+        "verb": "begin",
+        "answers": [
+          [
+            "did"
+          ],
+          [
+            "begin"
+          ]
+        ],
+        "explanation": "В вопросе используем did, поэтому begin остаётся в начальной форме."
+      },
+      {
+        "id": "past-simple-4",
+        "sentence": "We ___ to a new flat in 2024.",
+        "verb": "move",
+        "answers": [
+          [
+            "moved"
+          ]
+        ],
+        "explanation": "In 2024 обозначает конкретное законченное время в прошлом."
+      },
+      {
+        "id": "past-simple-5",
+        "sentence": "They ___ twenty minutes ago.",
+        "verb": "leave",
+        "answers": [
+          [
+            "left"
+          ]
+        ],
+        "explanation": "Ago задаёт законченный момент. Left — вторая форма leave."
+      },
+      {
+        "id": "past-simple-6",
+        "sentence": "I ___ breakfast, put on my coat and left.",
+        "verb": "eat",
+        "answers": [
+          [
+            "ate"
+          ]
+        ],
+        "explanation": "Это последовательность завершённых действий в прошлом."
+      }
+    ]
+  },
+  {
+    "id": "past-continuous",
+    "title": "Past Continuous",
+    "group": "Past",
+    "description": "Процесс шёл в определённый момент прошлого.",
+    "pattern": "I was working. They were working. Were you working?",
+    "exercises": [
+      {
+        "id": "past-continuous-1",
+        "sentence": "At eight last night I ___ dinner.",
+        "verb": "cook",
+        "answers": [
+          [
+            "was cooking"
+          ]
+        ],
+        "explanation": "В восемь действие уже было в процессе."
+      },
+      {
+        "id": "past-continuous-2",
+        "sentence": "We ___ along the river when it started to rain.",
+        "verb": "walk",
+        "answers": [
+          [
+            "were walking"
+          ]
+        ],
+        "explanation": "Длительная прогулка служит фоном для короткого события."
+      },
+      {
+        "id": "past-continuous-3",
+        "sentence": "What ___ you ___ when I called?",
+        "verb": "do",
+        "answers": [
+          [
+            "were"
+          ],
+          [
+            "doing"
+          ]
+        ],
+        "explanation": "Вопрос о процессе в момент звонка. С you используем were."
+      },
+      {
+        "id": "past-continuous-4",
+        "sentence": "While I ___ the dishes, my brother was setting the table.",
+        "verb": "wash",
+        "answers": [
+          [
+            "was washing"
+          ]
+        ],
+        "explanation": "While связывает два шедших одновременно процесса."
+      },
+      {
+        "id": "past-continuous-5",
+        "sentence": "The children ___ at midnight. They were chatting.",
+        "verb": "not sleep",
+        "answers": [
+          [
+            "were not sleeping",
+            "weren't sleeping"
+          ]
+        ],
+        "explanation": "В указанный момент обычный процесс не происходил."
+      },
+      {
+        "id": "past-continuous-6",
+        "sentence": "She dropped her phone while she ___ off the bus.",
+        "verb": "get",
+        "answers": [
+          [
+            "was getting"
+          ]
+        ],
+        "explanation": "Короткое событие произошло в ходе другого действия."
+      }
+    ]
+  },
+  {
+    "id": "past-perfect",
+    "title": "Past Perfect",
+    "group": "Past",
+    "description": "Действие завершилось до другого момента в прошлом.",
+    "pattern": "I had finished. Had you finished?",
+    "exercises": [
+      {
+        "id": "past-perfect-1",
+        "sentence": "The train ___ by the time we got to the station.",
+        "verb": "leave",
+        "answers": [
+          [
+            "had left"
+          ]
+        ],
+        "explanation": "Поезд ушёл до нашего прибытия. Had плюс третья форма left."
+      },
+      {
+        "id": "past-perfect-2",
+        "sentence": "I couldn't open the door because I ___ my keys at home.",
+        "verb": "forget",
+        "answers": [
+          [
+            "had forgotten"
+          ]
+        ],
+        "explanation": "Сначала забыл ключи, потом не смог открыть дверь."
+      },
+      {
+        "id": "past-perfect-3",
+        "sentence": "She was hungry because she ___ lunch.",
+        "verb": "not have",
+        "answers": [
+          [
+            "had not had",
+            "hadn't had"
+          ]
+        ],
+        "explanation": "Обед не состоялся до момента в прошлом. Второе had — форма смыслового глагола."
+      },
+      {
+        "id": "past-perfect-4",
+        "sentence": "___ you ___ the report before the meeting started?",
+        "verb": "finish",
+        "answers": [
+          [
+            "Had"
+          ],
+          [
+            "finished"
+          ]
+        ],
+        "explanation": "Завершение отчёта проверяется относительно начала встречи."
+      },
+      {
+        "id": "past-perfect-5",
+        "sentence": "By nine o'clock, they ___ all the chairs away.",
+        "verb": "put",
+        "answers": [
+          [
+            "had put"
+          ]
+        ],
+        "explanation": "Действие уже завершилось к девяти. У put формы совпадают."
+      },
+      {
+        "id": "past-perfect-6",
+        "sentence": "It was the first time I ___ snow.",
+        "verb": "see",
+        "answers": [
+          [
+            "had seen"
+          ]
+        ],
+        "explanation": "Опыт рассматривается до момента в прошлом."
+      }
+    ]
+  },
+  {
+    "id": "past-perfect-continuous",
+    "title": "Past Perfect Continuous",
+    "group": "Past",
+    "description": "Длительность процесса до момента в прошлом.",
+    "pattern": "I had been working. Had they been working?",
+    "exercises": [
+      {
+        "id": "past-perfect-continuous-1",
+        "sentence": "He was tired because he ___ all night.",
+        "verb": "work",
+        "answers": [
+          [
+            "had been working"
+          ]
+        ],
+        "explanation": "Длительный процесс предшествует состоянию в прошлом."
+      },
+      {
+        "id": "past-perfect-continuous-2",
+        "sentence": "When the bus finally arrived, we ___ for nearly an hour.",
+        "verb": "wait",
+        "answers": [
+          [
+            "had been waiting"
+          ]
+        ],
+        "explanation": "Указана длительность ожидания до прибытия автобуса."
+      },
+      {
+        "id": "past-perfect-continuous-3",
+        "sentence": "The ground was wet because it ___ earlier that morning.",
+        "verb": "rain",
+        "answers": [
+          [
+            "had been raining"
+          ]
+        ],
+        "explanation": "Дождь как предшествующий процесс объясняет мокрую землю."
+      },
+      {
+        "id": "past-perfect-continuous-4",
+        "sentence": "How long ___ you ___ before you took a break?",
+        "verb": "study",
+        "answers": [
+          [
+            "had"
+          ],
+          [
+            "been studying"
+          ]
+        ],
+        "explanation": "Вопрос о длительности процесса до перерыва в прошлом."
+      },
+      {
+        "id": "past-perfect-continuous-5",
+        "sentence": "She ___ well for several nights before the exam.",
+        "verb": "not sleep",
+        "answers": [
+          [
+            "had not been sleeping",
+            "hadn't been sleeping"
+          ]
+        ],
+        "explanation": "Несколько ночей описывают длительность до прошлого события."
+      },
+      {
+        "id": "past-perfect-continuous-6",
+        "sentence": "They ___ the flat for months before they moved in.",
+        "verb": "renovate",
+        "answers": [
+          [
+            "had been renovating"
+          ]
+        ],
+        "explanation": "Ремонт шёл несколько месяцев перед переездом."
+      }
+    ]
+  },
+  {
+    "id": "future-simple",
+    "title": "Future Simple",
+    "group": "Future",
+    "description": "Решение сейчас, обещание или прогноз.",
+    "pattern": "I will work. Will she work? They won't work.",
+    "exercises": [
+      {
+        "id": "future-simple-1",
+        "sentence": "The phone is ringing. I ___ it.",
+        "verb": "answer",
+        "answers": [
+          [
+            "will answer",
+            "'ll answer"
+          ]
+        ],
+        "explanation": "Решение принято в момент речи. Используем will плюс начальную форму."
+      },
+      {
+        "id": "future-simple-2",
+        "sentence": "Don't worry. I ___ you as soon as I arrive.",
+        "verb": "call",
+        "answers": [
+          [
+            "will call",
+            "'ll call"
+          ]
+        ],
+        "explanation": "Это обещание. В придаточном после as soon as используется Present Simple."
+      },
+      {
+        "id": "future-simple-3",
+        "sentence": "I think they ___ the match tomorrow.",
+        "verb": "win",
+        "answers": [
+          [
+            "will win"
+          ]
+        ],
+        "explanation": "I think вводит прогноз."
+      },
+      {
+        "id": "future-simple-4",
+        "sentence": "___ you ___ me with this bag, please?",
+        "verb": "help",
+        "answers": [
+          [
+            "Will"
+          ],
+          [
+            "help"
+          ]
+        ],
+        "explanation": "Will you помогает оформить просьбу о действии."
+      },
+      {
+        "id": "future-simple-5",
+        "sentence": "I promise I ___ anyone your secret.",
+        "verb": "not tell",
+        "answers": [
+          [
+            "will not tell",
+            "won't tell"
+          ]
+        ],
+        "explanation": "Отрицательное обещание. Won't — сокращение will not."
+      },
+      {
+        "id": "future-simple-6",
+        "sentence": "I'm sure we ___ a solution.",
+        "verb": "find",
+        "answers": [
+          [
+            "will find"
+          ]
+        ],
+        "explanation": "Уверенное предположение о будущем."
+      }
+    ]
+  },
+  {
+    "id": "future-continuous",
+    "title": "Future Continuous",
+    "group": "Future",
+    "description": "Процесс будет идти в момент будущего.",
+    "pattern": "I will be working. Will they be working?",
+    "exercises": [
+      {
+        "id": "future-continuous-1",
+        "sentence": "At this time tomorrow we ___ over the Atlantic.",
+        "verb": "fly",
+        "answers": [
+          [
+            "will be flying",
+            "'ll be flying"
+          ]
+        ],
+        "explanation": "Воображаем конкретный момент завтра и действие в процессе."
+      },
+      {
+        "id": "future-continuous-2",
+        "sentence": "Don't call at seven. I ___ dinner then.",
+        "verb": "have",
+        "answers": [
+          [
+            "will be having",
+            "'ll be having"
+          ]
+        ],
+        "explanation": "Ужин будет в процессе в семь."
+      },
+      {
+        "id": "future-continuous-3",
+        "sentence": "___ you ___ the laptop this afternoon?",
+        "verb": "use",
+        "answers": [
+          [
+            "Will"
+          ],
+          [
+            "be using"
+          ]
+        ],
+        "explanation": "Вежливый вопрос о том, чем человек будет занят."
+      },
+      {
+        "id": "future-continuous-4",
+        "sentence": "At ten she ___ with a client.",
+        "verb": "talk",
+        "answers": [
+          [
+            "will be talking",
+            "'ll be talking"
+          ]
+        ],
+        "explanation": "Разговор будет происходить в десять."
+      },
+      {
+        "id": "future-continuous-5",
+        "sentence": "I ___ at noon tomorrow, so I can meet you.",
+        "verb": "not work",
+        "answers": [
+          [
+            "will not be working",
+            "won't be working"
+          ]
+        ],
+        "explanation": "Описываем, чем человек не будет занят в определённый момент."
+      },
+      {
+        "id": "future-continuous-6",
+        "sentence": "This time next week they ___ on the beach.",
+        "verb": "sit",
+        "answers": [
+          [
+            "will be sitting",
+            "'ll be sitting"
+          ]
+        ],
+        "explanation": "Действие представлено как процесс в конкретный момент будущего."
+      }
+    ]
+  },
+  {
+    "id": "future-perfect",
+    "title": "Future Perfect",
+    "group": "Future",
+    "description": "Действие завершится к моменту в будущем.",
+    "pattern": "I will have finished. Will she have finished?",
+    "exercises": [
+      {
+        "id": "future-perfect-1",
+        "sentence": "By Friday I ___ the first draft.",
+        "verb": "finish",
+        "answers": [
+          [
+            "will have finished",
+            "'ll have finished"
+          ]
+        ],
+        "explanation": "By Friday задаёт срок, к которому черновик будет готов."
+      },
+      {
+        "id": "future-perfect-2",
+        "sentence": "She ___ by the time we arrive.",
+        "verb": "leave",
+        "answers": [
+          [
+            "will have left",
+            "'ll have left"
+          ]
+        ],
+        "explanation": "Её уход завершится до нашего будущего прибытия."
+      },
+      {
+        "id": "future-perfect-3",
+        "sentence": "___ they ___ the work by six?",
+        "verb": "complete",
+        "answers": [
+          [
+            "Will"
+          ],
+          [
+            "have completed"
+          ]
+        ],
+        "explanation": "Проверяем завершённость к заданному сроку в будущем."
+      },
+      {
+        "id": "future-perfect-4",
+        "sentence": "I ___ ten books by the end of the year.",
+        "verb": "read",
+        "answers": [
+          [
+            "will have read",
+            "'ll have read"
+          ]
+        ],
+        "explanation": "Считаем результат к завершению года. Read — третья форма глагола."
+      },
+      {
+        "id": "future-perfect-5",
+        "sentence": "We ___ everything by noon if we start this late.",
+        "verb": "not pack",
+        "answers": [
+          [
+            "will not have packed",
+            "won't have packed"
+          ]
+        ],
+        "explanation": "Результат не будет достигнут к полудню."
+      },
+      {
+        "id": "future-perfect-6",
+        "sentence": "By 2030 the city ___ the first part of the new line.",
+        "verb": "build",
+        "answers": [
+          [
+            "will have built",
+            "'ll have built"
+          ]
+        ],
+        "explanation": "К указанному году ожидается готовый результат."
+      }
+    ]
+  },
+  {
+    "id": "future-perfect-continuous",
+    "title": "Future Perfect Continuous",
+    "group": "Future",
+    "description": "К будущему моменту процесс будет длиться определённое время.",
+    "pattern": "I will have been working for two hours.",
+    "exercises": [
+      {
+        "id": "future-perfect-continuous-1",
+        "sentence": "By six I ___ for eight hours.",
+        "verb": "work",
+        "answers": [
+          [
+            "will have been working",
+            "'ll have been working"
+          ]
+        ],
+        "explanation": "К шести наберётся восемь часов непрерывной работы."
+      },
+      {
+        "id": "future-perfect-continuous-2",
+        "sentence": "In May she ___ here for ten years.",
+        "verb": "teach",
+        "answers": [
+          [
+            "will have been teaching",
+            "'ll have been teaching"
+          ]
+        ],
+        "explanation": "К маю важна длительность преподавания, а не количество законченных уроков."
+      },
+      {
+        "id": "future-perfect-continuous-3",
+        "sentence": "By the time the train arrives, we ___ for two hours.",
+        "verb": "wait",
+        "answers": [
+          [
+            "will have been waiting",
+            "'ll have been waiting"
+          ]
+        ],
+        "explanation": "Длительность ожидания измеряется на момент прибытия поезда."
+      },
+      {
+        "id": "future-perfect-continuous-4",
+        "sentence": "Next month they ___ the flat for a year.",
+        "verb": "renovate",
+        "answers": [
+          [
+            "will have been renovating",
+            "'ll have been renovating"
+          ]
+        ],
+        "explanation": "Акцент на длительности процесса к следующему месяцу."
+      },
+      {
+        "id": "future-perfect-continuous-5",
+        "sentence": "How long ___ you ___ here by the end of May?",
+        "verb": "live",
+        "answers": [
+          [
+            "will"
+          ],
+          [
+            "have been living"
+          ]
+        ],
+        "explanation": "Вопрос о том, сколько к концу мая будет длиться проживание."
+      },
+      {
+        "id": "future-perfect-continuous-6",
+        "sentence": "By nine he ___ for twenty minutes.",
+        "verb": "run",
+        "answers": [
+          [
+            "will have been running",
+            "'ll have been running"
+          ]
+        ],
+        "explanation": "К девяти процесс бега будет идти двадцать минут."
+      }
+    ]
+  }
+]

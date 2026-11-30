@@ -7,10 +7,17 @@ service cloud.firestore {
 
     function validCard() {
       let data = request.resource.data;
-      return data.keys().hasOnly(['english', 'translation', 'example'])
+      let details = data.get('details', {});
+      return data.keys().hasOnly(['english', 'translation', 'example', 'details'])
         && data.english is string && data.english.size() > 0
         && data.translation is string && data.translation.size() > 0
-        && data.example is string;
+        && data.example is string
+        && details is map
+        && details.keys().hasOnly(['senses', 'forms', 'note', 'references'])
+        && details.get('senses', []) is list && details.get('senses', []).size() <= 48
+        && details.get('forms', []) is list && details.get('forms', []).size() <= 3
+        && details.get('note', '') is string
+        && details.get('references', []) is list && details.get('references', []).size() <= 4;
     }
 
     function validReview() {

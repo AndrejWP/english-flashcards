@@ -96,8 +96,10 @@ export async function connectCloud(config, modules) {
       const collection = userCollection(uid, "cards");
       for (let offset = 0; offset < cards.length; offset += 400) {
         const batch = firestore.writeBatch(database);
-        for (const { id, ...card } of cards.slice(offset, offset + 400)) {
-          batch.set(firestore.doc(collection, id), card);
+        for (const { id, english, translation, example = "", details } of cards.slice(offset, offset + 400)) {
+          const card = { english, translation, example };
+          if (details && Object.keys(details).length) card.details = details;
+          batch.set(firestore.doc(collection, id), card, { merge: true });
         }
         await batch.commit();
       }
@@ -109,6 +111,21 @@ export async function connectCloud(config, modules) {
         const updated = nextReview(existing.data(), correct);
         transaction.set(document, updated);
         return updated;
+      });
+    },
+    async carryCatalogReviews(uid, links) {
+      if (!links.length) return;
+      const collection = userCollection(uid, "reviews");
+      await firestore.runTransaction(database, async (transaction) => {
+        const changes = await Promise.all(links.map(async ({ id, legacyId }) => {
+          const previous = firestore.doc(collection, legacyId);
+          const target = firestore.doc(collection, id);
+          const [old, current] = await Promise.all([transaction.get(previous), transaction.get(target)]);
+          return { target, review: old.data(), exists: current.exists() };
+        }));
+        for (const { target, review, exists } of changes) {
+          if (review && !exists) transaction.set(target, review);
+        }
       });
     },
   };

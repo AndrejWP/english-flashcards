@@ -67,7 +67,9 @@ function trackCard(account, card) {
 }
 
 async function writeCard(account, english) {
-  const card = { id: randomUUID(), english, translation: "проверка", example: "" };
+  const card = { id: randomUUID(), english, translation: "проверка", example: "", details: {
+    senses: [{ translation: "сосед", definition: "A person who lives nearby.", example: "My neighbour is away.", pos: "существительное" }],
+  } };
   trackCard(account, card);
   await cloud.saveCards(account.localId, [card]);
   const review = await cloud.saveReview(account.localId, card, true);
@@ -99,7 +101,19 @@ try {
   const returning = { localId: returningUser.uid, idToken: await returningUser.getIdToken() };
   const [myCards, myReviews] = await readProfile(returning);
   assert.equal(myCards.documents?.[0]?.fields?.english?.stringValue, card.english);
+  assert.equal(myCards.documents?.[0]?.fields?.details?.mapValue?.fields?.senses?.arrayValue?.values?.[0]?.mapValue?.fields?.example?.stringValue, card.details.senses[0].example);
   assert.equal(myReviews.documents?.[0]?.fields?.nextAt?.integerValue, String(review.nextAt));
+
+  const catalogueEntry = { ...card, id: "catalog:test:" + card.id };
+  documents.push({ path: "users/" + first.localId + "/reviews/" + catalogueEntry.id, account: first });
+  await cloud.carryCatalogReviews(first.localId, [{ id: catalogueEntry.id, legacyId: card.id }]);
+  const sourceReviewPath = "users/" + first.localId + "/reviews/" + catalogueEntry.id;
+  assert.equal((await firestore(sourceReviewPath, returning, "GET")).fields.rating.stringValue, "known");
+  await cloud.saveReview(first.localId, catalogueEntry, false);
+  await cloud.carryCatalogReviews(first.localId, [{ id: catalogueEntry.id, legacyId: card.id }]);
+  assert.equal((await firestore(sourceReviewPath, returning, "GET")).fields.rating.stringValue, "again");
+  assert.equal((await firestore("users/" + first.localId + "/reviews/" + card.id, returning, "GET")).fields.rating.stringValue, "known");
+  console.log("Dictionary details persist and catalogue reviews remain separate from personal reviews.");
 
   const anotherUser = await keepAccount(await cloud.registerNickname(testNickname(), randomUUID()));
   const [otherCards, otherReviews] = await readProfile(anotherUser);

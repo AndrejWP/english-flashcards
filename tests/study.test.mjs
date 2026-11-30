@@ -1,0 +1,78 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import test from "node:test";
+import { buildCatalog, searchCards } from "../catalog.js";
+import { checkBlanks, resolvedSentence } from "../grammar.js";
+import { dictionarySenses, lookupWord } from "../lexicon.js";
+import { practicePool } from "../practice.js";
+import { extractPhrases } from "../scripts/update-phrases.mjs";
+import { identifyCards, isMastered, nextReview } from "../study.js";
+
+test("the same word has an independent catalogue and personal review", async () => {
+  const [personal] = await identifyCards([{ english: "take", translation: "брать", example: "" }]);
+  personal.origin = "personal";
+  const [catalogue] = buildCatalog([], [personal]);
+  const cards = [catalogue, personal];
+  const now = 1700000000000;
+  const old = { step: 3, rating: "known", nextAt: now + 86400000 };
+  const reviews = new Map([[catalogue.id, old]]);
+
+  assert.notEqual(catalogue.id, personal.id);
+  assert.deepEqual(practicePool(cards, reviews, { source: "personal", filter: "due" }, now), [personal]);
+  assert.deepEqual(practicePool(cards, reviews, { source: "catalog", filter: "mastered" }, now), [catalogue]);
+  assert.deepEqual(practicePool(cards, reviews, { source: "catalog", filter: "due" }, old.nextAt), [catalogue]);
+  reviews.set(catalogue.id, nextReview(old, false, old.nextAt));
+  assert.equal(isMastered(reviews.get(catalogue.id)), false);
+  assert.deepEqual(practicePool(cards, reviews, { source: "personal", filter: "difficult" }, now), []);
+  assert.deepEqual(searchCards(cards, "брать"), cards);
+});
+
+test("dictionary examples stay with their own senses", async () => {
+  const entries = [{
+    partOfSpeech: "noun",
+    senses: [
+      { definition: "A financial institution.", translations: [{ language: { code: "ru" }, word: "банк" }] },
+      { definition: "The land beside a river.", translations: [{ language: { code: "ru" }, word: "берег" }],
+        examples: ["We sat on the river bank."] },
+      { tags: ["archaic"], definition: "An outdated sense." },
+    ],
+  }];
+  const senses = dictionarySenses(entries);
+  assert.deepEqual(senses.map(sense => sense.translation), ["банк", "берег"]);
+  const word = await lookupWord("bank", [], async () => ({ ok: true, json: async () => ({ entries }) }));
+  assert.equal(word.translation, "банк");
+  assert.equal(word.example, "");
+  assert.equal(word.details.senses[1].example, "We sat on the river bank.");
+});
+
+test("pronoun and contraction variants work with individual blanks", () => {
+  const accepted = [["Did"], ["not go", "didn't go"]];
+  assert.deepEqual(checkBlanks(["did", " DIDN’T GO "], accepted), [true, true]);
+  assert.deepEqual(checkBlanks(["does", "didn't go"], accepted), [false, true]);
+  assert.equal(resolvedSentence("What ___ you ___ yesterday?", [["did"], ["buy"]]), "What did you buy yesterday?");
+});
+
+test("every authored tense exercise has the expected number of blanks", async () => {
+  const groups = JSON.parse(await readFile(new URL("../data/grammar.json", import.meta.url), "utf8"));
+  assert.equal(groups.length, 12);
+  for (const { exercises } of groups) {
+    for (const exercise of exercises) {
+      assert.equal(exercise.sentence.match(/___/g).length, exercise.answers.length);
+      assert.ok(exercise.answers.every(options => options.length > 0));
+    }
+  }
+});
+
+test("Tatoeba import keeps both attribution links and accepts direct Russian translations", () => {
+  const result = extractPhrases({ data: [{
+    id: 12, text: "Could you open the window, please?", translations: [[
+      { id: 13, lang: "rus", text: "Не могли бы вы открыть окно?" },
+    ]],
+  }, {
+    id: 14, text: "Could you find me a seat?", translations: [[
+      { id: 15, lang: "rus", text: "Можешь найти мне место?", is_direct: false },
+    ]],
+  }] }, "could you");
+  assert.equal(result.length, 1);
+  assert.deepEqual(result[0].references.map(source => source.url.split("/").at(-1)), ["12", "13"]);
+});

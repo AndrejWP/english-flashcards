@@ -7,6 +7,14 @@ on:
     paths:
       - ".github/workflows/cloud-sync.yml"
       - "tests/cloud-sync.mjs"
+      - "tests/study.test.mjs"
+      - "catalog.js"
+      - "lexicon.js"
+      - "grammar.js"
+      - "practice.js"
+      - "study.js"
+      - "data/catalog.json"
+      - "data/grammar.json"
       - "cloud.js"
       - "nickname.js"
       - "firebase-config.js"
@@ -27,4 +35,5 @@ jobs:
         with:
           node-version: "24"
       - run: npm install --no-save --ignore-scripts --package-lock=false firebase@13.4.0
+      - run: node --test tests/study.test.mjs
       - run: node tests/cloud-sync.mjs
