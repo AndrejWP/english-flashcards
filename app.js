@@ -1,5 +1,5 @@
 import { wireAuth } from "./auth-ui.js";
-import { loadCatalog, searchCards, topics } from "./catalog.js";
+import { loadCatalog, searchCards, topics } from "./catalog.js?v=4";
 import { createGrammarView } from "./grammar-view.js";
 import { lookupWord } from "./lexicon.js";
 import { isNicknameAccount } from "./nickname.js";

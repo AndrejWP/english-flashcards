@@ -58,7 +58,7 @@ async function optionalFeed(url, options = {}) {
 
 export async function loadCatalog(onReady) {
   const [starter, data, bundled] = await Promise.all([
-    fetch("./cards.tsv"), fetch("./data/catalog.json"), optionalFeed("./data/community.json"),
+    fetch("./cards.tsv"), fetch("./data/catalog.json"), optionalFeed("./data/community.json", { cache: "no-cache" }),
   ]);
   if (!starter.ok || !data.ok) throw new Error("Catalogue unavailable");
   const previous = await identifyCards(parseCards(await starter.text(), "tsv").cards);
