@@ -66,7 +66,7 @@ async function requestPhrases(search, query) {
 async function fetchPhrases(query) {
   const search = new URL("https://api.tatoeba.org/v1/sentences");
   search.search = new URLSearchParams({
-    lang: "eng", q: '"' + query + '"', "trans:lang": "rus",
+    lang: "eng", q: '"' + query + '"', "trans:lang": "rus", sort: "words",
   });
   try {
     const cards = await requestPhrases(search, query);
