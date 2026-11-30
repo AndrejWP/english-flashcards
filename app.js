@@ -1,5 +1,6 @@
 import { firebaseConfig } from "./firebase-config.js";
-import { connectCloud } from "./cloud.js";
+import { connectCloud } from "./cloud.js?v=2";
+import { isNicknameAccount } from "./nickname.js";
 import {
   cardsAsTsv, choiceOptions, combineCards, identifyCards, isDue, isMastered,
   matchesEnglish, nextReview, parseCards, shuffle,
@@ -11,11 +12,12 @@ const deckButtons = Array.from(document.querySelectorAll("[data-deck]"));
 const authForm = get("auth-form");
 const importForm = get("add-words");
 const fileInput = get("import-file");
+const migrationForm = get("migration-form");
 let cloud = null;
 let session = null;
 let unsubscribe = [];
 let shared = [];
-let registering = false;
+let legacySignIn = false;
 let sharedError = "";
 
 function showStatus(id, message) {
@@ -59,9 +61,15 @@ function render() {
   get("progress-container").hidden = !session;
   get("study").hidden = !session;
   get("manage-words").hidden = !session?.ready;
+  const legacyAccount = session?.account && !isNicknameAccount(session.account);
+  get("legacy-migration").hidden = !legacyAccount;
   if (!session) return;
 
-  const { account, mode, deck, ready, round, saving } = session;
+  const { account, mode, deck, ready, round, saving, migrating, importing } = session;
+  get("study").inert = migrating;
+  get("manage-words").inert = migrating;
+  get("sign-out").disabled = migrating;
+  get("migration-submit").disabled = !ready || saving || migrating || importing;
   const card = round.cards[round.index];
   const candidates = allCards(session);
   const mastered = candidates.filter(({ id }) => isMastered(session.reviews.get(id))).length;
@@ -170,20 +178,24 @@ function activate(account, demo = false) {
   fileInput.value = "";
   fileInput.disabled = false;
   importForm.querySelector('button[type="submit"]').disabled = false;
+  migrationForm.reset();
+  get("legacy-migration").open = false;
+  get("migration-nickname").value = account?.displayName ?? "";
   showStatus("import-status", "");
+  showStatus("migration-status", "");
   showStatus("sync-status", demo ? "Демо. Слова и результаты действуют до выхода из демо." : "");
 
   if (!account && !demo) {
     session = null;
     get("password").value = "";
-    setAuthMode(false);
+    setLegacyMode(false);
     render();
     return;
   }
 
   const active = {
     account, personal: [], reviews: new Map(), mode: "cards",
-    deck: "due", ready: demo, saving: false, importing: false,
+    deck: "due", ready: demo, saving: false, importing: false, migrating: false,
   };
   session = active;
   startRound();
@@ -267,16 +279,19 @@ async function grade(correct, selected = "") {
   }
 }
 
-function authError(error) {
+function authError(error, legacy = false, fallback = "Сервис входа недоступен. Попробуй ещё раз.") {
+  const invalidCredentials = legacy ? "Проверь почту и пароль." : "Проверь ник и пароль.";
   const messages = {
-    "auth/email-already-in-use": "На эту почту уже зарегистрирован профиль. Попробуй войти.",
+    "app/invalid-nickname": "Введи ник длиной от 1 до 32 символов.",
+    "auth/email-already-in-use": "Этот ник уже занят. Если он твой, нажми «Войти».",
     "auth/weak-password": "В пароле должно быть хотя бы шесть символов.",
     "auth/invalid-email": "Проверь адрес почты.",
-    "auth/invalid-credential": "Проверь почту и пароль.",
+    "auth/invalid-credential": invalidCredentials,
+    "auth/wrong-password": invalidCredentials,
+    "auth/user-not-found": invalidCredentials,
     "auth/too-many-requests": "Слишком много попыток. Попробуй позже.",
-    "auth/operation-not-allowed": "В Firebase ещё нужно включить вход по почте и паролю.",
   };
-  return messages[error.code] ?? "Сервис входа недоступен. Попробуй ещё раз.";
+  return messages[error.code] ?? fallback;
 }
 
 async function addWords(text, format) {
@@ -287,6 +302,7 @@ async function addWords(text, format) {
   submit.disabled = true;
   fileInput.disabled = true;
   showStatus("import-status", "Добавляю слова…");
+  render();
   try {
     const parsed = parseCards(text, format);
     const identified = await identifyCards(parsed.cards);
@@ -322,6 +338,7 @@ async function addWords(text, format) {
     if (session === active) {
       submit.disabled = false;
       fileInput.disabled = false;
+      render();
     }
   }
 }
@@ -383,45 +400,47 @@ get("sign-out").addEventListener("click", async () => {
     showStatus("sync-status", "Не удалось выйти. Попробуй ещё раз.");
   }
 });
-function setAuthMode(create) {
-  registering = create;
-  get("nickname-field").hidden = !registering;
-  get("nickname").required = registering;
-  get("password").autocomplete = registering ? "new-password" : "current-password";
-  get("auth-submit").textContent = registering ? "Зарегистрироваться" : "Войти";
-  get("auth-toggle").textContent = registering ? "Уже есть профиль" : "Создать профиль";
-  get("reset-password").hidden = registering;
+function setLegacyMode(enabled) {
+  legacySignIn = enabled;
+  get("nickname-field").hidden = enabled;
+  get("nickname").disabled = enabled;
+  get("legacy-email-field").hidden = !enabled;
+  get("email").disabled = !enabled;
+  get("register-profile").hidden = enabled;
+  get("reset-password").hidden = !enabled;
+  get("legacy-toggle").textContent = enabled ? "Вернуться ко входу по нику" : "Войти в старый профиль";
+  get("password").value = "";
   showStatus("auth-status", "");
 }
 
-get("auth-toggle").addEventListener("click", () => setAuthMode(!registering));
+get("legacy-toggle").addEventListener("click", () => {
+  setLegacyMode(!legacySignIn);
+  get(legacySignIn ? "email" : "nickname").focus();
+});
 authForm.addEventListener("submit", async (event) => {
   event.preventDefault();
-  const nickname = get("nickname").value.trim();
-  if (registering && !nickname) {
-    showStatus("auth-status", "Введи ник для своего профиля.");
-    return;
-  }
-  const email = get("email").value.trim();
+  const nickname = get("nickname").value;
   const password = get("password").value;
-  const submit = get("auth-submit");
-  submit.disabled = true;
+  const buttons = authForm.querySelectorAll("button");
+  for (const button of buttons) button.disabled = true;
   showStatus("auth-status", "");
   try {
-    if (registering) {
-      const account = await cloud.register(nickname, email, password);
+    if (legacySignIn) {
+      await cloud.signIn(get("email").value.trim(), password);
+    } else if (event.submitter?.id === "register-profile") {
+      const account = await cloud.registerNickname(nickname, password);
       if (session?.account?.uid === account.uid) {
         session.account = account;
         render();
       }
     } else {
-      await cloud.signIn(email, password);
+      await cloud.signInNickname(nickname, password);
     }
     get("password").value = "";
   } catch (error) {
-    showStatus("auth-status", authError(error));
+    showStatus("auth-status", authError(error, legacySignIn));
   } finally {
-    submit.disabled = false;
+    for (const button of buttons) button.disabled = false;
   }
 });
 get("reset-password").addEventListener("click", async () => {
@@ -431,7 +450,31 @@ get("reset-password").addEventListener("click", async () => {
     await cloud.resetPassword(email.value.trim());
     showStatus("auth-status", "Если профиль существует, письмо для сброса пароля придёт на эту почту.");
   } catch (error) {
-    showStatus("auth-status", authError(error));
+    showStatus("auth-status", authError(error, true));
+  }
+});
+
+migrationForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const active = session;
+  if (!active?.ready || !active.account || isNicknameAccount(active.account)) return;
+  if (active.saving || active.importing || active.migrating) return;
+  active.migrating = true;
+  render();
+  showStatus("migration-status", "Переношу карточки и прогресс…");
+
+  const nickname = get("migration-nickname").value;
+  const password = get("migration-password").value;
+  try {
+    await cloud.migrateLegacy(active.account.uid, nickname, password);
+  } catch (error) {
+    if (session === active) {
+      const message = authError(error, false, "Перенос прервался. Попробуй ещё раз с тем же ником и паролем.");
+      showStatus("migration-status", message);
+    }
+  } finally {
+    active.migrating = false;
+    if (session === active) render();
   }
 });
 

@@ -48,6 +48,7 @@
     .field { display: grid; gap: .25rem; }
     .field label { font-size: .9rem; font-weight: 650; }
     .account-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .text-button { justify-self: start; padding: .2rem 0; border: 0; background: transparent; color: var(--accent); text-decoration: underline; font-size: .9rem; }
     .modes { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .85rem; }
     .study-actions { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .4rem; }
     #demo { margin-top: .65rem; }
@@ -143,27 +144,45 @@
 
     <section class="profile-setup" id="sign-in-panel" aria-label="Вход в профиль">
       <form id="auth-form" hidden>
-        <div class="field" id="nickname-field" hidden>
+        <div class="field" id="nickname-field">
           <label for="nickname">Ник</label>
-          <input id="nickname" type="text" autocomplete="nickname">
+          <input id="nickname" name="username" type="text" autocomplete="username" autocapitalize="off" spellcheck="false" required>
         </div>
-        <div class="field">
-          <label for="email">Почта</label>
-          <input id="email" type="email" autocomplete="email" required>
+        <div class="field" id="legacy-email-field" hidden>
+          <label for="email">Почта старого профиля</label>
+          <input id="email" type="email" autocomplete="username" required disabled>
         </div>
         <div class="field">
           <label for="password">Пароль</label>
-          <input id="password" type="password" autocomplete="current-password" required>
+          <input id="password" name="password" type="password" autocomplete="current-password" minlength="6" required>
         </div>
         <div class="account-actions">
           <button class="control primary" id="auth-submit" type="submit">Войти</button>
-          <button class="control" id="auth-toggle" type="button">Создать профиль</button>
-          <button class="control" id="reset-password" type="button">Сбросить пароль</button>
+          <button class="control" id="register-profile" type="submit">Создать профиль</button>
+          <button class="control" id="reset-password" type="button" hidden>Сбросить пароль</button>
         </div>
+        <button class="text-button" id="legacy-toggle" type="button">Войти в старый профиль</button>
       </form>
       <p class="notice" id="auth-status" role="status" hidden></p>
       <button class="control" id="demo" type="button">Попробовать карточки</button>
     </section>
+
+    <details id="legacy-migration" hidden>
+      <summary>Перейти на вход по нику</summary>
+      <form id="migration-form">
+        <p>Карточки и отметки появятся в профиле с этим ником. Если ты уже создал его, введи пароль от него.</p>
+        <div class="field">
+          <label for="migration-nickname">Ник</label>
+          <input id="migration-nickname" name="username" type="text" autocomplete="username" autocapitalize="off" spellcheck="false" required>
+        </div>
+        <div class="field">
+          <label for="migration-password">Пароль для входа по нику</label>
+          <input id="migration-password" name="password" type="password" autocomplete="new-password" minlength="6" required>
+        </div>
+        <button class="control primary" id="migration-submit" type="submit">Перенести карточки и прогресс</button>
+        <p id="migration-status" role="status" hidden></p>
+      </form>
+    </details>
 
     <section id="study" aria-label="Повторение слов" hidden>
       <div class="modes" role="group" aria-label="Способ повторения">
@@ -246,6 +265,6 @@
     <noscript><p>Включи JavaScript в браузере, чтобы пользоваться карточками.</p></noscript>
   </main>
 
-  <script type="module" src="./app.js"></script>
+  <script type="module" src="./app.js?v=2"></script>
 </body>
 </html>

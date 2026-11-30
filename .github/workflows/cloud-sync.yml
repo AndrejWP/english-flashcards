@@ -7,6 +7,8 @@ on:
     paths:
       - ".github/workflows/cloud-sync.yml"
       - "tests/cloud-sync.mjs"
+      - "cloud.js"
+      - "nickname.js"
       - "firebase-config.js"
       - "firestore.rules"
 
@@ -24,4 +26,5 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: "24"
+      - run: npm install --no-save --ignore-scripts --package-lock=false firebase@13.4.0
       - run: node tests/cloud-sync.mjs
