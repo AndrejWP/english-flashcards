@@ -1,4 +1,347 @@
 {
-  "updatedAt": null,
-  "cards": []
+  "updatedAt": "2026-11-30",
+  "cards": [
+    {
+      "key": "10553437",
+      "topic": "community",
+      "english": "Help me clean up.",
+      "translation": "Помоги мне с уборкой.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 10553437",
+          "url": "https://tatoeba.org/en/sentences/show/10553437",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10556587",
+          "url": "https://tatoeba.org/en/sentences/show/10556587",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10553428",
+      "topic": "community",
+      "english": "Help me move it.",
+      "translation": "Помоги мне его подвинуть.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 10553428",
+          "url": "https://tatoeba.org/en/sentences/show/10553428",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10293845",
+          "url": "https://tatoeba.org/en/sentences/show/10293845",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10553427",
+      "topic": "community",
+      "english": "Help me push it.",
+      "translation": "Помоги мне его отодвинуть.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 10553427",
+          "url": "https://tatoeba.org/en/sentences/show/10553427",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10293849",
+          "url": "https://tatoeba.org/en/sentences/show/10293849",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10306281",
+      "topic": "community",
+      "english": "You help me too.",
+      "translation": "Ты мне тоже помогаешь.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 10306281",
+          "url": "https://tatoeba.org/en/sentences/show/10306281",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10289099",
+          "url": "https://tatoeba.org/en/sentences/show/10289099",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9390119",
+      "topic": "community",
+      "english": "Nothing will help me.",
+      "translation": "Мне ничего не поможет.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 9390119",
+          "url": "https://tatoeba.org/en/sentences/show/9390119",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 11857696",
+          "url": "https://tatoeba.org/en/sentences/show/11857696",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9251237",
+      "topic": "community",
+      "english": "Help me up, please.",
+      "translation": "Помоги мне встать, пожалуйста.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 9251237",
+          "url": "https://tatoeba.org/en/sentences/show/9251237",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 7983719",
+          "url": "https://tatoeba.org/en/sentences/show/7983719",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13677770",
+      "topic": "community",
+      "english": "Could you perhaps come?",
+      "translation": "Может быть, ты мог бы прийти?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 13677770",
+          "url": "https://tatoeba.org/en/sentences/show/13677770",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 13678786",
+          "url": "https://tatoeba.org/en/sentences/show/13678786",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13677762",
+      "topic": "community",
+      "english": "Could you possibly come?",
+      "translation": "Может быть, ты мог бы прийти?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 13677762",
+          "url": "https://tatoeba.org/en/sentences/show/13677762",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 13678786",
+          "url": "https://tatoeba.org/en/sentences/show/13678786",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13452283",
+      "topic": "community",
+      "english": "Who could you ask?",
+      "translation": "У кого можно было бы спросить?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 13452283",
+          "url": "https://tatoeba.org/en/sentences/show/13452283",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 13452275",
+          "url": "https://tatoeba.org/en/sentences/show/13452275",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11928252",
+      "topic": "community",
+      "english": "Could you verify this?",
+      "translation": "Ты не мог бы это проверить?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 11928252",
+          "url": "https://tatoeba.org/en/sentences/show/11928252",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 11928787",
+          "url": "https://tatoeba.org/en/sentences/show/11928787",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11915510",
+      "topic": "community",
+      "english": "Could you fix it?",
+      "translation": "Ты не мог бы это починить?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 11915510",
+          "url": "https://tatoeba.org/en/sentences/show/11915510",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 11916208",
+          "url": "https://tatoeba.org/en/sentences/show/11916208",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10928465",
+      "topic": "community",
+      "english": "Could you ask her?",
+      "translation": "Вы можете у неё попросить?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 10928465",
+          "url": "https://tatoeba.org/en/sentences/show/10928465",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 8852440",
+          "url": "https://tatoeba.org/en/sentences/show/8852440",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10748107",
+      "topic": "community",
+      "english": "Could you speak up?",
+      "translation": "Вы не могли бы говорить громче?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 10748107",
+          "url": "https://tatoeba.org/en/sentences/show/10748107",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 3569820",
+          "url": "https://tatoeba.org/en/sentences/show/3569820",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9466401",
+      "topic": "community",
+      "english": "Could you hug me?",
+      "translation": "Ты не мог бы меня обнять?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 9466401",
+          "url": "https://tatoeba.org/en/sentences/show/9466401",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 9476745",
+          "url": "https://tatoeba.org/en/sentences/show/9476745",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9234893",
+      "topic": "community",
+      "english": "How could you forget?",
+      "translation": "Как вы могли забыть?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 9234893",
+          "url": "https://tatoeba.org/en/sentences/show/9234893",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 5180807",
+          "url": "https://tatoeba.org/en/sentences/show/5180807",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9180806",
+      "topic": "community",
+      "english": "Could you come today?",
+      "translation": "Ты не мог бы сегодня прийти?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 9180806",
+          "url": "https://tatoeba.org/en/sentences/show/9180806",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 9180840",
+          "url": "https://tatoeba.org/en/sentences/show/9180840",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4048962",
+      "topic": "community",
+      "english": "Where's the train station?",
+      "translation": "Где железнодорожная станция?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 4048962",
+          "url": "https://tatoeba.org/en/sentences/show/4048962",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 675942",
+          "url": "https://tatoeba.org/en/sentences/show/675942",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1460446",
+      "topic": "community",
+      "english": "Is this the train station?",
+      "translation": "Это вокзал?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · 1460446",
+          "url": "https://tatoeba.org/en/sentences/show/1460446",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 2551977",
+          "url": "https://tatoeba.org/en/sentences/show/2551977",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    }
+  ]
 }
