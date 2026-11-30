@@ -45,25 +45,31 @@ export function buildCatalog(cards, previous = []) {
   }))];
 }
 
-async function optionalFeed() {
-  const response = await fetch("https://raw.githubusercontent.com/AndrejWP/english-flashcards/main/data/community.json", {
-    signal: AbortSignal.timeout(6000),
-    cache: "no-cache",
-  });
-  if (!response.ok) return null;
-  const feed = await response.json();
-  return Array.isArray(feed.cards) ? feed : null;
+async function optionalFeed(url, options = {}) {
+  try {
+    const response = await fetch(url, options);
+    if (!response.ok) return null;
+    const feed = await response.json();
+    return Array.isArray(feed.cards) ? feed : null;
+  } catch {
+    return null;
+  }
 }
 
 export async function loadCatalog(onReady) {
-  const [starter, data] = await Promise.all([fetch("./cards.tsv"), fetch("./data/catalog.json")]);
+  const [starter, data, bundled] = await Promise.all([
+    fetch("./cards.tsv"), fetch("./data/catalog.json"), optionalFeed("./data/community.json"),
+  ]);
   if (!starter.ok || !data.ok) throw new Error("Catalogue unavailable");
   const previous = await identifyCards(parseCards(await starter.text(), "tsv").cards);
   const base = await data.json();
-  onReady(buildCatalog(base, previous));
+  onReady(buildCatalog([...base, ...(bundled?.cards ?? [])], previous), bundled?.updatedAt);
 
-  const community = await optionalFeed().catch(() => null);
-  if (community?.cards.length) onReady(buildCatalog([...base, ...community.cards], previous), community.updatedAt);
+  const source = "https://raw.githubusercontent.com/AndrejWP/english-flashcards/main/data/community.json";
+  const community = await optionalFeed(source, { signal: AbortSignal.timeout(6000), cache: "no-cache" });
+  if (community?.cards.length > (bundled?.cards.length ?? 0)) {
+    onReady(buildCatalog([...base, ...community.cards], previous), community.updatedAt);
+  }
 }
 
 export function formAnswerMatches(answer, forms) {
