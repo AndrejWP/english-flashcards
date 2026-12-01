@@ -2,10 +2,11 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { buildCatalog, searchCards } from "../catalog.js";
+import { generatedQuestions, tenseRound } from "../grammar-exercises.js";
 import { checkBlanks, resolvedSentence } from "../grammar.js";
 import { dictionarySenses, lookupWord } from "../lexicon.js";
 import { dailyPlan, practicePool } from "../practice.js";
-import { extractPhrases } from "../scripts/update-phrases.mjs";
+import { dictionaryCard, extendFeed, extractPhrases } from "../scripts/update-phrases.mjs";
 import { identifyCards, isMastered, nextReview } from "../study.js";
 import { lookupWordList, parseWordList } from "../word-list.js";
 
@@ -121,6 +122,60 @@ test("every authored tense exercise has the expected number of blanks", async ()
       assert.ok(exercise.answers.every(options => options.length > 0));
     }
   }
+});
+
+test("all twelve tenses offer a fresh six-question variant", async () => {
+  const groups = JSON.parse(await readFile(new URL("../data/grammar.json", import.meta.url), "utf8"));
+  const catalogue = buildCatalog(JSON.parse(await readFile(new URL("../data/catalog.json", import.meta.url), "utf8")));
+  for (const tense of groups) {
+    const first = tenseRound(tense, { catalogue, random: () => 0.41 });
+    const previous = first.map(item => item.id);
+    const second = tenseRound(tense, { catalogue, previous, random: () => 0.41 });
+    assert.equal(first.length, 6);
+    assert.equal(second.length, 6);
+    assert.equal(first.filter(item => item.id.startsWith("generated:" + tense.id + ":")).length, 4);
+    assert.ok(second.every(item => !previous.includes(item.id)));
+    for (const exercise of [...first, ...second]) {
+      assert.equal(exercise.sentence.match(/___/g).length, exercise.answers.length);
+      assert.ok(checkBlanks(exercise.answers.map(options => options[0]), exercise.answers).every(Boolean));
+    }
+  }
+});
+
+test("new questions use the forms from the catalogue and agree with the subject", () => {
+  const catalogue = buildCatalog([{ topic: "irregular", english: "write", translation: "писать", forms: ["write", "wrote", "written"] }]);
+  const answer = (id, sentence) => generatedQuestions(id, catalogue).find(item => item.sentence === sentence)?.answers;
+  assert.deepEqual(answer("past-simple", "Maya ___ a report yesterday."), [["wrote"]]);
+  assert.deepEqual(answer("past-simple", "___ Maya ___ a report yesterday?"), [["Did"], ["write"]]);
+  assert.deepEqual(answer("present-continuous", "They ___ a report right now."), [["are writing"]]);
+  assert.deepEqual(answer("present-perfect", "Maya ___ a report already."), [["has written"]]);
+});
+
+test("refresh appends at most one copy and keeps public cards linked to their sources", async () => {
+  const phrases = extractPhrases({ data: [
+    { id: 100, lang: "eng", text: "Could you check the invoice?", owner: "example-author",
+      translations: [{ id: 101, lang: "rus", text: "Не могли бы вы проверить счёт?", is_direct: true }] },
+    { id: 200, lang: "eng", text: "Could you send the invoice?",
+      translations: [{ id: 201, lang: "rus", text: "Не могли бы вы отправить счёт?", is_direct: true }] },
+  ] });
+  const previous = { updatedAt: "2026-01-01", cards: [phrases[0]] };
+  const entries = [{
+    partOfSpeech: "noun",
+    senses: [{ definition: "A bill for goods or services.", translations: [{ language: { code: "ru" }, word: "счёт" }] }],
+  }];
+  const result = await extendFeed(previous, ["check", "send"], {
+    loadPhrases: async () => phrases,
+    loadWord: async ({ word, phrase }) => word === "invoice" ? dictionaryCard(word, entries, phrase) : null,
+    date: new Date("2026-01-02T09:00Z"),
+  });
+  assert.deepEqual(result.feed.cards.map(card => card.key), ["100", "200", "invoice"]);
+  assert.deepEqual([result.phrases, result.words], [1, 1]);
+  assert.equal(previous.cards.length, 1);
+  assert.match(result.feed.cards[0].references[0].name, /example-author/);
+  assert.equal(result.feed.cards[2].example, phrases[0].english);
+  assert.equal(result.feed.cards[2].references.length, 4);
+  assert.deepEqual(buildCatalog(result.feed.cards).map(card => card.id),
+    ["catalog:community:100", "catalog:community:200", "catalog:dictionary:invoice"]);
 });
 
 test("Tatoeba import keeps both attribution links and accepts direct Russian translations", () => {

@@ -1,10 +1,11 @@
 import { checkBlanks, resolvedSentence } from "./grammar.js";
-import { shuffle } from "./study.js";
+import { tenseRound } from "./grammar-exercises.js";
 import { button, element, get, inputField } from "./ui.js?v=5";
 
-export function createGrammarView({ reviews, saveReview }) {
+export function createGrammarView({ catalogue, reviews, saveReview }) {
   const form = get("grammar-form");
   const groupButtons = Array.from(document.querySelectorAll("[data-tense-group]"));
+  const lastRounds = new Map();
   let groups = [];
   let selectedGroup = "Present";
   let round = null;
@@ -26,14 +27,17 @@ export function createGrammarView({ reviews, saveReview }) {
     }
 
     root.replaceChildren(...groups.filter(tense => tense.group === selectedGroup).map(tense => {
-      const complete = tense.exercises.filter(question => reviews().get("grammar:" + question.id)?.rating === "known").length;
+      const progress = reviews();
+      const prefix = "grammar:generated:" + tense.id + ":";
+      const authored = tense.exercises.filter(question => progress.get("grammar:" + question.id)?.rating === "known").length;
+      const generated = [...progress].filter(([id, mark]) => id.startsWith(prefix) && mark.rating === "known").length;
+      const complete = authored + generated;
       const row = button("", "tense-row", () => begin(tense));
       const body = element("span");
       const heading = element("strong", "", tense.title);
       heading.lang = "en";
       body.append(heading, element("span", "muted", tense.description));
-      const count = element("span", "row-total", complete + " / " + tense.exercises.length);
-      count.setAttribute("aria-label", "Решено " + complete + " из " + tense.exercises.length);
+      const count = element("span", "row-total", complete ? "Решено " + complete : tense.exercises.length + " заданий");
       const arrow = element("span", "row-arrow", "→");
       arrow.setAttribute("aria-hidden", "true");
       row.append(body, count, arrow);
@@ -42,7 +46,9 @@ export function createGrammarView({ reviews, saveReview }) {
   }
 
   function begin(tense) {
-    round = { tense, items: shuffle(tense.exercises), index: 0, correct: 0, result: null };
+    const items = tenseRound(tense, { catalogue: catalogue(), reviews: reviews(), previous: lastRounds.get(tense.id) });
+    lastRounds.set(tense.id, items.map(item => item.id));
+    round = { tense, items, index: 0, correct: 0, result: null };
     get("grammar-catalog").hidden = true;
     get("grammar-test").hidden = false;
     get("grammar-rule").open = false;
@@ -60,7 +66,7 @@ export function createGrammarView({ reviews, saveReview }) {
     form.hidden = !exercise;
     get("grammar-feedback").hidden = Boolean(exercise);
     get("grammar-next").hidden = Boolean(exercise);
-    get("grammar-next").textContent = exercise ? "Следующее задание" : "Ещё раз";
+    get("grammar-next").textContent = exercise ? "Следующее задание" : "Новый вариант";
 
     if (!exercise) {
       const feedback = get("grammar-feedback");
@@ -136,5 +142,11 @@ export function createGrammarView({ reviews, saveReview }) {
     if (!response.ok) throw new Error("Grammar unavailable");
     return response.json();
   }).then(data => { groups = data; refresh(); }).catch(() => { storedError = true; refresh(); });
-  return { refresh, reset: showCatalog };
+  return {
+    refresh,
+    reset() {
+      lastRounds.clear();
+      showCatalog();
+    },
+  };
 }

@@ -1,9 +1,9 @@
 import { wireAuth } from "./auth-ui.js?v=6";
-import { loadCatalog, searchCards, topics } from "./catalog.js?v=4";
-import { createGrammarView } from "./grammar-view.js?v=5";
+import { loadCatalog, searchCards, topics } from "./catalog.js?v=9";
+import { createGrammarView } from "./grammar-view.js?v=9";
 import { lookupWord } from "./lexicon.js";
 import { isNicknameAccount } from "./nickname.js";
-import { createPractice, dailyPlan } from "./practice.js?v=7";
+import { createPractice, dailyPlan } from "./practice.js?v=9";
 import { cardsAsTsv, identifyCards, isDue, isMastered, nextReview, parseCards } from "./study.js";
 import { button, element, fillCardDetails, get, nativeSpeech, originLabel, status } from "./ui.js?v=5";
 import { wireWordList } from "./word-list.js?v=7";
@@ -36,7 +36,7 @@ const catalogLoaded = () => catalogReady || catalogFailed;
 const practice = createPractice({
   cards: allCards, reviews, ready: () => session?.ready && !session.migrating && catalogLoaded(), saveReview,
 });
-const grammar = createGrammarView({ reviews, saveReview });
+const grammar = createGrammarView({ catalogue: () => catalog, reviews, saveReview });
 const plurals = new Intl.PluralRules("ru");
 const cardCount = count => count + " " + ({ one: "карточка", few: "карточки", many: "карточек" }[plurals.select(count)] ?? "карточки");
 const wordList = wireWordList({ catalog: () => catalog, save: saveLookupCards, onSaved: finishLookup, cardCount });
@@ -169,7 +169,7 @@ function renderCatalog() {
   const topic = topics.find(item => item.id === selectedTopic);
   const cards = searchCards(catalog.filter(card => !topic || card.topic === topic.id), query);
   const update = feedUpdatedAt && /^\d{4}-\d{2}-\d{2}$/.test(feedUpdatedAt)
-    ? " · Tatoeba обновлён " + new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long", timeZone: "UTC" }).format(new Date(feedUpdatedAt))
+    ? " · Каталог пополнен " + new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long", timeZone: "UTC" }).format(new Date(feedUpdatedAt))
     : "";
   get("catalog-total").textContent = catalogReady ? cardCount(catalog.length) + update : catalogFailed ? "" : "Загружаю каталог…";
   get("catalog-topics").hidden = inSection;
@@ -180,9 +180,10 @@ function renderCatalog() {
   }
   get("catalog-topic-title").textContent = topic?.title || (cards.length ? cardCount(cards.length) : "Результаты поиска");
   get("catalog-practice").disabled = !cards.length || !session.ready;
+  const waitingForFeed = !query && ["community", "dictionary"].includes(topic?.id);
   renderWords("catalog-list", cards, catalogueLimit,
-    topic?.id === "community" && !query ? "Первые фразы ещё загружаются" : "Слова не найдены",
-    topic?.id === "community" && !query ? "Пока можно открыть разговорные фразы из каталога." : "Попробуй другое слово или перевод.");
+    waitingForFeed ? "Подборка ещё пополняется" : "Слова не найдены",
+    waitingForFeed ? "Пока можно выбрать другую тему." : "Попробуй другое слово или перевод.");
   get("catalog-more").hidden = cards.length <= catalogueLimit;
 }
 

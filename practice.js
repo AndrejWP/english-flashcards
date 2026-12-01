@@ -1,4 +1,4 @@
-import { formAnswerMatches, searchCards, topics } from "./catalog.js?v=4";
+import { formAnswerMatches, searchCards, topics } from "./catalog.js?v=9";
 import { choiceOptions, isDue, isMastered, matchesEnglish, shuffle } from "./study.js";
 import { button, element, fillCardDetails, get, inputField, nativeSpeech, originLabel, status } from "./ui.js?v=5";
 

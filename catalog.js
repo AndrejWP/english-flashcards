@@ -8,6 +8,7 @@ export const topics = [
   { id: "meanings", title: "Слова с разными значениями", description: "Один английский термин в разных ситуациях", mark: "Aa", color: "pink" },
   { id: "everyday", title: "Повседневные слова", description: "Еда, планы, встречи и бытовые дела", mark: "Ab", color: "yellow" },
   { id: "community", title: "Фразы из Tatoeba", description: "Короткие предложения с переводом из открытого корпуса", mark: "EN", color: "blue" },
+  { id: "dictionary", title: "Слова из Wiktionary", description: "Новые слова с переводом, значениями и примерами", mark: "Aa", color: "pink" },
 ];
 
 export function normalizeTerm(text) {
@@ -63,12 +64,13 @@ export async function loadCatalog(onReady) {
   if (!starter.ok || !data.ok) throw new Error("Catalogue unavailable");
   const previous = await identifyCards(parseCards(await starter.text(), "tsv").cards);
   const base = await data.json();
-  onReady(buildCatalog([...base, ...(bundled?.cards ?? [])], previous), bundled?.updatedAt);
+  const withFeed = feed => buildCatalog([...base, ...[...(feed?.cards ?? [])].reverse()], previous);
+  onReady(withFeed(bundled), bundled?.updatedAt);
 
   const source = "https://raw.githubusercontent.com/AndrejWP/english-flashcards/main/data/community.json";
   const community = await optionalFeed(source, { signal: AbortSignal.timeout(6000), cache: "no-cache" });
   if (community?.cards.length > (bundled?.cards.length ?? 0)) {
-    onReady(buildCatalog([...base, ...community.cards], previous), community.updatedAt);
+    onReady(withFeed(community), community.updatedAt);
   }
 }
 
