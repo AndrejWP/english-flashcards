@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "cards": [
     {
       "key": "10553437",
@@ -682,6 +682,482 @@
           "name": "Tatoeba · перевод · 4997050",
           "url": "https://tatoeba.org/en/sentences/show/4997050",
           "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "12320174",
+      "topic": "community",
+      "english": "I feel very ashamed.",
+      "translation": "Мне очень стыдно.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 12320174",
+          "url": "https://tatoeba.org/en/sentences/show/12320174",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Robertpaulson · 3760190",
+          "url": "https://tatoeba.org/en/sentences/show/3760190",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "18211",
+      "topic": "community",
+      "english": "There were a great many people at the airport.",
+      "translation": "В аэропорту находилось огромное количество людей.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Zifre · 18211",
+          "url": "https://tatoeba.org/en/sentences/show/18211",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Biga · 1546102",
+          "url": "https://tatoeba.org/en/sentences/show/1546102",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2892586",
+      "topic": "community",
+      "english": "What do you think Tom would've said?",
+      "translation": "Как ты думаешь, что бы Том сказал?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2892586",
+          "url": "https://tatoeba.org/en/sentences/show/2892586",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 2900096",
+          "url": "https://tatoeba.org/en/sentences/show/2900096",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3727692",
+      "topic": "community",
+      "english": "You have nothing to prove to us.",
+      "translation": "Тебе не надо ничего нам доказывать.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 3727692",
+          "url": "https://tatoeba.org/en/sentences/show/3727692",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8901647",
+          "url": "https://tatoeba.org/en/sentences/show/8901647",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5376492",
+      "topic": "community",
+      "english": "I got detained at the airport.",
+      "translation": "Меня задержали в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ddnktr · 5376492",
+          "url": "https://tatoeba.org/en/sentences/show/5376492",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 5382397",
+          "url": "https://tatoeba.org/en/sentences/show/5382397",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2954135",
+      "topic": "community",
+      "english": "What do you think I should do?",
+      "translation": "Как вы думаете, что мне делать?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2954135",
+          "url": "https://tatoeba.org/en/sentences/show/2954135",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3802301",
+          "url": "https://tatoeba.org/en/sentences/show/3802301",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10096053",
+      "topic": "community",
+      "english": "Friends are people you can think out loud with.",
+      "translation": "Друзья — это люди, с которыми можно думать вслух.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 10096053",
+          "url": "https://tatoeba.org/en/sentences/show/10096053",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 10104170",
+          "url": "https://tatoeba.org/en/sentences/show/10104170",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "257501",
+      "topic": "community",
+      "english": "I'm at the airport now.",
+      "translation": "Я сейчас в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 257501",
+          "url": "https://tatoeba.org/en/sentences/show/257501",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 412082",
+          "url": "https://tatoeba.org/en/sentences/show/412082",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1749394",
+      "topic": "community",
+      "english": "What do you think is going to happen?",
+      "translation": "Как вы думаете, что произойдёт?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Spamster · 1749394",
+          "url": "https://tatoeba.org/en/sentences/show/1749394",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3846425",
+          "url": "https://tatoeba.org/en/sentences/show/3846425",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1293037",
+      "topic": "community",
+      "english": "She'd never been this frightened before.",
+      "translation": "Никогда прежде она так не пугалась.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 1293037",
+          "url": "https://tatoeba.org/en/sentences/show/1293037",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3059313",
+          "url": "https://tatoeba.org/en/sentences/show/3059313",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "14099831",
+      "topic": "community",
+      "english": "I am at the airport now.",
+      "translation": "Я сейчас в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Tartar · 14099831",
+          "url": "https://tatoeba.org/en/sentences/show/14099831",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 412082",
+          "url": "https://tatoeba.org/en/sentences/show/412082",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10801728",
+      "topic": "community",
+      "english": "What do you think of this jacket?",
+      "translation": "Как тебе эта куртка?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ddnktr · 10801728",
+          "url": "https://tatoeba.org/en/sentences/show/10801728",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 10801624",
+          "url": "https://tatoeba.org/en/sentences/show/10801624",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "airport",
+      "topic": "dictionary",
+      "english": "airport",
+      "translation": "аэропо́рт, аэродро́м, аэровокза́л",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "аэропо́рт, аэродро́м, аэровокза́л",
+          "definition": "An airfield (an area designated for the takeoff and landing of aircraft), including one or more runways and (for commercial airports) one or more passenger terminals.",
+          "example": "Near-synonyms: airfield, aerodrome, airdrome"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/airport",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "people",
+      "topic": "dictionary",
+      "english": "people",
+      "translation": "родня́",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "родня́",
+          "definition": "A person's ancestors, relatives or family.",
+          "example": "My people lived through the Black Plague and the Thirty Years War."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/people",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "planning",
+      "topic": "dictionary",
+      "english": "planning",
+      "translation": "плани́рование",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "плани́рование",
+          "definition": "(uncountable) Verbal noun of plan: action of the verb to plan.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "плани́рование",
+          "definition": "The act of formulating of a course of action, or of drawing up plans.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "плани́рование",
+          "definition": "The act of making contingency plans.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/planning",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        },
+        {
+          "name": "Tatoeba · CK · 7002635",
+          "url": "https://tatoeba.org/en/sentences/show/7002635",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 7002798",
+          "url": "https://tatoeba.org/en/sentences/show/7002798",
+          "license": "CC BY 2.0 FR"
+        }
+      ],
+      "example": "Tom isn't planning to meet Mary at the airport.",
+      "note": "Перевод примера из Tatoeba — Том не планирует встречать Мэри в аэропорту."
+    },
+    {
+      "key": "house",
+      "topic": "dictionary",
+      "english": "house",
+      "translation": "вмеща́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "вмеща́ть",
+          "definition": "(transitive) To keep within a structure or container.",
+          "example": "The car is housed in the garage."
+        },
+        {
+          "pos": "глагол",
+          "translation": "помеща́ть, сели́ть",
+          "definition": "(transitive) To admit to residence; to harbor.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/house",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "ashamed",
+      "topic": "dictionary",
+      "english": "ashamed",
+      "translation": "присты́женный, сты́дно, со́вестно",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "присты́женный, сты́дно, со́вестно",
+          "definition": "Feeling shame or guilt.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/ashamed",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        },
+        {
+          "name": "Tatoeba · CK · 12320174",
+          "url": "https://tatoeba.org/en/sentences/show/12320174",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Robertpaulson · 3760190",
+          "url": "https://tatoeba.org/en/sentences/show/3760190",
+          "license": "CC BY 2.0 FR"
+        }
+      ],
+      "example": "I feel very ashamed.",
+      "note": "Перевод примера из Tatoeba — Мне очень стыдно."
+    },
+    {
+      "key": "great",
+      "topic": "dictionary",
+      "english": "great",
+      "translation": "прекра́сный, отли́чный, замеча́тельный, великоле́пный, чуде́сный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "прекра́сный, отли́чный, замеча́тельный, великоле́пный, чуде́сный",
+          "definition": "(informal) Very good; excellent; wonderful; fantastic.",
+          "example": "Dinner was great."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/great",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "prove",
+      "topic": "dictionary",
+      "english": "prove",
+      "translation": "ока́зываться, оказа́ться",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "ока́зываться, оказа́ться",
+          "definition": "(intransitive) To turn out; to manifest.",
+          "example": "It proved to be a cold day."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/prove",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "loud",
+      "topic": "dictionary",
+      "english": "loud",
+      "translation": "гро́мкий",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "гро́мкий",
+          "definition": "(of a sound) Of great intensity.",
+          "example": "Turn that music down; it's too loud."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "гро́мкий, шу́мный",
+          "definition": "(of a person, thing, event, etc.) Noisy.",
+          "example": "a loud party that went on all night"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/loud",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
         }
       ]
     }
