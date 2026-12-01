@@ -70,10 +70,10 @@ function exampleText(text) {
   return example;
 }
 
-function senseBlock(sense) {
+function senseBlock(sense, omitTranslation = false) {
   const item = element("section", "sense");
   if (sense.pos) item.append(element("small", "context", sense.pos));
-  if (sense.translation) item.append(element("strong", "", sense.translation));
+  if (sense.translation && !omitTranslation) item.append(element("strong", "", sense.translation));
   if (sense.definition) {
     const definition = element("p", "context", sense.definition);
     definition.lang = "en";
@@ -106,11 +106,14 @@ export function fillCardDetails(node, card, { primary = true } = {}) {
     node.append(exampleText(card.example));
   }
   if (senses?.length) {
-    node.append(...senses.slice(0, 4).map(senseBlock));
+    const normalize = value => value?.normalize("NFC").trim().toLocaleLowerCase("ru");
+    const firstTranslation = primary && card.translation && normalize(card.translation) === normalize(senses[0].translation);
+    const visible = senses.slice(0, 4).map((sense, index) => senseBlock(sense, index === 0 && firstTranslation));
+    node.append(...visible.filter(item => item.childElementCount));
     if (senses.length > 4) {
       const more = element("details", "extra-senses");
       more.append(element("summary", "", "Ещё значения · " + (senses.length - 4)));
-      more.append(...senses.slice(4).map(senseBlock));
+      more.append(...senses.slice(4).map(sense => senseBlock(sense)));
       node.append(more);
     }
   }

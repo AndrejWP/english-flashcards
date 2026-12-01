@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f3f6fb">
+  <meta name="theme-color" content="#faf7f3">
   <meta name="description" content="Английские слова, карточки и упражнения на времена.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Flashcards">
@@ -19,30 +19,30 @@
   <link rel="icon" type="image/png" sizes="48x48" href="./icons/flashcards-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/flashcards-180.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css?v=4">
+  <link rel="stylesheet" href="./styles.css?v=5">
 </head>
 <body>
   <main id="guest" class="guest">
     <article class="welcome">
       <div class="brand"><img class="brand-icon" src="./icons/flashcards-48.png" width="48" height="48" alt=""><span lang="en">English Flashcards</span></div>
       <div class="welcome-content">
-        <h1>Английский в контексте</h1>
-        <p>Повторяй слова, разбирай разные значения и тренируй времена.</p>
-        <article class="welcome-card" aria-label="Пример карточки">
-          <span class="eyebrow">Неправильный глагол</span>
-          <div class="welcome-forms" lang="en"><span>take</span><span>took</span><span>taken</span></div>
-          <p lang="en">I took the bus to work.</p>
-          <span>Я поехал на работу на автобусе.</span>
-        </article>
+        <h1>Английский<br> в контексте</h1>
+        <p>Собирай свои слова, повторяй их по карточкам и тренируй времена.</p>
       </div>
+      <figure class="welcome-card" aria-label="Пример карточки">
+        <figcaption class="muted">Неправильный глагол</figcaption>
+        <div class="welcome-forms" lang="en"><span>take</span><span>took</span><span>taken</span></div>
+        <p lang="en">I took the bus to work.</p>
+        <p class="muted">Я поехал на работу на автобусе.</p>
+      </figure>
     </article>
-    <section class="login" aria-label="Вход в профиль">
-      <h2>Открыть профиль</h2>
+    <section class="login" aria-labelledby="login-title">
+      <h2 id="login-title">Твой профиль</h2>
       <form id="auth-form" class="stack" hidden>
         <label id="nickname-field" class="field">Ник<input id="nickname" name="username" type="text" autocomplete="username" autocapitalize="off" spellcheck="false" required></label>
         <label id="legacy-email-field" class="field" hidden>Почта старого профиля<input id="email" type="email" autocomplete="username" required disabled></label>
         <label class="field">Пароль<input id="password" name="password" type="password" autocomplete="current-password" minlength="6" required></label>
-        <div class="actions">
+        <div class="login-actions">
           <button class="button primary" id="auth-submit" type="submit">Войти</button>
           <button class="button" id="register-profile" type="submit">Создать профиль</button>
           <button class="button" id="reset-password" type="button" hidden>Сбросить пароль</button>
@@ -50,7 +50,7 @@
         <button class="text-button" id="legacy-toggle" type="button">Войти в старый профиль</button>
       </form>
       <p class="notice" id="auth-status" role="status" hidden></p>
-      <button class="button demo-button" id="demo" type="button">Попробовать без входа</button>
+      <button class="text-button demo-button" id="demo" type="button">Попробовать без входа <span aria-hidden="true">→</span></button>
     </section>
   </main>
 
@@ -58,26 +58,32 @@
     <aside class="sidebar">
       <a class="brand" href="#today"><img class="brand-icon" src="./icons/flashcards-48.png" width="48" height="48" alt=""><span lang="en">English Flashcards</span></a>
       <nav class="navigation" aria-label="Разделы">
-        <a href="#today" data-page="today"><span class="nav-icon" aria-hidden="true">◉</span>Сегодня</a>
-        <a href="#catalog" data-page="catalog"><span class="nav-icon" aria-hidden="true">▤</span>Каталог</a>
-        <a href="#mine" data-page="mine"><span class="nav-icon" aria-hidden="true">✦</span>Мои слова</a>
-        <a href="#practice" data-page="practice"><span class="nav-icon" aria-hidden="true">↻</span>Практика</a>
-        <a href="#grammar" data-page="grammar"><span class="nav-icon" aria-hidden="true">A</span>Времена</a>
+        <a href="#today" data-page="today"><span class="icon icon-today" aria-hidden="true"></span>Сегодня</a>
+        <a href="#catalog" data-page="catalog"><span class="icon icon-book" aria-hidden="true"></span>Каталог</a>
+        <a href="#mine" data-page="mine"><span class="icon icon-bookmark" aria-hidden="true"></span>Мои слова</a>
+        <a href="#practice" data-page="practice"><span class="icon icon-cards" aria-hidden="true"></span>Практика</a>
+        <a href="#grammar" data-page="grammar"><span class="icon icon-type" aria-hidden="true">Aa</span>Времена</a>
       </nav>
-      <div class="sidebar-user">
-        <span class="avatar" id="avatar" aria-hidden="true"></span>
-        <div><strong id="account-name"></strong><button class="text-button" id="sign-out" type="button">Выйти</button></div>
-      </div>
     </aside>
 
     <main id="main-content" class="workspace-content">
       <header class="topbar">
-        <span class="brand mobile-brand"><img class="brand-icon" src="./icons/flashcards-48.png" width="48" height="48" alt=""><span lang="en">English Flashcards</span></span>
-        <div class="topbar-actions"><button class="button top-add" id="quick-add" type="button">Добавить слово</button><button class="button mobile-exit" id="mobile-sign-out" type="button">Выйти</button></div>
+        <a class="brand mobile-brand" href="#today"><img class="brand-icon" src="./icons/flashcards-48.png" width="48" height="48" alt=""><span lang="en">English Flashcards</span></a>
+        <div class="topbar-actions">
+          <button class="button top-add" id="quick-add" type="button" aria-label="Добавить слово"><span class="icon icon-plus" aria-hidden="true"></span><span class="top-add-label">Добавить слово</span></button>
+          <details class="profile" id="profile">
+            <summary aria-label="Профиль"><span class="avatar" id="avatar" aria-hidden="true"></span></summary>
+            <div class="profile-menu">
+              <strong id="account-name"></strong>
+              <p class="muted" id="demo-note" hidden>Карточки и прогресс в демо доступны до выхода.</p>
+              <button class="text-button" id="sign-out" type="button">Выйти</button>
+            </div>
+          </details>
+        </div>
       </header>
 
-      <p class="notice" id="sync-status" role="status" hidden></p>
-      <details class="panel legacy-panel" id="legacy-migration" hidden>
+      <p class="notice sync-notice" id="sync-status" role="status" hidden></p>
+      <details class="import-panel legacy-panel" id="legacy-migration" hidden>
         <summary>Перейти на вход по нику</summary>
         <form class="stack" id="migration-form">
           <p>Карточки и отметки появятся в профиле с этим ником. Если ты уже создал его, введи пароль от него.</p>
@@ -89,24 +95,37 @@
       </details>
 
       <section id="view-today" class="view">
-        <div class="page-head"><div><h1>Сегодня</h1><p id="today-date" class="muted"></p></div></div>
-        <section class="today-hero">
-          <div class="hero-copy"><h2>Повтори слова в срок</h2><p id="today-instruction"></p><button class="button hero-button" id="today-start" type="button">Начать повторение</button></div>
-          <div class="hero-count"><strong id="today-count">0</strong><span>К повторению</span></div>
+        <div class="page-head"><div><p id="today-date" class="day-label"></p><h1>Сегодня</h1></div><p class="mastered-count"><span id="today-mastered">0</span> выучено</p></div>
+        <section class="lesson" aria-labelledby="today-title">
+          <div class="lesson-main">
+            <h2 id="today-title">Занятие на сегодня</h2>
+            <p id="today-instruction"></p>
+            <button class="button primary action-arrow" id="today-start" type="button"><span id="today-start-label">Начать занятие</span><span aria-hidden="true">→</span></button>
+          </div>
+          <dl class="lesson-counts">
+            <div><dt>пора повторить</dt><dd id="today-count">0</dd></div>
+            <div><dt>новых в занятии</dt><dd id="today-new">0</dd></div>
+          </dl>
         </section>
-        <div class="stats" id="today-stats"></div>
-        <section class="section-block"><div class="section-head"><h2>Темы каталога</h2><a class="text-button" href="#catalog">Весь каталог</a></div><div class="topic-grid" id="today-topics"></div></section>
-        <section class="grammar-banner panel"><div><h2>Потренируй времена</h2><p>Впиши нужную форму глагола и разбери ответ.</p></div><a class="button" href="#grammar">К упражнениям</a></section>
+        <section class="today-library" aria-labelledby="today-library-title">
+          <h2 id="today-library-title">Что ещё потренировать</h2>
+          <a class="home-row" href="#mine"><span class="icon icon-bookmark" aria-hidden="true"></span><span><strong>Мои слова</strong><small id="today-personal"></small></span><span class="row-arrow" aria-hidden="true">→</span></a>
+          <a class="home-row" href="#catalog"><span class="icon icon-book" aria-hidden="true"></span><span><strong>Каталог</strong><small>Слова и фразы по темам</small></span><span class="row-arrow" aria-hidden="true">→</span></a>
+          <a class="home-row" href="#grammar"><span class="icon icon-type" aria-hidden="true">Aa</span><span><strong>Времена</strong><small>Упражнения с пропусками</small></span><span class="row-arrow" aria-hidden="true">→</span></a>
+        </section>
       </section>
 
       <section id="view-catalog" class="view" hidden>
         <div class="page-head"><div><h1>Каталог</h1><p class="muted" id="catalog-total"></p></div></div>
-        <div class="search-panel"><label class="sr-only" for="catalog-search">Поиск по каталогу</label><input id="catalog-search" type="search" placeholder="Найди слово, форму или перевод" autocomplete="off"></div>
+        <div class="search-panel">
+          <label class="sr-only" for="catalog-search">Поиск по каталогу</label><span class="icon icon-search" aria-hidden="true"></span><input id="catalog-search" type="search" placeholder="Слово, форма или перевод" autocomplete="off">
+        </div>
         <div class="topic-grid" id="catalog-topics"></div>
         <section class="section-block" id="catalog-results" hidden>
+          <button class="text-button back-link" id="all-topics" type="button">← <span>Все темы</span></button>
           <div class="section-head">
-            <div><button class="text-button" id="all-topics" type="button">Все темы</button><h2 id="catalog-topic-title"></h2></div>
-            <button class="button primary" id="catalog-practice" type="button">Повторять</button>
+            <h2 id="catalog-topic-title"></h2>
+            <button class="button primary" id="catalog-practice" type="button">Учить</button>
           </div>
           <div class="word-list" id="catalog-list"></div>
           <button class="button more" id="catalog-more" type="button" hidden>Показать ещё</button>
@@ -117,15 +136,17 @@
       <section id="view-mine" class="view" hidden>
         <div class="page-head">
           <div><h1>Мои слова</h1><p class="muted" id="mine-total"></p></div>
-          <button class="button primary" id="mine-add" type="button">Добавить слово</button>
+          <button class="button primary" id="mine-add" type="button"><span class="icon icon-plus" aria-hidden="true"></span>Добавить</button>
         </div>
-        <div class="list-tools">
-          <label class="sr-only" for="my-search">Поиск по личным словам</label><input id="my-search" type="search" placeholder="Поиск по моим словам" autocomplete="off">
-          <button class="button" id="mine-practice" type="button">Повторять мои слова</button>
+        <div class="list-tools" id="mine-tools">
+          <div class="search-panel">
+            <label class="sr-only" for="my-search">Поиск по личным словам</label><span class="icon icon-search" aria-hidden="true"></span><input id="my-search" type="search" placeholder="Поиск по моим словам" autocomplete="off">
+          </div>
+          <button class="button" id="mine-practice" type="button">Повторить</button>
         </div>
         <div class="word-list" id="my-list"></div>
         <button class="button more" id="my-more" type="button" hidden>Показать ещё</button>
-        <details class="panel import-panel" id="manage-words">
+        <details class="import-panel" id="manage-words">
           <summary>Импорт и экспорт</summary>
           <form id="add-words" class="stack">
             <label class="field">Одна пара на строку<textarea id="import-words" placeholder="neighbour — сосед, соседка" required></textarea></label>
@@ -140,33 +161,45 @@
         </details>
       </section>
 
-      <section id="view-practice" class="view" hidden>
-        <div class="page-head"><div><h1>Практика</h1><p class="muted" id="practice-description"></p></div><button class="button" id="shuffle" type="button">Перемешать</button></div>
-        <div class="practice-settings panel">
-          <div class="segmented" role="group" aria-label="Режим">
-            <button data-mode="cards" type="button">Карточки</button><button data-mode="choice" type="button">Выбрать перевод</button><button data-mode="typing" type="button">Ввести ответ</button>
-          </div>
-          <div class="filter-row">
-            <label class="field">Набор<select id="practice-source"><option value="all">Все карточки</option><option value="personal">Мои слова</option><option value="catalog">Каталог</option></select></label>
-            <label class="field" id="practice-topic-field" hidden>Тема<select id="practice-topic"></select></label>
-            <label class="field">Статус<select id="practice-filter"><option value="due">К повторению</option><option value="all">Все слова</option><option value="difficult">Сложные</option><option value="mastered">Выученные</option></select></label>
-          </div>
+      <section id="view-practice" class="view practice-view" hidden>
+        <div class="page-head practice-head">
+          <div><h1>Практика</h1></div>
+          <button class="button" id="open-settings" type="button">Настройки</button>
+        </div>
+        <div id="practice-progress" class="practice-progress" hidden>
+          <div class="progress-label"><span id="card-origin"></span><span id="position"></span></div>
+          <progress id="round-progress" aria-label="Ход занятия"></progress>
         </div>
         <div class="study-stage">
-          <div class="empty panel" id="empty" hidden><h2 id="empty-title"></h2><p id="empty-description"></p><button class="button primary" id="round-start" type="button" hidden></button></div>
-          <article id="card" class="study-card" hidden>
-            <div class="card-meta"><span id="card-origin"></span><span id="position"></span></div>
-            <span class="flash-word" id="term" lang="en-GB"></span>
-            <div id="card-detail" class="card-detail" hidden></div>
-            <div class="actions card-actions"><button class="button hero-button" id="reveal" type="button">Показать перевод</button><button class="button on-dark" id="speak" type="button">Произнести</button></div>
+          <div class="empty session-end" id="empty" hidden>
+            <h2 id="empty-title" tabindex="-1"></h2><p id="empty-description"></p>
+            <div class="actions"><button class="button primary" id="round-start" type="button" hidden></button><a class="button" href="#today">На главную</a></div>
+          </div>
+          <article id="card" class="study-card" aria-labelledby="term" hidden>
+            <div class="word-focus">
+              <h2 class="flash-word" id="term" lang="en-GB" tabindex="-1"></h2>
+              <button class="icon-button speak-button" id="speak" type="button" aria-label="Произнести слово" title="Произнести слово"><span class="icon icon-speak" aria-hidden="true"></span></button>
+            </div>
+            <div id="card-detail" class="card-detail" tabindex="-1" hidden></div>
           </article>
           <div class="review-controls" id="review-controls" hidden>
-            <button class="button" id="previous" type="button">Назад</button><button class="button" id="again" type="button">Ещё раз</button><button class="button primary" id="known" type="button">Знаю</button><button class="button" id="next" type="button">Дальше</button>
+            <p class="notice" id="practice-error" role="status" hidden></p>
+            <button class="button primary reveal" id="reveal" type="button" aria-controls="card-detail" aria-expanded="false">Показать перевод</button>
+            <div class="ratings" id="ratings" hidden>
+              <button class="button" id="again" type="button">Ещё раз</button>
+              <button class="button primary" id="known" type="button">Знаю</button>
+            </div>
+            <div class="study-links">
+              <button class="text-button" id="previous" type="button">← Назад</button>
+              <button class="text-button" id="hide-answer" type="button" aria-label="Скрыть перевод" hidden>Скрыть</button>
+              <button class="text-button" id="next" type="button">Пропустить</button>
+            </div>
           </div>
-          <section class="panel quiz" id="quiz" aria-label="Вопрос теста" hidden>
-            <div class="card-meta"><span id="quiz-direction"></span><span id="quiz-position"></span></div><h2 id="question"></h2>
+          <section class="quiz" id="quiz" aria-label="Вопрос теста" hidden>
+            <p class="muted" id="quiz-direction"></p><h2 id="question" tabindex="-1"></h2>
             <div class="choices" id="choices" role="group" aria-label="Варианты ответа"></div>
             <form class="stack" id="typing-form" hidden><div id="typing-fields"></div><button class="button primary" id="check-answer" type="submit">Проверить</button></form>
+            <p class="notice" id="quiz-error" role="status" hidden></p>
             <div class="feedback" id="quiz-result" aria-live="polite" hidden></div>
             <button class="button primary" id="next-question" type="button" hidden>Следующий вопрос</button>
           </section>
@@ -174,13 +207,22 @@
       </section>
 
       <section id="view-grammar" class="view" hidden>
-        <div class="page-head"><div><h1>Времена</h1><p class="muted">Тренируй формы глаголов в предложениях.</p></div></div>
-        <div id="grammar-catalog"><div class="grammar-groups" id="grammar-groups"></div></div>
-        <section class="panel grammar-test" id="grammar-test" hidden>
-          <button class="text-button" id="all-tenses" type="button">Все времена</button>
-          <div class="section-head"><h2 id="tense-title"></h2><span id="grammar-position" class="muted"></span></div>
+        <div id="grammar-catalog">
+          <div class="page-head"><div><h1>Времена</h1><p class="muted">Впиши формы глаголов в предложения.</p></div></div>
+          <div class="grammar-switch" role="group" aria-label="Группа времён">
+            <button class="button" data-tense-group="Present" type="button" aria-pressed="true">Настоящее</button>
+            <button class="button" data-tense-group="Past" type="button" aria-pressed="false">Прошедшее</button>
+            <button class="button" data-tense-group="Future" type="button" aria-pressed="false">Будущее</button>
+          </div>
+          <div id="grammar-groups"></div>
+        </div>
+        <section class="grammar-test" id="grammar-test" hidden>
+          <button class="text-button back-link" id="all-tenses" type="button">← <span>Все времена</span></button>
+          <div class="section-head"><h1 id="tense-title" lang="en" tabindex="-1"></h1><span id="grammar-position" class="muted"></span></div>
           <p id="tense-description" class="muted"></p>
-          <p id="tense-pattern" class="tense-pattern" lang="en"></p>
+          <details class="grammar-rule" id="grammar-rule">
+            <summary>Подсказка</summary><p id="tense-pattern" class="tense-pattern" lang="en"></p>
+          </details>
           <form id="grammar-form" class="stack"><p class="grammar-sentence" id="grammar-sentence" lang="en"></p><p id="grammar-verb" class="muted"></p><div id="grammar-fields"></div><button class="button primary" id="grammar-check" type="submit">Проверить</button></form>
           <div class="feedback" id="grammar-feedback" aria-live="polite" hidden></div>
           <button class="button primary" id="grammar-next" type="button" hidden>Следующее задание</button>
@@ -189,9 +231,22 @@
     </main>
   </div>
 
-  <dialog id="add-dialog" class="dialog">
-    <div class="dialog-head"><h2>Добавить слово</h2><button class="icon-button" id="close-add" type="button" aria-label="Закрыть">×</button></div>
-    <form class="stack" id="lookup-form">
+  <dialog id="practice-settings" class="dialog" aria-labelledby="settings-title">
+    <div class="dialog-head"><h2 id="settings-title">Настройки практики</h2><button class="icon-button close-button" id="close-settings" type="button" aria-label="Закрыть">×</button></div>
+    <form class="stack" id="practice-settings-form">
+      <label class="field">Режим<select id="practice-mode"><option value="cards">Карточки</option><option value="choice">Выбрать перевод</option><option value="typing">Ввести ответ</option></select></label>
+      <div class="settings-grid">
+        <label class="field">Набор<select id="practice-source"><option value="all">Все карточки</option><option value="personal">Мои слова</option><option value="catalog">Каталог</option></select></label>
+        <label class="field">Слова<select id="practice-filter"><option value="daily">На сегодня</option><option value="all">Все слова</option><option value="difficult">Сложные</option><option value="mastered">Выученные</option></select></label>
+      </div>
+      <label class="field" id="practice-topic-field" hidden>Тема<select id="practice-topic"></select></label>
+      <label class="field" id="practice-query-field" hidden>Поиск в каталоге<input id="practice-query" type="search" autocomplete="off"></label>
+      <div class="actions"><button class="button primary" type="submit">Начать занятие</button><button class="button" id="shuffle" type="submit">Перемешать</button></div>
+    </form>
+  </dialog>
+  <dialog id="add-dialog" class="dialog" aria-labelledby="add-title">
+    <div class="dialog-head"><h2 id="add-title">Добавить слово</h2><button class="icon-button close-button" id="close-add" type="button" aria-label="Закрыть">×</button></div>
+    <form class="stack lookup-form" id="lookup-form">
       <label class="field">Английское слово или фраза<input id="lookup-word" type="text" placeholder="Например, run или take off" autocapitalize="off" required></label>
       <button class="button primary" id="lookup-submit" type="submit">Найти перевод</button>
     </form>
@@ -203,13 +258,13 @@
       <button class="button primary" id="save-word-submit" type="submit">Добавить в мои слова</button>
     </form>
   </dialog>
-  <dialog id="detail-dialog" class="dialog">
-    <div class="dialog-head"><span class="pill" id="detail-origin"></span><button class="icon-button" id="close-detail" type="button" aria-label="Закрыть">×</button></div>
-    <h2 id="detail-term" lang="en-GB"></h2>
+  <dialog id="detail-dialog" class="dialog" aria-labelledby="detail-term">
+    <div class="dialog-head"><span class="origin-label" id="detail-origin"></span><button class="icon-button close-button" id="close-detail" type="button" aria-label="Закрыть">×</button></div>
+    <h2 class="detail-word" id="detail-term" lang="en-GB"></h2>
     <div id="detail-body"></div>
     <div class="actions"><button class="button" id="detail-speak" type="button">Произнести</button><button class="button primary" id="copy-word" type="button">В мои слова</button></div>
   </dialog>
   <noscript><p>Для карточек нужен JavaScript.</p></noscript>
-  <script type="module" src="./app.js?v=4"></script>
+  <script type="module" src="./app.js?v=5"></script>
 </body>
 </html>

@@ -1,12 +1,12 @@
 import { checkBlanks, resolvedSentence } from "./grammar.js";
 import { shuffle } from "./study.js";
-import { button, element, get, inputField } from "./ui.js";
-
-const groupNames = { Present: "Настоящее", Past: "Прошедшее", Future: "Будущее" };
+import { button, element, get, inputField } from "./ui.js?v=5";
 
 export function createGrammarView({ reviews, saveReview }) {
   const form = get("grammar-form");
+  const groupButtons = Array.from(document.querySelectorAll("[data-tense-group]"));
   let groups = [];
+  let selectedGroup = "Present";
   let round = null;
   let storedError = false;
 
@@ -25,21 +25,19 @@ export function createGrammarView({ reviews, saveReview }) {
       return;
     }
 
-    root.replaceChildren(...Object.entries(groupNames).map(([group, name]) => {
-      const section = element("section");
-      section.append(element("h2", "", name));
-      const grid = element("div", "tense-grid");
-      for (const tense of groups.filter(item => item.group === group)) {
-        const complete = tense.exercises.filter(question => reviews().get("grammar:" + question.id)?.rating === "known").length;
-        const card = button("", "tense-card", () => begin(tense));
-        const heading = element("h3", "", tense.title);
-        heading.lang = "en";
-        card.append(heading, element("p", "", tense.description),
-          element("small", "", complete ? "Решено " + complete + " из " + tense.exercises.length : tense.exercises.length + " заданий"));
-        grid.append(card);
-      }
-      section.append(grid);
-      return section;
+    root.replaceChildren(...groups.filter(tense => tense.group === selectedGroup).map(tense => {
+      const complete = tense.exercises.filter(question => reviews().get("grammar:" + question.id)?.rating === "known").length;
+      const row = button("", "tense-row", () => begin(tense));
+      const body = element("span");
+      const heading = element("strong", "", tense.title);
+      heading.lang = "en";
+      body.append(heading, element("span", "muted", tense.description));
+      const count = element("span", "row-total", complete + " / " + tense.exercises.length);
+      count.setAttribute("aria-label", "Решено " + complete + " из " + tense.exercises.length);
+      const arrow = element("span", "row-arrow", "→");
+      arrow.setAttribute("aria-hidden", "true");
+      row.append(body, count, arrow);
+      return row;
     }));
   }
 
@@ -47,7 +45,10 @@ export function createGrammarView({ reviews, saveReview }) {
     round = { tense, items: shuffle(tense.exercises), index: 0, correct: 0, result: null };
     get("grammar-catalog").hidden = true;
     get("grammar-test").hidden = false;
+    get("grammar-rule").open = false;
     renderQuestion();
+    window.scrollTo(0, 0);
+    get("tense-title").focus({ preventScroll: true });
   }
 
   function renderQuestion() {
@@ -75,7 +76,10 @@ export function createGrammarView({ reviews, saveReview }) {
       if (index) sentence.append(element("span", "blank", String(index)));
       sentence.append(document.createTextNode(part));
     }
-    get("grammar-verb").textContent = "Глагол в скобках · " + exercise.verb;
+    get("grammar-verb").replaceChildren(document.createTextNode("Глагол · "));
+    const verb = element("span", "", exercise.verb);
+    verb.lang = "en";
+    get("grammar-verb").append(verb);
     get("grammar-fields").replaceChildren(...exercise.answers.map((_, index) =>
       inputField(exercise.answers.length > 1 ? "Пропуск " + (index + 1) : "Форма глагола", index)));
     get("grammar-check").hidden = false;
@@ -107,13 +111,24 @@ export function createGrammarView({ reviews, saveReview }) {
     saveReview("grammar:" + exercise.id, correct).catch(() => {});
   });
 
-  get("all-tenses").addEventListener("click", showCatalog);
+  for (const control of groupButtons) control.addEventListener("click", () => {
+    selectedGroup = control.dataset.tenseGroup;
+    for (const item of groupButtons) item.setAttribute("aria-pressed", String(item === control));
+    refresh();
+  });
+  get("all-tenses").addEventListener("click", () => {
+    showCatalog();
+    window.scrollTo(0, 0);
+    groupButtons.find(item => item.dataset.tenseGroup === selectedGroup).focus({ preventScroll: true });
+  });
   get("grammar-next").addEventListener("click", () => {
     if (round.index >= round.items.length) begin(round.tense);
     else {
       round.index++;
       round.result = null;
       renderQuestion();
+      window.scrollTo(0, 0);
+      get("tense-title").focus({ preventScroll: true });
     }
   });
 

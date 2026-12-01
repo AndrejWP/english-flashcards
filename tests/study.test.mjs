@@ -4,7 +4,7 @@ import test from "node:test";
 import { buildCatalog, searchCards } from "../catalog.js";
 import { checkBlanks, resolvedSentence } from "../grammar.js";
 import { dictionarySenses, lookupWord } from "../lexicon.js";
-import { practicePool } from "../practice.js";
+import { dailyPlan, practicePool } from "../practice.js";
 import { extractPhrases } from "../scripts/update-phrases.mjs";
 import { identifyCards, isMastered, nextReview } from "../study.js";
 
@@ -25,6 +25,28 @@ test("the same word has an independent catalogue and personal review", async () 
   assert.equal(isMastered(reviews.get(catalogue.id)), false);
   assert.deepEqual(practicePool(cards, reviews, { source: "personal", filter: "difficult" }, now), []);
   assert.deepEqual(searchCards(cards, "брать"), cards);
+});
+
+test("daily lessons distinguish scheduled reviews from new words and start with personal additions", () => {
+  const now = 1700000000000;
+  const catalog = Array.from({ length: 18 }, (_, index) => ({ id: "catalog:" + index, origin: "catalog" }));
+  const personal = { id: "personal", origin: "personal" };
+  const reviews = new Map([
+    [catalog[0].id, { nextAt: now }],
+    [catalog[1].id, { nextAt: now - 1 }],
+    [catalog[2].id, { nextAt: now + 1 }],
+  ]);
+  const plan = dailyPlan([...catalog, personal], reviews, now);
+  assert.equal(plan.dueCount, 2);
+  assert.equal(plan.newCount, 6);
+  assert.deepEqual(plan.cards.slice(0, 3), [catalog[1], catalog[0], personal]);
+  assert.ok(!plan.cards.includes(catalog[2]));
+
+  const backlog = new Map(catalog.slice(0, 14).map(card => [card.id, { nextAt: now }]));
+  const full = dailyPlan(catalog, backlog, now);
+  assert.equal(full.dueCount, 14);
+  assert.equal(full.newCount, 0);
+  assert.deepEqual(full.cards, catalog.slice(0, 12));
 });
 
 test("dictionary examples stay with their own senses", async () => {

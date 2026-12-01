@@ -1,19 +1,21 @@
-import { wireAuth } from "./auth-ui.js";
+import { wireAuth } from "./auth-ui.js?v=5";
 import { loadCatalog, searchCards, topics } from "./catalog.js?v=4";
-import { createGrammarView } from "./grammar-view.js";
+import { createGrammarView } from "./grammar-view.js?v=5";
 import { lookupWord } from "./lexicon.js";
 import { isNicknameAccount } from "./nickname.js";
-import { createPractice, practicePool } from "./practice.js";
+import { createPractice, dailyPlan } from "./practice.js?v=5";
 import { cardsAsTsv, identifyCards, isDue, isMastered, nextReview, parseCards } from "./study.js";
-import { button, element, fillCardDetails, get, nativeSpeech, originLabel, status } from "./ui.js";
+import { button, element, fillCardDetails, get, nativeSpeech, originLabel, status } from "./ui.js?v=5";
 
 const pageNames = { today: "Сегодня", catalog: "Каталог", mine: "Мои слова", practice: "Практика", grammar: "Времена" };
 const emptyReviews = new Map();
 const addDialog = get("add-dialog");
 const detailDialog = get("detail-dialog");
+const profile = get("profile");
 let page = "today";
 let catalog = [];
 let catalogReady = false;
+let catalogFailed = false;
 let feedUpdatedAt = "";
 let selectedTopic = "";
 let catalogueLimit = 32;
@@ -23,13 +25,18 @@ let session = null;
 let unsubscribe = [];
 let lookup = null;
 let detailCard = null;
+let noticeTimeout;
 
 const allCards = () => [...catalog, ...(session?.personal ?? [])];
 const reviews = () => session?.reviews ?? emptyReviews;
-const practice = createPractice({ cards: allCards, reviews, ready: () => session?.ready, saveReview });
+const catalogLoaded = () => catalogReady || catalogFailed;
+const practice = createPractice({
+  cards: allCards, reviews, ready: () => session?.ready && !session.migrating && catalogLoaded(), saveReview,
+});
 const grammar = createGrammarView({ reviews, saveReview });
 const plurals = new Intl.PluralRules("ru");
 const cardCount = count => count + " " + ({ one: "карточка", few: "карточки", many: "карточек" }[plurals.select(count)] ?? "карточки");
+const dateFormat = new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long", weekday: "long" });
 
 function navigate(target) {
   if (location.hash === "#" + target) renderPage();
@@ -39,12 +46,13 @@ function navigate(target) {
 function readPage() {
   const target = location.hash.slice(1);
   page = Object.hasOwn(pageNames, target) ? target : "today";
+  profile.open = false;
   renderPage();
   window.scrollTo(0, 0);
 }
 
 function showPractice(settings) {
-  practice.start({ source: "all", topic: "", filter: "due", mode: "cards", ...settings });
+  practice.start({ source: "all", topic: "", filter: "daily", mode: "cards", query: "", ...settings });
   navigate("practice");
 }
 
@@ -54,12 +62,14 @@ function renderPage() {
   if (!session) return;
   const showTransfer = session.account && !isNicknameAccount(session.account);
   get("legacy-migration").hidden = !showTransfer;
-  get("sign-out").disabled = get("mobile-sign-out").disabled = session.migrating;
+  get("sign-out").disabled = session.migrating;
   get("migration-submit").disabled = !session.ready || session.migrating || session.writes > 0;
   get("quick-add").disabled = get("mine-add").disabled = !session.ready || session.migrating;
+  get("quick-add").hidden = page === "mine";
   const name = session.account?.displayName || (session.account ? "Мой профиль" : "Демо");
   get("account-name").textContent = name;
   get("avatar").textContent = Array.from(name)[0].toLocaleUpperCase("ru");
+  get("demo-note").hidden = Boolean(session.account);
   for (const link of document.querySelectorAll("[data-page]")) {
     if (link.dataset.page === page) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -77,44 +87,40 @@ function renderPage() {
   if (page === "grammar") grammar.refresh();
 }
 
-function stat(value, label) {
-  const node = element("div", "stat");
-  node.append(element("strong", "", String(value)), element("span", "", label));
-  return node;
-}
-
 function renderToday() {
   const cards = allCards();
-  const due = practicePool(cards, reviews(), { source: "all", filter: "due" }).length;
+  const { cards: batch, dueCount, newCount } = dailyPlan(cards, reviews());
   const mastered = cards.filter(card => isMastered(reviews().get(card.id))).length;
-  const grammarSolved = [...reviews()].filter(([id, review]) => id.startsWith("grammar:") && review.rating === "known").length;
-  get("today-date").textContent = new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long", weekday: "long" }).format(new Date());
-  get("today-count").textContent = due;
-  get("today-instruction").textContent = due
-    ? "Начни с новых карточек и слов, у которых подошёл срок повторения."
-    : "Очередь на сегодня пройдена. Можно выбрать тему или открыть упражнения.";
-  get("today-start").textContent = due ? "Начать повторение" : "Открыть каталог";
-  get("today-start").disabled = !session.ready;
-  get("today-stats").replaceChildren(stat(mastered, "Выучено слов"), stat(session.personal.length, "Мои карточки"), stat(grammarSolved, "Решено заданий"));
-  get("today-topics").replaceChildren(...topics.slice(0, 3).map(topicTile));
+  const ready = session.ready && catalogLoaded();
+  get("today-date").textContent = dateFormat.format(new Date());
+  get("today-mastered").textContent = mastered;
+  get("today-count").textContent = ready ? dueCount : "–";
+  get("today-new").textContent = ready ? newCount : "–";
+  get("today-title").textContent = ready && !batch.length ? "На сегодня всё" : "Занятие на сегодня";
+  get("today-instruction").textContent = !ready ? "Загружаю карточки…" : batch.length
+    ? cardCount(batch.length) + " в занятии"
+    : "Следующие карточки появятся, когда подойдёт срок повторения.";
+  get("today-start-label").textContent = !ready || batch.length ? "Начать занятие" : "Открыть каталог";
+  get("today-start").disabled = !ready;
+  get("today-personal").textContent = session.personal.length ? cardCount(session.personal.length) : "Добавь первую карточку";
 }
 
-function topicTile(topic) {
+function topicRow(topic) {
   const cards = catalog.filter(card => card.topic === topic.id);
   const known = cards.filter(card => isMastered(reviews().get(card.id))).length;
-  const control = button("", "topic-card", () => {
+  const control = button("", "topic-row", () => {
     selectedTopic = topic.id;
     get("catalog-search").value = "";
     catalogueLimit = 32;
     navigate("catalog");
-    if (page === "catalog") renderCatalog();
   });
-  const mark = element("span", "topic-mark", topic.mark);
-  mark.dataset.color = topic.color;
-  mark.setAttribute("aria-hidden", "true");
-  let summary = known ? known + " из " + cards.length + " выучено" : cardCount(cards.length);
-  if (!cards.length && topic.id === "community") summary = "Пополняется автоматически";
-  control.append(mark, element("h3", "", topic.title), element("p", "", topic.description), element("small", "", summary));
+  const body = element("span");
+  body.append(element("strong", "", topic.title), element("span", "topic-description", topic.description));
+  const count = element("span", "row-total", known ? known + " / " + cards.length : String(cards.length));
+  count.setAttribute("aria-label", known ? "Выучено " + known + " из " + cards.length : cardCount(cards.length));
+  const arrow = element("span", "row-arrow", "→");
+  arrow.setAttribute("aria-hidden", "true");
+  control.append(body, count, arrow);
   return control;
 }
 
@@ -122,8 +128,8 @@ function badge(card) {
   const review = reviews().get(card.id);
   const due = Boolean(review && isDue(review));
   const mastered = isMastered(review);
-  const description = mastered && due ? "Выучено · пора повторить" : mastered ? "Выучено" : review?.rating === "again" ? "Сложное" : due ? "К повторению" : review ? "В работе" : "Новое";
-  const pill = element("span", "pill", description);
+  const description = due ? "К повторению" : mastered ? "Выучено" : review?.rating === "again" ? "Сложное" : review ? "В работе" : "Новое";
+  const pill = element("span", "word-status", description);
   pill.dataset.state = mastered ? "mastered" : review?.rating === "again" ? "again" : due ? "due" : "";
   return pill;
 }
@@ -144,7 +150,7 @@ function wordRow(card) {
 function renderWords(target, values, limit, emptyTitle, emptyText = "") {
   const root = get(target);
   if (!values.length) {
-    const panel = element("div", "panel empty");
+    const panel = element("div", "empty");
     panel.append(element("h3", "", emptyTitle));
     if (emptyText) panel.append(element("p", "", emptyText));
     root.replaceChildren(panel);
@@ -161,14 +167,14 @@ function renderCatalog() {
   const update = feedUpdatedAt && /^\d{4}-\d{2}-\d{2}$/.test(feedUpdatedAt)
     ? " · Tatoeba обновлён " + new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long", timeZone: "UTC" }).format(new Date(feedUpdatedAt))
     : "";
-  get("catalog-total").textContent = catalogReady ? cardCount(catalog.length) + update : "Загружаю каталог…";
+  get("catalog-total").textContent = catalogReady ? cardCount(catalog.length) + update : catalogFailed ? "" : "Загружаю каталог…";
   get("catalog-topics").hidden = inSection;
   get("catalog-results").hidden = !inSection;
   if (!inSection) {
-    get("catalog-topics").replaceChildren(...topics.map(topicTile));
+    get("catalog-topics").replaceChildren(...(catalogReady ? topics.map(topicRow) : []));
     return;
   }
-  get("catalog-topic-title").textContent = topic?.title || "Результаты поиска";
+  get("catalog-topic-title").textContent = topic?.title || (cards.length ? cardCount(cards.length) : "Результаты поиска");
   get("catalog-practice").disabled = !cards.length || !session.ready;
   renderWords("catalog-list", cards, catalogueLimit,
     topic?.id === "community" && !query ? "Первые фразы ещё загружаются" : "Слова не найдены",
@@ -178,13 +184,15 @@ function renderCatalog() {
 
 function renderMine() {
   const cards = searchCards(session.personal, get("my-search").value);
-  get("mine-total").textContent = cardCount(session.personal.length);
+  get("mine-total").textContent = session.ready ? cardCount(session.personal.length) : "Загружаю слова…";
+  get("mine-tools").hidden = !session.personal.length;
   get("mine-practice").disabled = !session.personal.length || !session.ready;
   get("manage-words").hidden = !session.ready;
   get("manage-words").inert = session.migrating;
   get("export-words").disabled = !session.personal.length;
-  renderWords("my-list", cards, personalLimit, session.personal.length ? "Слова не найдены" : "Здесь будут твои карточки",
-    session.personal.length ? "Попробуй другое слово или перевод." : "Введи английское слово, чтобы найти перевод, значения и примеры.");
+  if (session.ready) renderWords("my-list", cards, personalLimit, session.personal.length ? "Слова не найдены" : "Здесь будут твои карточки",
+    session.personal.length ? "Попробуй другое слово или перевод." : "Введи слово или фразу. Словарь подскажет перевод и примеры.");
+  else get("my-list").replaceChildren();
   get("my-more").hidden = cards.length <= personalLimit;
 }
 
@@ -214,7 +222,9 @@ function activate(account, connectedCloud, demo = false) {
   get("migration-nickname").value = account?.displayName ?? "";
   status("migration-status", "");
   status("import-status", "");
-  status("sync-status", demo ? "Демо · карточки и результаты этой сессии доступны до выхода." : "");
+  clearSyncNotice();
+  profile.open = false;
+  if (get("practice-settings").open) get("practice-settings").close();
   if (addDialog.open) addDialog.close();
   if (detailDialog.open) detailDialog.close();
 
@@ -226,7 +236,7 @@ function activate(account, connectedCloud, demo = false) {
   const active = { account, personal: [], reviews: new Map(), ready: demo, migrating: false, writes: 0, legacyChecked: false };
   session = active;
   grammar.reset();
-  practice.start({ source: "all", topic: "", filter: "due", mode: "cards" });
+  practice.start({ source: "all", topic: "", filter: "daily", mode: "cards", query: "" });
   readPage();
   if (!account) return;
 
@@ -238,7 +248,7 @@ function activate(account, connectedCloud, demo = false) {
     renderPage();
   }
   function loadError() {
-    if (session === active) status("sync-status", "Не удалось загрузить данные профиля. Обнови страницу.");
+    if (session === active) syncNotice("Не удалось загрузить данные профиля. Обнови страницу.");
   }
   unsubscribe = [
     cloud.watchCards(account.uid, cards => {
@@ -261,7 +271,7 @@ function carryLegacy(active) {
   active.legacyChecked = true;
   const links = catalog.filter(card => card.legacyId && active.reviews.has(card.legacyId) && !active.reviews.has(card.id));
   cloud.carryCatalogReviews(active.account.uid, links).catch(() => {
-    if (session === active) status("sync-status", "Старые отметки каталога загрузятся при следующем входе.");
+    if (session === active) syncNotice("Старые отметки каталога загрузятся при следующем входе.");
   });
 }
 
@@ -279,7 +289,7 @@ async function saveReview(id, correct) {
       if (page !== "practice") renderPage();
     }
   } catch (error) {
-    if (session === active) status("sync-status", "Не удалось сохранить ответ. Проверь подключение и повтори.");
+    if (session === active && page !== "practice") syncNotice("Не удалось сохранить ответ. Проверь подключение и повтори.");
     throw error;
   } finally {
     active.writes--;
@@ -325,6 +335,17 @@ function openLookup() {
   get("lookup-word").focus();
 }
 
+function clearSyncNotice() {
+  clearTimeout(noticeTimeout);
+  status("sync-status", "");
+}
+
+function syncNotice(text, temporary = false) {
+  clearSyncNotice();
+  status("sync-status", text);
+  if (temporary) noticeTimeout = setTimeout(clearSyncNotice, 3200);
+}
+
 get("lookup-form").addEventListener("submit", async event => {
   event.preventDefault();
   const term = get("lookup-word").value.trim();
@@ -366,7 +387,7 @@ get("save-word").addEventListener("submit", async event => {
     addDialog.close();
     get("my-search").value = "";
     navigate("mine");
-    status("sync-status", "Карточка сохранена в «Моих словах».");
+    syncNotice("Карточка сохранена в «Моих словах».", true);
   } catch {
     status("lookup-status", "Не удалось сохранить карточку. Попробуй ещё раз.");
   } finally {
@@ -381,7 +402,7 @@ get("copy-word").addEventListener("click", async () => {
     get("copy-word").textContent = added ? "Добавлено в мои слова" : "Уже в моих словах";
   } catch {
     get("copy-word").disabled = false;
-    status("sync-status", "Не удалось скопировать карточку. Попробуй ещё раз.");
+    syncNotice("Не удалось скопировать карточку. Попробуй ещё раз.");
   }
 });
 
@@ -432,13 +453,15 @@ get("export-words").addEventListener("click", () => {
 });
 
 get("today-start").addEventListener("click", () => {
-  if (practicePool(allCards(), reviews(), { source: "all", filter: "due" }).length) showPractice({});
+  if (dailyPlan(allCards(), reviews()).cards.length) showPractice({});
   else navigate("catalog");
 });
 get("catalog-search").addEventListener("input", () => { catalogueLimit = 32; renderCatalog(); });
 get("all-topics").addEventListener("click", () => { selectedTopic = ""; get("catalog-search").value = ""; renderCatalog(); });
 get("catalog-more").addEventListener("click", () => { catalogueLimit += 32; renderCatalog(); });
-get("catalog-practice").addEventListener("click", () => showPractice({ source: "catalog", topic: selectedTopic, filter: "all" }));
+get("catalog-practice").addEventListener("click", () => showPractice({
+  source: "catalog", topic: selectedTopic, query: get("catalog-search").value.trim(), filter: "all",
+}));
 get("my-search").addEventListener("input", () => { personalLimit = 32; renderMine(); });
 get("my-more").addEventListener("click", () => { personalLimit += 32; renderMine(); });
 get("mine-practice").addEventListener("click", () => showPractice({ source: "personal", filter: "all" }));
@@ -447,6 +470,15 @@ get("quick-add").addEventListener("click", openLookup);
 get("close-add").addEventListener("click", () => addDialog.close());
 get("close-detail").addEventListener("click", () => detailDialog.close());
 get("detail-speak").addEventListener("click", () => nativeSpeech(detailCard.english));
+document.addEventListener("click", event => {
+  if (profile.open && !profile.contains(event.target)) profile.open = false;
+});
+profile.addEventListener("keydown", event => {
+  if (event.key === "Escape" && profile.open) {
+    profile.open = false;
+    profile.querySelector("summary").focus();
+  }
+});
 window.addEventListener("hashchange", readPage);
 
 wireAuth({
@@ -461,4 +493,8 @@ loadCatalog((cards, updatedAt) => {
   feedUpdatedAt = updatedAt ?? "";
   carryLegacy(session);
   renderPage();
-}).catch(() => status("catalog-status", "Каталог не загрузился. Обнови страницу, чтобы повторить."));
+}).catch(() => {
+  catalogFailed = true;
+  status("catalog-status", "Каталог не загрузился. Обнови страницу, чтобы повторить.");
+  renderPage();
+});

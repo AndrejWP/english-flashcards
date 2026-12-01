@@ -1,7 +1,7 @@
 import { connectCloud } from "./cloud.js?v=3";
 import { firebaseConfig } from "./firebase-config.js";
 import { isNicknameAccount } from "./nickname.js";
-import { get, status } from "./ui.js";
+import { get, status } from "./ui.js?v=5";
 
 function authError(error, legacy, fallback) {
   const invalid = legacy ? "Проверь почту и пароль." : "Проверь ник и пароль.";
@@ -50,7 +50,6 @@ export function wireAuth({ onAccount, onDemo, session, render }) {
 
   get("demo").addEventListener("click", onDemo);
   get("sign-out").addEventListener("click", signOut);
-  get("mobile-sign-out").addEventListener("click", signOut);
   get("legacy-toggle").addEventListener("click", () => {
     setLegacyMode(!legacy);
     get(legacy ? "email" : "nickname").focus();
