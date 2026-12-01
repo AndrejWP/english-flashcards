@@ -3,13 +3,16 @@ import { loadCatalog, searchCards, topics } from "./catalog.js?v=4";
 import { createGrammarView } from "./grammar-view.js?v=5";
 import { lookupWord } from "./lexicon.js";
 import { isNicknameAccount } from "./nickname.js";
-import { createPractice, dailyPlan } from "./practice.js?v=5";
+import { createPractice, dailyPlan } from "./practice.js?v=7";
 import { cardsAsTsv, identifyCards, isDue, isMastered, nextReview, parseCards } from "./study.js";
 import { button, element, fillCardDetails, get, nativeSpeech, originLabel, status } from "./ui.js?v=5";
+import { wireWordList } from "./word-list.js?v=7";
 
 const pageNames = { today: "Сегодня", catalog: "Каталог", mine: "Мои слова", practice: "Практика", grammar: "Времена" };
 const emptyReviews = new Map();
 const addDialog = get("add-dialog");
+const singleMode = get("add-mode-single");
+const listMode = get("add-mode-list");
 const detailDialog = get("detail-dialog");
 const profile = get("profile");
 let page = "today";
@@ -36,6 +39,7 @@ const practice = createPractice({
 const grammar = createGrammarView({ reviews, saveReview });
 const plurals = new Intl.PluralRules("ru");
 const cardCount = count => count + " " + ({ one: "карточка", few: "карточки", many: "карточек" }[plurals.select(count)] ?? "карточки");
+const wordList = wireWordList({ catalog: () => catalog, save: saveLookupCards, onSaved: finishLookup, cardCount });
 const dateFormat = new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long", weekday: "long" });
 
 function navigate(target) {
@@ -306,15 +310,17 @@ async function savePersonal(input, enrich = false) {
     const entries = await identifyCards(input.map(({ english, translation, example = "", details }) => ({
       english: english.trim(), translation: translation.trim(), example: example.trim(), ...(details ? { details } : {}),
     })));
-    const existing = new Map(active.personal.map(card => [card.id, card]));
+    if (session !== active) return 0;
+    const existing = new Set(active.personal.map(card => card.id));
     const changes = new Map();
     for (const card of entries) {
       if (!existing.has(card.id) || enrich) changes.set(card.id, card);
     }
     if (active.account && changes.size) await cloud.saveCards(active.account.uid, [...changes.values()]);
     if (session !== active) return 0;
-    for (const card of changes.values()) existing.set(card.id, { ...card, origin: "personal" });
-    active.personal = [...existing.values()];
+    const latest = new Map(active.personal.map(card => [card.id, card]));
+    for (const card of changes.values()) latest.set(card.id, { ...card, origin: "personal" });
+    active.personal = [...latest.values()];
     renderPage();
     return changes.size;
   } finally {
@@ -325,6 +331,7 @@ async function savePersonal(input, enrich = false) {
 
 function openLookup() {
   lookup = null;
+  wordList.reset();
   get("lookup-submit").disabled = false;
   get("save-word-submit").disabled = false;
   get("lookup-form").reset();
@@ -332,7 +339,33 @@ function openLookup() {
   get("save-word").hidden = true;
   status("lookup-status", "");
   addDialog.showModal();
-  get("lookup-word").focus();
+  setLookupMode(false);
+}
+
+function setLookupMode(list) {
+  get("lookup-single").hidden = list;
+  get("lookup-list").hidden = !list;
+  singleMode.setAttribute("aria-pressed", String(!list));
+  listMode.setAttribute("aria-pressed", String(list));
+  const field = list ? (get("list-lookup-form").hidden ? "list-lookup-heading" : "list-lookup-input") : "lookup-word";
+  get(field).focus();
+}
+
+async function saveLookupCards(cards, enrich = false) {
+  singleMode.disabled = listMode.disabled = true;
+  try {
+    return await savePersonal(cards, enrich);
+  } finally {
+    singleMode.disabled = listMode.disabled = false;
+  }
+}
+
+function finishLookup(message) {
+  if (!addDialog.open) return;
+  addDialog.close();
+  get("my-search").value = "";
+  navigate("mine");
+  syncNotice(message, true);
 }
 
 function clearSyncNotice() {
@@ -379,15 +412,13 @@ get("lookup-form").addEventListener("submit", async event => {
 get("save-word").addEventListener("submit", async event => {
   event.preventDefault();
   if (!lookup?.english) return;
+  const request = lookup;
   const card = { ...lookup, translation: get("word-translation").value.trim(), example: get("word-example").value.trim() };
   if (!card.translation) return;
   get("save-word-submit").disabled = true;
   try {
-    await savePersonal([card], true);
-    addDialog.close();
-    get("my-search").value = "";
-    navigate("mine");
-    syncNotice("Карточка сохранена в «Моих словах».", true);
+    await saveLookupCards([card], true);
+    if (lookup === request && addDialog.open) finishLookup("Карточка сохранена в «Моих словах».");
   } catch {
     status("lookup-status", "Не удалось сохранить карточку. Попробуй ещё раз.");
   } finally {
@@ -467,7 +498,14 @@ get("my-more").addEventListener("click", () => { personalLimit += 32; renderMine
 get("mine-practice").addEventListener("click", () => showPractice({ source: "personal", filter: "all" }));
 get("mine-add").addEventListener("click", openLookup);
 get("quick-add").addEventListener("click", openLookup);
+singleMode.addEventListener("click", () => setLookupMode(false));
+listMode.addEventListener("click", () => setLookupMode(true));
 get("close-add").addEventListener("click", () => addDialog.close());
+addDialog.addEventListener("close", () => {
+  if (addDialog.open) return;
+  lookup = null;
+  wordList.reset();
+});
 get("close-detail").addEventListener("click", () => detailDialog.close());
 get("detail-speak").addEventListener("click", () => nativeSpeech(detailCard.english));
 document.addEventListener("click", event => {

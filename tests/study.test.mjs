@@ -7,6 +7,7 @@ import { dictionarySenses, lookupWord } from "../lexicon.js";
 import { dailyPlan, practicePool } from "../practice.js";
 import { extractPhrases } from "../scripts/update-phrases.mjs";
 import { identifyCards, isMastered, nextReview } from "../study.js";
+import { lookupWordList, parseWordList } from "../word-list.js";
 
 test("the same word has an independent catalogue and personal review", async () => {
   const [personal] = await identifyCards([{ english: "take", translation: "брать", example: "" }]);
@@ -65,6 +66,43 @@ test("dictionary examples stay with their own senses", async () => {
   assert.equal(word.translation, "банк");
   assert.equal(word.example, "");
   assert.equal(word.details.senses[1].example, "We sat on the river bank.");
+});
+
+test("pasted word lists keep phrases and skip empty or repeated lines", () => {
+  const text = ["## To show up", "", "\\", "To choose \\", "Center\\", "• Drop counter", "5. During this time", "to  CHOOSE"].join("\r\n");
+  assert.deepEqual(parseWordList(text), ["To show up", "To choose", "Center", "Drop counter", "During this time"]);
+});
+
+test("list lookups limit parallel requests and recover from individual dictionary failures", async () => {
+  const words = ["show up", "choose", "drop counter", "during this time", "raw"];
+  const completed = [];
+  let running = 0;
+  let peak = 0;
+  await lookupWordList(words, async english => {
+    running++;
+    peak = Math.max(peak, running);
+    await Promise.resolve();
+    running--;
+    if (english === "drop counter") throw new Error("Dictionary unavailable");
+    return { english, translation: "перевод" };
+  }, (index, card) => { completed[index] = card; }, new AbortController().signal);
+  assert.equal(peak, 3);
+  assert.deepEqual(completed.map(card => card?.english ?? null), ["show up", "choose", null, "during this time", "raw"]);
+});
+
+test("cancelling list lookup stops new requests and ignores responses still in flight", async () => {
+  const controller = new AbortController();
+  const requested = [];
+  const reported = [];
+  await lookupWordList(["one", "two", "three", "four"], async word => {
+    requested.push(word);
+    return { english: word };
+  }, (_index, card) => {
+    reported.push(card.english);
+    controller.abort();
+  }, controller.signal);
+  assert.deepEqual(requested, ["one", "two", "three"]);
+  assert.deepEqual(reported, ["one"]);
 });
 
 test("pronoun and contraction variants work with individual blanks", () => {

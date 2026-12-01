@@ -450,10 +450,11 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 10px; }
 :is(#grammar-fields, #typing-fields) input[aria-invalid="true"] { border-color: #a54154; }
 
 .dialog {
+  --dialog-padding: clamp(1rem, 3vw, 1.45rem);
   width: min(calc(100% - 1.5rem), 32rem);
   max-height: min(90vh, 46rem);
   max-height: min(90dvh, 46rem);
-  padding: clamp(1rem, 3vw, 1.45rem);
+  padding: var(--dialog-padding);
   border: 1px solid var(--line);
   border-radius: 16px;
   background: var(--paper);
@@ -466,6 +467,22 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 10px; }
 .close-button { border: 0; font-size: 1.55rem; }
 .dialog .notice, .lookup-result, .dialog > .actions { margin-top: .85rem; }
 .lookup-result { padding-top: .85rem; border-top: 1px solid var(--line); }
+.add-modes { display: flex; gap: .45rem; margin-bottom: .95rem; }
+.add-modes .button { border-color: var(--line); }
+.add-modes .button[aria-pressed="true"] { color: var(--accent); border-color: #d9becb; background: var(--blush); }
+.list-lookup-row { padding: .62rem 0; border-top: 1px solid var(--line); }
+#list-lookup-status { margin-top: 0; margin-bottom: .6rem; }
+.list-lookup-row .field { grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); align-items: center; gap: .6rem; }
+.list-lookup-term, .list-lookup-example { overflow-wrap: anywhere; }
+.list-lookup-example { margin-top: .35rem; font-size: .85rem; }
+.list-lookup-footer {
+  position: sticky;
+  bottom: calc(-1 * var(--dialog-padding));
+  margin: 0 calc(-1 * var(--dialog-padding)) calc(-1 * var(--dialog-padding));
+  padding: .65rem var(--dialog-padding) var(--dialog-padding);
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+}
 #lookup-senses:empty { display: none; }
 .origin-label { color: var(--muted); font-size: .875rem; }
 .detail-word { margin-bottom: .6rem; }
@@ -542,4 +559,5 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 10px; }
   .settings-grid { grid-template-columns: 1fr; }
   .grammar-switch { gap: .3rem; }
   .grammar-switch .button { padding-inline: .49rem; font-size: .84rem; }
+  .list-lookup-row .field { grid-template-columns: 1fr; gap: .25rem; }
 }

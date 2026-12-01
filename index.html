@@ -19,7 +19,7 @@
   <link rel="icon" type="image/png" sizes="48x48" href="./icons/flashcards-48.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/flashcards-180.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css?v=5">
+  <link rel="stylesheet" href="./styles.css?v=7">
 </head>
 <body>
   <main id="guest" class="guest">
@@ -186,7 +186,7 @@
             <p class="notice" id="practice-error" role="status" hidden></p>
             <button class="button primary reveal" id="reveal" type="button" aria-controls="card-detail" aria-expanded="false">Показать перевод</button>
             <div class="ratings" id="ratings" hidden>
-              <button class="button" id="again" type="button">Ещё раз</button>
+              <button class="button" id="again" type="button" title="Вернуть в очередь через 10 минут">Не знаю</button>
               <button class="button primary" id="known" type="button">Знаю</button>
             </div>
             <div class="study-links">
@@ -245,18 +245,46 @@
     </form>
   </dialog>
   <dialog id="add-dialog" class="dialog" aria-labelledby="add-title">
-    <div class="dialog-head"><h2 id="add-title">Добавить слово</h2><button class="icon-button close-button" id="close-add" type="button" aria-label="Закрыть">×</button></div>
-    <form class="stack lookup-form" id="lookup-form">
-      <label class="field">Английское слово или фраза<input id="lookup-word" type="text" placeholder="Например, run или take off" autocapitalize="off" required></label>
-      <button class="button primary" id="lookup-submit" type="submit">Найти перевод</button>
-    </form>
-    <p class="notice" id="lookup-status" role="status" hidden></p>
-    <form class="stack lookup-result" id="save-word" hidden>
-      <label class="field">Перевод для карточки<input id="word-translation" type="text" required></label>
-      <label class="field">Пример<input id="word-example" type="text" lang="en"></label>
-      <div id="lookup-senses"></div>
-      <button class="button primary" id="save-word-submit" type="submit">Добавить в мои слова</button>
-    </form>
+    <div class="dialog-head"><h2 id="add-title">Добавить карточки</h2><button class="icon-button close-button" id="close-add" type="button" aria-label="Закрыть">×</button></div>
+    <div class="add-modes" role="group" aria-label="Способ добавления">
+      <button class="button" id="add-mode-single" type="button" aria-controls="lookup-single" aria-pressed="true">Одно слово</button>
+      <button class="button" id="add-mode-list" type="button" aria-controls="lookup-list" aria-pressed="false">Список</button>
+    </div>
+    <div id="lookup-single">
+      <form class="stack" id="lookup-form">
+        <label class="field">Английское слово или фраза<input id="lookup-word" type="text" placeholder="Например, run или take off" autocapitalize="off" required></label>
+        <button class="button primary" id="lookup-submit" type="submit">Найти перевод</button>
+      </form>
+      <p class="notice" id="lookup-status" role="status" hidden></p>
+      <form class="stack lookup-result" id="save-word" hidden>
+        <label class="field">Перевод для карточки<input id="word-translation" type="text" required></label>
+        <label class="field">Пример<input id="word-example" type="text" lang="en"></label>
+        <div id="lookup-senses"></div>
+        <button class="button primary" id="save-word-submit" type="submit">Добавить в мои слова</button>
+      </form>
+    </div>
+    <div id="lookup-list" hidden>
+      <form class="stack" id="list-lookup-form">
+        <label class="field">Слова и фразы, по одному на строку
+          <textarea id="list-lookup-input" lang="en" placeholder="To show up&#10;To choose&#10;During this time" autocapitalize="off" spellcheck="false" rows="5" required></textarea>
+        </label>
+        <button class="button primary" type="submit">Найти переводы</button>
+      </form>
+      <div id="list-lookup-review" hidden>
+        <div class="section-head">
+          <h3 id="list-lookup-heading" tabindex="-1">Переводы</h3>
+          <button class="text-button" id="list-lookup-stop" type="button" hidden>Остановить поиск</button>
+          <button class="text-button" id="list-lookup-edit" type="button">Изменить список</button>
+        </div>
+        <p class="notice" id="list-lookup-status" role="status" hidden></p>
+        <div id="list-lookup-rows"></div>
+        <div class="list-lookup-footer actions">
+          <button class="button primary" id="list-lookup-save" type="button" disabled>Сохранить карточки</button>
+          <button class="text-button" id="list-lookup-retry" type="button" hidden>Найти пропущенные</button>
+        </div>
+      </div>
+      <p class="notice" id="list-input-status" role="status" hidden></p>
+    </div>
   </dialog>
   <dialog id="detail-dialog" class="dialog" aria-labelledby="detail-term">
     <div class="dialog-head"><span class="origin-label" id="detail-origin"></span><button class="icon-button close-button" id="close-detail" type="button" aria-label="Закрыть">×</button></div>
@@ -265,6 +293,6 @@
     <div class="actions"><button class="button" id="detail-speak" type="button">Произнести</button><button class="button primary" id="copy-word" type="button">В мои слова</button></div>
   </dialog>
   <noscript><p>Для карточек нужен JavaScript.</p></noscript>
-  <script type="module" src="./app.js?v=6"></script>
+  <script type="module" src="./app.js?v=7"></script>
 </body>
 </html>
