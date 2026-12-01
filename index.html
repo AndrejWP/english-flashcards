@@ -3,15 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#17253b">
+  <meta name="theme-color" content="#f3f6fb">
   <meta name="description" content="Английские слова, карточки и упражнения на времена.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Flashcards">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="English Flashcards">
+  <meta property="og:description" content="Английские слова, карточки и упражнения на времена.">
+  <meta property="og:url" content="https://andrejwp.github.io/english-flashcards/">
+  <meta property="og:image" content="https://andrejwp.github.io/english-flashcards/icons/flashcards-512.png">
+  <meta property="og:image:alt" content="Карточки Aa с розовыми цветами на фоне летнего леса">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
   <title>English Flashcards</title>
-  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="icon" type="image/png" sizes="48x48" href="./icons/flashcards-48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/flashcards-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css?v=4">
 </head>
 <body>
   <main id="guest" class="guest">
     <article class="welcome">
-      <div class="brand"><span class="brand-icon" aria-hidden="true">Aa</span><span lang="en">English Flashcards</span></div>
+      <div class="brand"><img class="brand-icon" src="./icons/flashcards-48.png" width="48" height="48" alt=""><span lang="en">English Flashcards</span></div>
       <div class="welcome-content">
         <h1>Английский в контексте</h1>
         <p>Повторяй слова, разбирай разные значения и тренируй времена.</p>
@@ -43,7 +56,7 @@
 
   <div id="workspace" class="workspace" hidden>
     <aside class="sidebar">
-      <a class="brand" href="#today"><span class="brand-icon" aria-hidden="true">Aa</span><span lang="en">English Flashcards</span></a>
+      <a class="brand" href="#today"><img class="brand-icon" src="./icons/flashcards-48.png" width="48" height="48" alt=""><span lang="en">English Flashcards</span></a>
       <nav class="navigation" aria-label="Разделы">
         <a href="#today" data-page="today"><span class="nav-icon" aria-hidden="true">◉</span>Сегодня</a>
         <a href="#catalog" data-page="catalog"><span class="nav-icon" aria-hidden="true">▤</span>Каталог</a>
@@ -59,7 +72,7 @@
 
     <main id="main-content" class="workspace-content">
       <header class="topbar">
-        <span class="mobile-brand" lang="en">English Flashcards</span>
+        <span class="brand mobile-brand"><img class="brand-icon" src="./icons/flashcards-48.png" width="48" height="48" alt=""><span lang="en">English Flashcards</span></span>
         <div class="topbar-actions"><button class="button top-add" id="quick-add" type="button">Добавить слово</button><button class="button mobile-exit" id="mobile-sign-out" type="button">Выйти</button></div>
       </header>
 
