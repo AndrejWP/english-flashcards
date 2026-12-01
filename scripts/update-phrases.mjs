@@ -17,6 +17,7 @@ const excluded = /\b(?:fuck\w*|shit\w*|damn|bitch|kill\w*|murder\w*|rape\w*|sex\
 const allowedSentence = /^[\p{L}\d][\p{L}\p{M}\d ,.'‘’?!—\-()]+[.!?]$/u;
 const partsOfSpeech = new Set(["существительное", "глагол", "прилагательное", "наречие"]);
 const inflection = /^(?:alternative (?:form|spelling) of|plural of|(?:simple )?past tense (?:and past participle )?of|simple past (?:tense )?(?:and past participle )?of|(?:present|past) participle of|(?:third.person singular|comparative|superlative).*?\bof)\b/iu;
+const dictionaryNote = /^(?:(?:near[- ]?)?(?:synonyms?|antonyms?)|(?:coordinate|related|derived) terms?|hyponyms?|hypernyms?|see also)\s*:/iu;
 const commonWords = new Set((
   "about after again almost also always another because before being between both cannot could does doing down each " +
   "either else even every from going good have here into just kind know like make many maybe more most much must only " +
@@ -91,20 +92,25 @@ export function dictionaryCandidates(phrases, known) {
 
 export function dictionaryCard(word, entries, phrase) {
   if (!Array.isArray(entries)) return null;
-  const senses = dictionarySenses(entries)
-    .filter(sense => partsOfSpeech.has(sense.pos) && !inflection.test(sense.definition)
-      && /[А-Яа-яЁё]/u.test(sense.translation) && sense.translation.length <= 130
-      && sense.definition.length <= 280 && !excluded.test(sense.definition + " " + sense.example))
+  const definitions = dictionarySenses(entries, { translatedFirst: false })
+    .filter(sense => partsOfSpeech.has(sense.pos) && sense.definition);
+  const usable = sense => !inflection.test(sense.definition) && /[А-Яа-яЁё]/u.test(sense.translation)
+    && sense.translation.length <= 130 && sense.definition.length <= 280 && !excluded.test(sense.definition);
+  // A translation of a secondary sense alone is not enough for a new study card.
+  if (!definitions.length || !usable(definitions[0])) return null;
+  const senses = definitions.filter(usable)
     .slice(0, 4)
-    .map(sense => ({ ...sense, example: sense.example.length <= 150 ? sense.example : "" }));
-  if (!senses.length) return null;
+    .map(sense => ({
+      ...sense, example: sense.example.length <= 150 && !dictionaryNote.test(sense.example)
+        && !excluded.test(sense.example) ? sense.example : "",
+    }));
 
   const references = [
     { name: "Wiktionary", url: "https://en.wiktionary.org/wiki/" + encodeURIComponent(word), license: "CC BY-SA 4.0" },
     { name: "FreeDictionaryAPI.com", url: "https://freedictionaryapi.com/" },
   ];
   const card = { key: word, topic: "dictionary", english: word, translation: senses[0].translation, senses, references };
-  if (!senses[0].example && phrase) {
+  if (definitions.length === 1 && !senses[0].example && phrase) {
     card.example = phrase.english;
     card.note = "Перевод примера из Tatoeba — " + phrase.translation;
     references.push(...phrase.references);

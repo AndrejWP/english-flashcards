@@ -16,7 +16,7 @@ function uniqueSenses(senses) {
   });
 }
 
-export function dictionarySenses(entries) {
+export function dictionarySenses(entries, { translatedFirst = true } = {}) {
   const senses = [];
   function collect(children, pos) {
     for (const sense of children ?? []) {
@@ -35,7 +35,8 @@ export function dictionarySenses(entries) {
   for (const entry of entries ?? []) {
     collect(entry.senses, partsOfSpeech[entry.partOfSpeech] ?? entry.partOfSpeech ?? "");
   }
-  return uniqueSenses(senses).sort((a, b) => Number(Boolean(b.translation)) - Number(Boolean(a.translation)));
+  const unique = uniqueSenses(senses);
+  return translatedFirst ? unique.sort((a, b) => Number(Boolean(b.translation)) - Number(Boolean(a.translation))) : unique;
 }
 
 function labelledReference(name, url, license) {

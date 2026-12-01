@@ -178,6 +178,24 @@ test("refresh appends at most one copy and keeps public cards linked to their so
     ["catalog:community:100", "catalog:community:200", "catalog:dictionary:invoice"]);
 });
 
+test("imported words preserve the primary sense and keep examples tied to it", () => {
+  const entry = {
+    partOfSpeech: "noun",
+    senses: [
+      { definition: "A building that someone lives in." },
+      { definition: "The audience in a theatre.", translations: [{ language: { code: "ru" }, word: "публи́ка" }] },
+    ],
+  };
+  assert.equal(dictionaryCard("house", [entry]), null);
+  entry.senses[0].translations = [{ language: { code: "ru" }, word: "до́м" }];
+  entry.senses[0].examples = ["Near-synonyms: dwelling"];
+  const encoded = dictionaryCard("house", [entry], { english: "We bought a house." });
+  assert.equal(encoded.translation, "до́м");
+  assert.equal(encoded.senses[0].example, "");
+  assert.equal(encoded.example, undefined);
+  assert.equal(searchCards(buildCatalog([encoded]), "дом").length, 1);
+});
+
 test("Tatoeba import keeps both attribution links and accepts direct Russian translations", () => {
   const result = extractPhrases({ data: [{
     id: 12, text: "Could you open the window, please?", translations: [[

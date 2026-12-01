@@ -923,7 +923,7 @@
           "pos": "существительное",
           "translation": "аэропо́рт, аэродро́м, аэровокза́л",
           "definition": "An airfield (an area designated for the takeoff and landing of aircraft), including one or more runways and (for commercial airports) one or more passenger terminals.",
-          "example": "Near-synonyms: airfield, aerodrome, airdrome"
+          "example": ""
         }
       ],
       "references": [
@@ -935,33 +935,20 @@
         {
           "name": "FreeDictionaryAPI.com",
           "url": "https://freedictionaryapi.com/"
-        }
-      ]
-    },
-    {
-      "key": "people",
-      "topic": "dictionary",
-      "english": "people",
-      "translation": "родня́",
-      "senses": [
-        {
-          "pos": "существительное",
-          "translation": "родня́",
-          "definition": "A person's ancestors, relatives or family.",
-          "example": "My people lived through the Black Plague and the Thirty Years War."
-        }
-      ],
-      "references": [
-        {
-          "name": "Wiktionary",
-          "url": "https://en.wiktionary.org/wiki/people",
-          "license": "CC BY-SA 4.0"
         },
         {
-          "name": "FreeDictionaryAPI.com",
-          "url": "https://freedictionaryapi.com/"
+          "name": "Tatoeba · Tartar · 14099831",
+          "url": "https://tatoeba.org/en/sentences/show/14099831",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 412082",
+          "url": "https://tatoeba.org/en/sentences/show/412082",
+          "license": "CC BY 2.0 FR"
         }
-      ]
+      ],
+      "example": "I am at the airport now.",
+      "note": "Перевод примера из Tatoeba — Я сейчас в аэропорту."
     },
     {
       "key": "planning",
@@ -992,49 +979,6 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/planning",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "name": "FreeDictionaryAPI.com",
-          "url": "https://freedictionaryapi.com/"
-        },
-        {
-          "name": "Tatoeba · CK · 7002635",
-          "url": "https://tatoeba.org/en/sentences/show/7002635",
-          "license": "CC BY 2.0 FR"
-        },
-        {
-          "name": "Tatoeba · перевод · odexed · 7002798",
-          "url": "https://tatoeba.org/en/sentences/show/7002798",
-          "license": "CC BY 2.0 FR"
-        }
-      ],
-      "example": "Tom isn't planning to meet Mary at the airport.",
-      "note": "Перевод примера из Tatoeba — Том не планирует встречать Мэри в аэропорту."
-    },
-    {
-      "key": "house",
-      "topic": "dictionary",
-      "english": "house",
-      "translation": "вмеща́ть",
-      "senses": [
-        {
-          "pos": "глагол",
-          "translation": "вмеща́ть",
-          "definition": "(transitive) To keep within a structure or container.",
-          "example": "The car is housed in the garage."
-        },
-        {
-          "pos": "глагол",
-          "translation": "помеща́ть, сели́ть",
-          "definition": "(transitive) To admit to residence; to harbor.",
-          "example": ""
-        }
-      ],
-      "references": [
-        {
-          "name": "Wiktionary",
-          "url": "https://en.wiktionary.org/wiki/house",
           "license": "CC BY-SA 4.0"
         },
         {
@@ -1097,31 +1041,6 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/great",
-          "license": "CC BY-SA 4.0"
-        },
-        {
-          "name": "FreeDictionaryAPI.com",
-          "url": "https://freedictionaryapi.com/"
-        }
-      ]
-    },
-    {
-      "key": "prove",
-      "topic": "dictionary",
-      "english": "prove",
-      "translation": "ока́зываться, оказа́ться",
-      "senses": [
-        {
-          "pos": "глагол",
-          "translation": "ока́зываться, оказа́ться",
-          "definition": "(intransitive) To turn out; to manifest.",
-          "example": "It proved to be a cold day."
-        }
-      ],
-      "references": [
-        {
-          "name": "Wiktionary",
-          "url": "https://en.wiktionary.org/wiki/prove",
           "license": "CC BY-SA 4.0"
         },
         {

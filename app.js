@@ -1,9 +1,9 @@
 import { wireAuth } from "./auth-ui.js?v=6";
-import { loadCatalog, searchCards, topics } from "./catalog.js?v=9";
+import { loadCatalog, searchCards, topics } from "./catalog.js?v=10";
 import { createGrammarView } from "./grammar-view.js?v=9";
 import { lookupWord } from "./lexicon.js";
 import { isNicknameAccount } from "./nickname.js";
-import { createPractice, dailyPlan } from "./practice.js?v=9";
+import { createPractice, dailyPlan } from "./practice.js?v=10";
 import { cardsAsTsv, identifyCards, isDue, isMastered, nextReview, parseCards } from "./study.js";
 import { button, element, fillCardDetails, get, nativeSpeech, originLabel, status } from "./ui.js?v=5";
 import { wireWordList } from "./word-list.js?v=7";

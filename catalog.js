@@ -16,14 +16,14 @@ export function normalizeTerm(text) {
 }
 
 export function searchCards(cards, query) {
-  const search = normalizeTerm(query);
+  const search = normalizeTerm(query).replaceAll("\u0301", "");
   if (!search) return cards;
   return cards.filter((card) => {
     const text = [
       card.english, card.translation, ...(card.details?.forms ?? []),
       ...(card.details?.senses ?? []).map((sense) => sense.translation),
     ].join(" ");
-    return normalizeTerm(text).includes(search);
+    return normalizeTerm(text).replaceAll("\u0301", "").includes(search);
   });
 }
 
