@@ -48,7 +48,9 @@ export function wireAuth({ onAccount, onDemo, session, render }) {
     }
   }
 
-  get("demo").addEventListener("click", onDemo);
+  const demo = get("demo");
+  demo.addEventListener("click", onDemo);
+  demo.disabled = false;
   get("sign-out").addEventListener("click", signOut);
   get("legacy-toggle").addEventListener("click", () => {
     setLegacyMode(!legacy);

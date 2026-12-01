@@ -1,4 +1,4 @@
-import { wireAuth } from "./auth-ui.js?v=5";
+import { wireAuth } from "./auth-ui.js?v=6";
 import { loadCatalog, searchCards, topics } from "./catalog.js?v=4";
 import { createGrammarView } from "./grammar-view.js?v=5";
 import { lookupWord } from "./lexicon.js";
