@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "cards": [
     {
       "key": "10553437",
@@ -1554,6 +1554,524 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/arrive",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "1077735",
+      "topic": "community",
+      "english": "The rule only applies to foreigners.",
+      "translation": "Это правило касается только иностранцев.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · keira_n · 1077735",
+          "url": "https://tatoeba.org/en/sentences/show/1077735",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8029742",
+          "url": "https://tatoeba.org/en/sentences/show/8029742",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8776772",
+      "topic": "community",
+      "english": "Could you give me a toothpick, please?",
+      "translation": "Ты не мог бы дать мне зубочистку?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · weihaiping · 8776772",
+          "url": "https://tatoeba.org/en/sentences/show/8776772",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9368341",
+          "url": "https://tatoeba.org/en/sentences/show/9368341",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11162376",
+      "topic": "community",
+      "english": "Hang in there, Tom! Help is on the way.",
+      "translation": "Держись, Том! Помощь уже в пути.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ddnktr · 11162376",
+          "url": "https://tatoeba.org/en/sentences/show/11162376",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · ZegPhig · 9732263",
+          "url": "https://tatoeba.org/en/sentences/show/9732263",
+          "license": "CC0 1.0"
+        }
+      ]
+    },
+    {
+      "key": "3359960",
+      "topic": "community",
+      "english": "Look what I found.",
+      "translation": "Смотри, что я нашёл.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3359960",
+          "url": "https://tatoeba.org/en/sentences/show/3359960",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3500871",
+          "url": "https://tatoeba.org/en/sentences/show/3500871",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "242115",
+      "topic": "community",
+      "english": "Could you lend me some money until this weekend?",
+      "translation": "Мог бы ты одолжить мне немного денег до конца этой недели?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 242115",
+          "url": "https://tatoeba.org/en/sentences/show/242115",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 2534382",
+          "url": "https://tatoeba.org/en/sentences/show/2534382",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10121714",
+      "topic": "community",
+      "english": "He accompanied me on the way home.",
+      "translation": "Он проводил меня до дома.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 10121714",
+          "url": "https://tatoeba.org/en/sentences/show/10121714",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8172221",
+          "url": "https://tatoeba.org/en/sentences/show/8172221",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "23454",
+      "topic": "community",
+      "english": "Our country's climate is temperate.",
+      "translation": "Климат нашей страны умеренный.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Swift · 23454",
+          "url": "https://tatoeba.org/en/sentences/show/23454",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Balamax · 1513969",
+          "url": "https://tatoeba.org/en/sentences/show/1513969",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6337931",
+      "topic": "community",
+      "english": "Could you call a taxi for me?",
+      "translation": "Ты не мог бы вызвать мне такси?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6337931",
+          "url": "https://tatoeba.org/en/sentences/show/6337931",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9194059",
+          "url": "https://tatoeba.org/en/sentences/show/9194059",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10621261",
+      "topic": "community",
+      "english": "I met Tom on the way here.",
+      "translation": "Я по дороге сюда Тома встретил.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 10621261",
+          "url": "https://tatoeba.org/en/sentences/show/10621261",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9165530",
+          "url": "https://tatoeba.org/en/sentences/show/9165530",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5916679",
+      "topic": "community",
+      "english": "Tom is a bit shorter than I am.",
+      "translation": "Том немного ниже меня.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5916679",
+          "url": "https://tatoeba.org/en/sentences/show/5916679",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6365181",
+          "url": "https://tatoeba.org/en/sentences/show/6365181",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5352151",
+      "topic": "community",
+      "english": "Could you dim the lights a little?",
+      "translation": "Ты не мог бы немного приглушить свет?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 5352151",
+          "url": "https://tatoeba.org/en/sentences/show/5352151",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5352212",
+          "url": "https://tatoeba.org/en/sentences/show/5352212",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13902155",
+      "topic": "community",
+      "english": "We bought something to eat on the way.",
+      "translation": "По дороге мы купили еды.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Ioan_Cristian · 13902155",
+          "url": "https://tatoeba.org/en/sentences/show/13902155",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13907645",
+          "url": "https://tatoeba.org/en/sentences/show/13907645",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "please",
+      "topic": "dictionary",
+      "english": "please",
+      "translation": "ра́довать, угожда́ть, нра́виться, доставля́ть удово́льствие, удовлетворя́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "ра́довать, угожда́ть, нра́виться, доставля́ть удово́льствие, удовлетворя́ть",
+          "definition": "(ambitransitive) To make happy or satisfy; to give pleasure to.",
+          "example": "Her presentation pleased the executives."
+        },
+        {
+          "pos": "наречие",
+          "translation": "пожа́луйста, прошу́, бу́дьте добры́, бу́дь добр, бу́дь добра́",
+          "definition": "Used to make a polite request.",
+          "example": "Please, pass the bread."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/please",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "back",
+      "topic": "dictionary",
+      "english": "back",
+      "translation": "за́дний, ты́льный, хвостово́й",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "за́дний, ты́льный, хвостово́й",
+          "definition": "At or near the rear.",
+          "example": "Go in the back door of the house."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "ста́рый",
+          "definition": "Not current.",
+          "example": "I’d like to find a back issue of that magazine."
+        },
+        {
+          "pos": "наречие",
+          "translation": "наза́д, обра́тно, вспять",
+          "definition": "(not comparable) To or in a previous condition or place.",
+          "example": "He gave back the money."
+        },
+        {
+          "pos": "наречие",
+          "translation": "наза́д",
+          "definition": "Away from the front or from an edge (of something or someone).",
+          "example": "Sit all the way back in your chair."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/back",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "topic": "dictionary",
+      "english": "school",
+      "translation": "шко́ла, учи́лище",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "шко́ла, учи́лище",
+          "definition": "(Canada, US, India) An institution dedicated to teaching and learning; an educational institution.",
+          "example": "Our children attend a public school in our neighborhood."
+        },
+        {
+          "pos": "существительное",
+          "translation": "вы́сшая шко́ла, вы́сшее уче́бное заведе́ние, университе́т, акаде́мия, институ́т",
+          "definition": "(UK) An educational institution providing primary and secondary education, prior to tertiary education (college or university).",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "уче́ние, шко́ла",
+          "definition": "(considered collectively) The followers of a particular doctrine; a particular way of thinking or particular doctrine; a school of thought.",
+          "example": "These economists belong to the monetarist school."
+        },
+        {
+          "pos": "глагол",
+          "translation": "учи́ть",
+          "definition": "(transitive) To educate, teach, or train (often, but not necessarily, in a school).",
+          "example": "Many future prime ministers were schooled in Eton."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/school",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "favor",
+      "topic": "dictionary",
+      "english": "favor",
+      "translation": "услу́га, одолже́ние, любе́зность",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "услу́га, одолже́ние, любе́зность",
+          "definition": "A kind or helpful deed; an instance of voluntarily assisting (someone).",
+          "example": "He did me a favor when he took the time to drive me home."
+        },
+        {
+          "pos": "существительное",
+          "translation": "расположе́ние, благоскло́нность, фаво́р",
+          "definition": "Goodwill; benevolent regard.",
+          "example": "She enjoyed the queen's favor."
+        },
+        {
+          "pos": "глагол",
+          "translation": "благоволи́ть",
+          "definition": "To look upon fondly; to prefer.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/favor",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "recovery",
+      "topic": "dictionary",
+      "english": "recovery",
+      "translation": "возвра́т, получе́ние вновь, получе́ние обра́тно",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "возвра́т, получе́ние вновь, получе́ние обра́тно",
+          "definition": "The act or process of regaining or repossession of something lost.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "выздоровле́ние, попра́вка",
+          "definition": "A return to normal health.",
+          "example": "I hope you make a full recovery."
+        },
+        {
+          "pos": "существительное",
+          "translation": "восстановле́ние, оздоровле́ние",
+          "definition": "A return to former status or position.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "оживле́ние, восстановле́ние, рекупера́ция",
+          "definition": "(economics) Renewed growth after a slump.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/recovery",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "rule",
+      "topic": "dictionary",
+      "english": "rule",
+      "translation": "пра́вило",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "пра́вило",
+          "definition": "A regulation, law, guideline.",
+          "example": "All participants must adhere to the rules."
+        },
+        {
+          "pos": "глагол",
+          "translation": "пра́вить, вла́ствовать, руководи́ть, госпо́дствовать, управля́ть",
+          "definition": "(transitive, stative) To regulate, be in charge of, make decisions for, reign over.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/rule",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "look",
+      "topic": "dictionary",
+      "english": "look",
+      "translation": "смотре́ть, посмотре́ть, гляде́ть, погляде́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "смотре́ть, посмотре́ть, гляде́ть, погляде́ть",
+          "definition": "To try to see, to pay attention to with one’s eyes.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "вы́глядеть",
+          "definition": "(copulative) To give an appearance of being.",
+          "example": "What a fright you looked in that hideous outfit."
+        },
+        {
+          "pos": "существительное",
+          "translation": "взгляд",
+          "definition": "The action of looking; an attempt to see.",
+          "example": "Let’s have a look under the hood of the car."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/look",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "weekend",
+      "topic": "dictionary",
+      "english": "weekend",
+      "translation": "уик-э́нд, выходны́е, коне́ц неде́ли, суббо́та и воскресе́нье",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "уик-э́нд, выходны́е, коне́ц неде́ли, суббо́та и воскресе́нье",
+          "definition": "The break in the working week, usually two days including the traditional holy or sabbath day. Thus in Western countries, Saturday and Sunday.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/weekend",
           "license": "CC BY-SA 4.0"
         },
         {
