@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "cards": [
     {
       "key": "10553437",
@@ -2072,6 +2072,444 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/weekend",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "24050",
+      "topic": "community",
+      "english": "How much is the rent per month?",
+      "translation": "Какова месячная рента?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 24050",
+          "url": "https://tatoeba.org/en/sentences/show/24050",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 422464",
+          "url": "https://tatoeba.org/en/sentences/show/422464",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "887589",
+      "topic": "community",
+      "english": "She went to the train station to see him off.",
+      "translation": "Она поехала на вокзал, чтобы проводить его.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 887589",
+          "url": "https://tatoeba.org/en/sentences/show/887589",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 6140960",
+          "url": "https://tatoeba.org/en/sentences/show/6140960",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "953297",
+      "topic": "community",
+      "english": "Have you ever eaten whale meat?",
+      "translation": "Ты когда-нибудь ел мясо кита?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 953297",
+          "url": "https://tatoeba.org/en/sentences/show/953297",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 4453955",
+          "url": "https://tatoeba.org/en/sentences/show/4453955",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2646048",
+      "topic": "community",
+      "english": "I'm not as fast as you.",
+      "translation": "Я не так быстр, как вы.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2646048",
+          "url": "https://tatoeba.org/en/sentences/show/2646048",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 2567390",
+          "url": "https://tatoeba.org/en/sentences/show/2567390",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1555",
+      "topic": "community",
+      "english": "When I left the train station, I saw a man.",
+      "translation": "На выходе из железнодорожной станции я видел человека.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · shortiiboy · 1555",
+          "url": "https://tatoeba.org/en/sentences/show/1555",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3428914",
+          "url": "https://tatoeba.org/en/sentences/show/3428914",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "326508",
+      "topic": "community",
+      "english": "Have you ever eaten Japanese food?",
+      "translation": "Вы когда-нибудь ели японскую еду?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 326508",
+          "url": "https://tatoeba.org/en/sentences/show/326508",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 446905",
+          "url": "https://tatoeba.org/en/sentences/show/446905",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6652075",
+      "topic": "community",
+      "english": "Tom said that he wanted to talk to me.",
+      "translation": "Том сказал, что хочет со мной поговорить.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6652075",
+          "url": "https://tatoeba.org/en/sentences/show/6652075",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3990148",
+          "url": "https://tatoeba.org/en/sentences/show/3990148",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13918892",
+      "topic": "community",
+      "english": "Tom needed to get to the train station.",
+      "translation": "Тому нужно было на вокзал.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Ergulis · 13918892",
+          "url": "https://tatoeba.org/en/sentences/show/13918892",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13918901",
+          "url": "https://tatoeba.org/en/sentences/show/13918901",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7191381",
+      "topic": "community",
+      "english": "Have you ever lived in Australia?",
+      "translation": "Ты когда-нибудь жил в Австралии?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7191381",
+          "url": "https://tatoeba.org/en/sentences/show/7191381",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9057421",
+          "url": "https://tatoeba.org/en/sentences/show/9057421",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8558098",
+      "topic": "community",
+      "english": "We need to finish this job before the weekend.",
+      "translation": "Нам нужно закончить эту работу до выходных.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8558098",
+          "url": "https://tatoeba.org/en/sentences/show/8558098",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8561473",
+          "url": "https://tatoeba.org/en/sentences/show/8561473",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6722333",
+      "topic": "community",
+      "english": "Do you know where the train station is?",
+      "translation": "Ты знаешь, где вокзал?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Eccles17 · 6722333",
+          "url": "https://tatoeba.org/en/sentences/show/6722333",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13044181",
+          "url": "https://tatoeba.org/en/sentences/show/13044181",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1725103",
+      "topic": "community",
+      "english": "Have you ever spun wool?",
+      "translation": "Вам доводилось сучить шерсть?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Amastan · 1725103",
+          "url": "https://tatoeba.org/en/sentences/show/1725103",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · shanghainese · 1825820",
+          "url": "https://tatoeba.org/en/sentences/show/1825820",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "near",
+      "topic": "dictionary",
+      "english": "near",
+      "translation": "бли́зкий, бли́жний",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "бли́зкий, бли́жний",
+          "definition": "Physically close.",
+          "example": "I can't see near objects very clearly without my glasses."
+        },
+        {
+          "pos": "наречие",
+          "translation": "бли́зко",
+          "definition": "At or towards a position close in space or time.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "приближа́ться, бли́зиться, прибли́зиться",
+          "definition": "(ambitransitive) To come closer to; to approach.",
+          "example": "The ship nears the land."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/near",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "rent",
+      "topic": "dictionary",
+      "english": "rent",
+      "translation": "кварти́рная пла́та, квартпла́та, аре́ндная пла́та, аре́нда, ре́нта",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "кварти́рная пла́та, квартпла́та, аре́ндная пла́та, аре́нда, ре́нта",
+          "definition": "A payment made by a tenant at intervals in order to lease a property.",
+          "example": "I am asking £300 a week rent."
+        },
+        {
+          "pos": "существительное",
+          "translation": "проре́ха",
+          "definition": "A tear or rip in some surface.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/rent",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "month",
+      "topic": "dictionary",
+      "english": "month",
+      "translation": "ме́сяц",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "ме́сяц",
+          "definition": "A period into which a year is divided, historically based on the phases of the moon.",
+          "example": "July is my favourite month."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/month",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "fast",
+      "topic": "dictionary",
+      "english": "fast",
+      "translation": "про́чный, кре́пкий",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "про́чный, кре́пкий",
+          "definition": "(dated) Firmly or securely fixed in place; stable.",
+          "example": "That rope is dangerously loose. Make it fast!"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "спеша́щий, обгоня́ющий",
+          "definition": "Ahead of the correct time or schedule.",
+          "example": "There must be something wrong with the hall clock. It is always fast."
+        },
+        {
+          "pos": "наречие",
+          "translation": "про́чно, кре́пко",
+          "definition": "In a firm or secure manner, securely; in such a way as not to be moved; safe, sound .",
+          "example": "Hold this rope as fast as you can."
+        },
+        {
+          "pos": "наречие",
+          "translation": "кре́пко",
+          "definition": "(of sleeping) Deeply or soundly .",
+          "example": "The princess was sleeping fast, and her servants were fast asleep too."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/fast",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "wanted",
+      "topic": "dictionary",
+      "english": "wanted",
+      "translation": "жела́емый, тре́буемый, жела́нный, ну́жный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "жела́емый, тре́буемый, жела́нный, ну́жный",
+          "definition": "Wished for; desired; sought.",
+          "example": "Wanted: babysitter"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "разы́скиваемый",
+          "definition": "(law enforcement) Subject to immediate detainment by law enforcement authorities on sight.",
+          "example": "America’s most wanted"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/wanted",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "finish",
+      "topic": "dictionary",
+      "english": "finish",
+      "translation": "коне́ц, фина́л, оконча́ние, фи́ниш",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "коне́ц, фина́л, оконча́ние, фи́ниш",
+          "definition": "An end; the end of anything.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "лак, отде́лка",
+          "definition": "A protective coating given to wood or metal and other surfaces.",
+          "example": "The car's finish was so shiny and new."
+        },
+        {
+          "pos": "существительное",
+          "translation": "коне́ц, фина́л, оконча́ние, фи́ниш",
+          "definition": "(soccer) A shot on goal, especially one that ends in a goal.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "коне́ц, фина́л, оконча́ние, фи́ниш",
+          "definition": "(professional wrestling, slang) The ending of a match and its structure.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/finish",
           "license": "CC BY-SA 4.0"
         },
         {
