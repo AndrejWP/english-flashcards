@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "cards": [
     {
       "key": "10553437",
@@ -2510,6 +2510,518 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/finish",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "314483",
+      "topic": "community",
+      "english": "She is very fond of writing poems.",
+      "translation": "Она очень любит писать стихи.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 314483",
+          "url": "https://tatoeba.org/en/sentences/show/314483",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Lich · 1271842",
+          "url": "https://tatoeba.org/en/sentences/show/1271842",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9152952",
+      "topic": "community",
+      "english": "Would you mind if I didn't go?",
+      "translation": "Ты не против, если я не пойду?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9152952",
+          "url": "https://tatoeba.org/en/sentences/show/9152952",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9537581",
+          "url": "https://tatoeba.org/en/sentences/show/9537581",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7898144",
+      "topic": "community",
+      "english": "Can we meet on Monday?",
+      "translation": "Мы можем встретиться в понедельник?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7898144",
+          "url": "https://tatoeba.org/en/sentences/show/7898144",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7898146",
+          "url": "https://tatoeba.org/en/sentences/show/7898146",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6352492",
+      "topic": "community",
+      "english": "Tom wasn't happy about this.",
+      "translation": "Тому это не нравилось.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6352492",
+          "url": "https://tatoeba.org/en/sentences/show/6352492",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6578609",
+          "url": "https://tatoeba.org/en/sentences/show/6578609",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6796393",
+      "topic": "community",
+      "english": "Tom, would you mind taking the picture?",
+      "translation": "Том, не сфотографируешь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 6796393",
+          "url": "https://tatoeba.org/en/sentences/show/6796393",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 6805626",
+          "url": "https://tatoeba.org/en/sentences/show/6805626",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8071247",
+      "topic": "community",
+      "english": "When can we meet?",
+      "translation": "Когда мы можем встретиться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8071247",
+          "url": "https://tatoeba.org/en/sentences/show/8071247",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 10241635",
+          "url": "https://tatoeba.org/en/sentences/show/10241635",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "14101260",
+      "topic": "community",
+      "english": "Do I need a lot of money?",
+      "translation": "Много мне нужно денег?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · frpzzd · 14101260",
+          "url": "https://tatoeba.org/en/sentences/show/14101260",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5213433",
+          "url": "https://tatoeba.org/en/sentences/show/5213433",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6387265",
+      "topic": "community",
+      "english": "Would you mind taking your feet off the table?",
+      "translation": "Ты не мог бы убрать ноги со стола?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 6387265",
+          "url": "https://tatoeba.org/en/sentences/show/6387265",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6387272",
+          "url": "https://tatoeba.org/en/sentences/show/6387272",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3738675",
+      "topic": "community",
+      "english": "Where can we meet?",
+      "translation": "Где мы можем встретиться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3738675",
+          "url": "https://tatoeba.org/en/sentences/show/3738675",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · zwhzwh · 3746756",
+          "url": "https://tatoeba.org/en/sentences/show/3746756",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4977073",
+      "topic": "community",
+      "english": "I received a postcard from abroad.",
+      "translation": "Я получил открытку из-за границы.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · jayrod84 · 4977073",
+          "url": "https://tatoeba.org/en/sentences/show/4977073",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7116725",
+          "url": "https://tatoeba.org/en/sentences/show/7116725",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3442344",
+      "topic": "community",
+      "english": "Would you mind if I have a look?",
+      "translation": "Вы не будете против, если я взгляну?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3442344",
+          "url": "https://tatoeba.org/en/sentences/show/3442344",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3612925",
+          "url": "https://tatoeba.org/en/sentences/show/3612925",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1762756",
+      "topic": "community",
+      "english": "When can we meet again?",
+      "translation": "Когда мы снова сможем встретиться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · erikspen · 1762756",
+          "url": "https://tatoeba.org/en/sentences/show/1762756",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4472238",
+          "url": "https://tatoeba.org/en/sentences/show/4472238",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "mind",
+      "topic": "dictionary",
+      "english": "mind",
+      "translation": "ум, ра́зум, рассу́док, интелле́кт",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "ум, ра́зум, рассу́док, интелле́кт",
+          "definition": "The capability for rational thought.",
+          "example": "Despite advancing age, his mind was still as sharp as ever."
+        },
+        {
+          "pos": "существительное",
+          "translation": "ум, ра́зум",
+          "definition": "The ability to be aware of things.",
+          "example": "There was no doubt in his mind that they would win."
+        },
+        {
+          "pos": "существительное",
+          "translation": "па́мять",
+          "definition": "The ability to remember things.",
+          "example": "My mind just went blank."
+        },
+        {
+          "pos": "существительное",
+          "translation": "сосредото́ченность, концентра́ция",
+          "definition": "The ability to focus the thoughts.",
+          "example": "I can’t keep my mind on what I’m doing."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/mind",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "picture",
+      "topic": "dictionary",
+      "english": "picture",
+      "translation": "фотогра́фия, фо́то, фотока́рточка, сни́мок, фотосни́мок",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "фотогра́фия, фо́то, фотока́рточка, сни́мок, фотосни́мок",
+          "definition": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "фотогра́фия, фо́то, фотока́рточка, сни́мок, фотосни́мок",
+          "definition": "A photograph.",
+          "example": "I took a picture of the church."
+        },
+        {
+          "pos": "существительное",
+          "translation": "кино́, фильм, карти́на, кинокарти́на, кино́шка",
+          "definition": "(in the plural, informal) (\"the pictures\") Cinema (as a form of entertainment).",
+          "example": "Let's go to the pictures."
+        },
+        {
+          "pos": "глагол",
+          "translation": "представлять",
+          "definition": "(transitive) To imagine or envision.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/picture",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "tomorrow",
+      "topic": "dictionary",
+      "english": "tomorrow",
+      "translation": "за́втра",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "за́втра",
+          "definition": "On the day after the present day.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "за́втра",
+          "definition": "(uncountable) The day after the present day.",
+          "example": "Tomorrow will be sunny."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/tomorrow",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "radio",
+      "topic": "dictionary",
+      "english": "radio",
+      "translation": "ра́дио, радиовеща́ние",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "ра́дио, радиовеща́ние",
+          "definition": "(uncountable) The technology that allows for the transmission of sound or other signals by modulation of electromagnetic waves.",
+          "example": "send a message by radio"
+        },
+        {
+          "pos": "глагол",
+          "translation": "ради́ровать",
+          "definition": "(ambitransitive) To use two-way radio to transmit (a message) (to another radio or other radio operator).",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/radio",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "happy",
+      "topic": "dictionary",
+      "english": "happy",
+      "translation": "счастли́вый, ра́достный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "счастли́вый, ра́достный",
+          "definition": "Having a feeling arising from a consciousness of well-being or of enjoyment; enjoying good of any kind, such as comfort, peace, or tranquillity; blissful, contented, joyous.",
+          "example": "Music makes me feel happy."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "уда́чный, счастли́вый",
+          "definition": "(of people) Experiencing the effect of favourable fortune; favored by fortune or luck; fortunate, lucky.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/happy",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "postcard",
+      "topic": "dictionary",
+      "english": "postcard",
+      "translation": "почто́вая откры́тка, откры́тка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "почто́вая откры́тка, откры́тка",
+          "definition": "(postal) A rectangular piece of thick paper or thin cardboard, typically used for sending messages by mail without the need for an envelope.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/postcard",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "abroad",
+      "topic": "dictionary",
+      "english": "abroad",
+      "translation": "за грани́цей, за рубежо́м, за грани́цу, за рубе́ж, за кордо́ном",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "за грани́цей, за рубежо́м, за грани́цу, за рубе́ж, за кордо́ном",
+          "definition": "Beyond the bounds of a country; in foreign countries.",
+          "example": ""
+        },
+        {
+          "pos": "наречие",
+          "translation": "широко́, повсю́ду, везде́, вширь",
+          "definition": "(dated) At large; widely; broadly; over a wide space.",
+          "example": "A tree spreads its branches abroad."
+        },
+        {
+          "pos": "наречие",
+          "translation": "снару́жи, на у́лице, нару́жу, на у́лицу",
+          "definition": "(dated) Without a certain confine; outside the house; away from one's abode.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "заграни́ца, зарубе́жье",
+          "definition": "(rare, Scotland) Countries or lands abroad.",
+          "example": "I hate abroad, abroad’s bloody."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/abroad",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "offer",
+      "topic": "dictionary",
+      "english": "offer",
+      "translation": "предложе́ние",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "предложе́ние",
+          "definition": "A proposal that has been made.",
+          "example": "What's in his offer?"
+        },
+        {
+          "pos": "существительное",
+          "translation": "предложе́ние",
+          "definition": "Something put forth, bid, proffered or tendered.",
+          "example": "His offer was $3.50 per share."
+        },
+        {
+          "pos": "глагол",
+          "translation": "предлага́ть, предложи́ть",
+          "definition": "(intransitive) To propose or express one's willingness (to do something).",
+          "example": "She offered to help with her homework."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/offer",
           "license": "CC BY-SA 4.0"
         },
         {
