@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "cards": [
     {
       "key": "10553437",
@@ -3022,6 +3022,487 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/offer",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "7544552",
+      "topic": "community",
+      "english": "Tom already had his hat on.",
+      "translation": "Том уже был в шляпе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7544552",
+          "url": "https://tatoeba.org/en/sentences/show/7544552",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7784420",
+          "url": "https://tatoeba.org/en/sentences/show/7784420",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "32704",
+      "topic": "community",
+      "english": "I look forward to seeing you again.",
+      "translation": "Мне не терпится снова тебя увидеть.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 32704",
+          "url": "https://tatoeba.org/en/sentences/show/32704",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7807520",
+          "url": "https://tatoeba.org/en/sentences/show/7807520",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3408995",
+      "topic": "community",
+      "english": "Tom brought me a cup of tea.",
+      "translation": "Том принёс мне чашку чая.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3408995",
+          "url": "https://tatoeba.org/en/sentences/show/3408995",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4855159",
+          "url": "https://tatoeba.org/en/sentences/show/4855159",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7516222",
+      "topic": "community",
+      "english": "Do you think Tom made the right decision?",
+      "translation": "Думаешь, Том принял правильное решение?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7516222",
+          "url": "https://tatoeba.org/en/sentences/show/7516222",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7902398",
+          "url": "https://tatoeba.org/en/sentences/show/7902398",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "71520",
+      "topic": "community",
+      "english": "We look forward to receiving your prompt reply.",
+      "translation": "Мы с нетерпением ждём от вас скорого ответа.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 71520",
+          "url": "https://tatoeba.org/en/sentences/show/71520",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 8097852",
+          "url": "https://tatoeba.org/en/sentences/show/8097852",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "240980",
+      "topic": "community",
+      "english": "A cup of tea, please.",
+      "translation": "Чашку чая, пожалуйста.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 240980",
+          "url": "https://tatoeba.org/en/sentences/show/240980",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 2004825",
+          "url": "https://tatoeba.org/en/sentences/show/2004825",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5933716",
+      "topic": "community",
+      "english": "This is a dangerous neighborhood.",
+      "translation": "Это опасный район.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · mailohilohi · 5933716",
+          "url": "https://tatoeba.org/en/sentences/show/5933716",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12442815",
+          "url": "https://tatoeba.org/en/sentences/show/12442815",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2380177",
+      "topic": "community",
+      "english": "I look forward to our next meeting.",
+      "translation": "Я с нетерпением жду нашей следующей встречи.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2380177",
+          "url": "https://tatoeba.org/en/sentences/show/2380177",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13101277",
+          "url": "https://tatoeba.org/en/sentences/show/13101277",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "261880",
+      "topic": "community",
+      "english": "I had a cup of tea to keep myself awake.",
+      "translation": "Я выпил чашку чая, чтобы проснуться.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 261880",
+          "url": "https://tatoeba.org/en/sentences/show/261880",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Olya · 2589726",
+          "url": "https://tatoeba.org/en/sentences/show/2589726",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10227187",
+      "topic": "community",
+      "english": "The bird is flying.",
+      "translation": "Птица летит.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ddnktr · 10227187",
+          "url": "https://tatoeba.org/en/sentences/show/10227187",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 2678538",
+          "url": "https://tatoeba.org/en/sentences/show/2678538",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5776557",
+      "topic": "community",
+      "english": "We look forward to seeing you.",
+      "translation": "Мы с нетерпением ждём встречи с вами.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5776557",
+          "url": "https://tatoeba.org/en/sentences/show/5776557",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Inego · 3278652",
+          "url": "https://tatoeba.org/en/sentences/show/3278652",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2926787",
+      "topic": "community",
+      "english": "I'd like to drink a cup of tea.",
+      "translation": "Я бы выпил чашку чая.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 2926787",
+          "url": "https://tatoeba.org/en/sentences/show/2926787",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · astyng · 2937738",
+          "url": "https://tatoeba.org/en/sentences/show/2937738",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "forward",
+      "topic": "dictionary",
+      "english": "forward",
+      "translation": "пере́дний, передово́й",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "пере́дний, передово́й",
+          "definition": "Situated toward or at the front of something.",
+          "example": "The fire was confined to the forward portion of the store."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "де́рзкий, наха́льный, развязный",
+          "definition": "Without customary restraint or modesty; bold, cheeky, pert, presumptuous or pushy.",
+          "example": "She is a very forward young lady, not afraid to speak her mind."
+        },
+        {
+          "pos": "наречие",
+          "translation": "вперёд, да́льше, да́лее",
+          "definition": "At, near or towards the front of something.",
+          "example": "She was sitting well forward in the railway carriage."
+        },
+        {
+          "pos": "наречие",
+          "translation": "вперёд",
+          "definition": "In the desired or usual direction of movement or progress, physically or figuratively; onwards.",
+          "example": "After spending an hour stuck in the mud, we could once again move forward."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/forward",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "prompt",
+      "topic": "dictionary",
+      "english": "prompt",
+      "translation": "бы́стрый, прово́рный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "бы́стрый, прово́рный",
+          "definition": "Quick; acting without delay.",
+          "example": "He was very prompt at getting a new job."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "пунктуа́льный, аккура́тный",
+          "definition": "On time; punctual.",
+          "example": "Be prompt for your appointment."
+        },
+        {
+          "pos": "существительное",
+          "translation": "подска́зка, напомина́ние",
+          "definition": "A reminder or cue.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "побужда́ть, внуша́ть",
+          "definition": "(transitive) To lead (someone) toward what they should say or do.",
+          "example": "I prompted him to get a new job."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/prompt",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "reply",
+      "topic": "dictionary",
+      "english": "reply",
+      "translation": "отвеча́ть, отве́тить",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "отвеча́ть, отве́тить",
+          "definition": "(transitive, intransitive) To give a written or spoken response, especially to a question, request, accusation or criticism; to answer.",
+          "example": "(intransitive) Please reply to my letter."
+        },
+        {
+          "pos": "глагол",
+          "translation": "отвеча́ть, отве́тить",
+          "definition": "(intransitive) To act or gesture in response.",
+          "example": "Joanne replied to Pete's insult with a slap to his face."
+        },
+        {
+          "pos": "существительное",
+          "translation": "отве́т",
+          "definition": "A written or spoken response; part of a conversation.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "отве́т",
+          "definition": "Something given in reply.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/reply",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "dangerous",
+      "topic": "dictionary",
+      "english": "dangerous",
+      "translation": "опа́сный, риско́ванный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "опа́сный, риско́ванный",
+          "definition": "Full of danger.",
+          "example": "Railway crossings without gates are highly dangerous."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/dangerous",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "neighborhood",
+      "topic": "dictionary",
+      "english": "neighborhood",
+      "translation": "сосе́дство, окре́стности, бли́зость, окру́га",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "сосе́дство, окре́стности, бли́зость, окру́га",
+          "definition": "The residential area near one's home.",
+          "example": "He lives in my neighborhood."
+        },
+        {
+          "pos": "существительное",
+          "translation": "сосе́ди",
+          "definition": "(collective) The inhabitants of a residential area.",
+          "example": "The fire alarmed the neighborhood."
+        },
+        {
+          "pos": "существительное",
+          "translation": "микрорайо́н",
+          "definition": "A formal or informal division of a municipality or region.",
+          "example": "We have just moved to a pleasant neighborhood."
+        },
+        {
+          "pos": "существительное",
+          "translation": "бли́зость, сосе́дство",
+          "definition": "The quality of physical proximity.",
+          "example": "The slums and the palace were in awful neighborhood."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/neighborhood",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "awake",
+      "topic": "dictionary",
+      "english": "awake",
+      "translation": "бо́дрствующий, просну́вшийся, не спя́щий",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "бо́дрствующий, просну́вшийся, не спя́щий",
+          "definition": "(not comparable) Not asleep; conscious.",
+          "example": "We've lain awake a good many nights worrying about her."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/awake",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "bird",
+      "topic": "dictionary",
+      "english": "bird",
+      "translation": "пти́ца, пта́шка, пта́х, пта́ха, по́тка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "пти́ца, пта́шка, пта́х, пта́ха, по́тка",
+          "definition": "An animal of the clade (traditionally class) Aves in the phylum Chordata, characterized by being warm-blooded, having feathers and wings usually capable of flight, having a beaked mouth, and laying eggs.",
+          "example": "Ducks and sparrows are birds."
+        },
+        {
+          "pos": "существительное",
+          "translation": "сре́дний па́лец, фак",
+          "definition": "(with definite article) The vulgar hand gesture in which the middle finger is extended.",
+          "example": "to flip the bird"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/bird",
           "license": "CC BY-SA 4.0"
         },
         {
