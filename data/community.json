@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "cards": [
     {
       "key": "10553437",
@@ -3503,6 +3503,512 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/bird",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "3357978",
+      "topic": "community",
+      "english": "Does that taste good?",
+      "translation": "Это вкусно?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3357978",
+          "url": "https://tatoeba.org/en/sentences/show/3357978",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3880681",
+          "url": "https://tatoeba.org/en/sentences/show/3880681",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6929405",
+      "topic": "community",
+      "english": "Take your time. We'll wait.",
+      "translation": "Не торопитесь. Мы подождём.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Eccles17 · 6929405",
+          "url": "https://tatoeba.org/en/sentences/show/6929405",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6930051",
+          "url": "https://tatoeba.org/en/sentences/show/6930051",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1144163",
+      "topic": "community",
+      "english": "What time do you usually eat breakfast?",
+      "translation": "Во сколько вы обычно завтракаете?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 1144163",
+          "url": "https://tatoeba.org/en/sentences/show/1144163",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Yanka · 1943315",
+          "url": "https://tatoeba.org/en/sentences/show/1943315",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3905668",
+      "topic": "community",
+      "english": "I told them I was fine.",
+      "translation": "Я сказал им, что я в порядке.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3905668",
+          "url": "https://tatoeba.org/en/sentences/show/3905668",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4025047",
+          "url": "https://tatoeba.org/en/sentences/show/4025047",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2647610",
+      "topic": "community",
+      "english": "Take your time, Tom.",
+      "translation": "Не спеши, Том.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2647610",
+          "url": "https://tatoeba.org/en/sentences/show/2647610",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4237139",
+          "url": "https://tatoeba.org/en/sentences/show/4237139",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3826560",
+      "topic": "community",
+      "english": "What time was your appointment?",
+      "translation": "Во сколько у вас была встреча?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3826560",
+          "url": "https://tatoeba.org/en/sentences/show/3826560",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7304281",
+          "url": "https://tatoeba.org/en/sentences/show/7304281",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9578654",
+      "topic": "community",
+      "english": "John is Tom's father.",
+      "translation": "Джон — отец Тома.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Tepan · 9578654",
+          "url": "https://tatoeba.org/en/sentences/show/9578654",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · EugeneGS · 13408842",
+          "url": "https://tatoeba.org/en/sentences/show/13408842",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "72130",
+      "topic": "community",
+      "english": "Oh, take your time. I'm in no hurry.",
+      "translation": "А! Не спешите, пожалуйста. Я не тороплюсь.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 72130",
+          "url": "https://tatoeba.org/en/sentences/show/72130",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 1891985",
+          "url": "https://tatoeba.org/en/sentences/show/1891985",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2543208",
+      "topic": "community",
+      "english": "I told Tom what time to come.",
+      "translation": "Я сказал Тому, во сколько приходить.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2543208",
+          "url": "https://tatoeba.org/en/sentences/show/2543208",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7221503",
+          "url": "https://tatoeba.org/en/sentences/show/7221503",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10960318",
+      "topic": "community",
+      "english": "Hold the racket firmly.",
+      "translation": "Крепко держите ракетку.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ddnktr · 10960318",
+          "url": "https://tatoeba.org/en/sentences/show/10960318",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7801606",
+          "url": "https://tatoeba.org/en/sentences/show/7801606",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1655641",
+      "topic": "community",
+      "english": "Take your time. There's no rush.",
+      "translation": "Не торопись, срочности никакой нет.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Spamster · 1655641",
+          "url": "https://tatoeba.org/en/sentences/show/1655641",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12291599",
+          "url": "https://tatoeba.org/en/sentences/show/12291599",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3504280",
+      "topic": "community",
+      "english": "Let's find out what time the concert begins.",
+      "translation": "Давай узнаем, во сколько начинается концерт.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3504280",
+          "url": "https://tatoeba.org/en/sentences/show/3504280",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6694376",
+          "url": "https://tatoeba.org/en/sentences/show/6694376",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "start",
+      "topic": "dictionary",
+      "english": "start",
+      "translation": "нача́ло, старт",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "нача́ло, старт",
+          "definition": "The beginning of an activity.",
+          "example": "The movie was entertaining from start to finish."
+        },
+        {
+          "pos": "существительное",
+          "translation": "рыво́к",
+          "definition": "A sudden involuntary movement.",
+          "example": "He woke with a start."
+        },
+        {
+          "pos": "существительное",
+          "translation": "старт",
+          "definition": "The beginning point of a race, a board game, etc.",
+          "example": "Captured pieces are returned to the start of the board."
+        },
+        {
+          "pos": "глагол",
+          "translation": "начина́ть, нача́ть, начина́ться, нача́ться",
+          "definition": "(ergative) To begin, commence, initiate.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/start",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "usually",
+      "topic": "dictionary",
+      "english": "usually",
+      "translation": "обы́чно",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "обы́чно",
+          "definition": "Most of the time; less than always, but more than occasionally.",
+          "example": "Except for one or two days a year, he usually walks to work."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/usually",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "hurry",
+      "topic": "dictionary",
+      "english": "hurry",
+      "translation": "спе́шка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "спе́шка",
+          "definition": "A rushed action.",
+          "example": "Why are you in such a big hurry?"
+        },
+        {
+          "pos": "глагол",
+          "translation": "спеши́ть, торопи́ться, поспеша́ть",
+          "definition": "(intransitive) To do things quickly.",
+          "example": "He's hurrying because he's late."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/hurry",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "class",
+      "topic": "dictionary",
+      "english": "class",
+      "translation": "класс, разря́д",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "класс, разря́д",
+          "definition": "(countable) A group, collection, category or set sharing characteristics or attributes.",
+          "example": "The new Ford Fiesta is set to be best in the 'small family' class."
+        },
+        {
+          "pos": "существительное",
+          "translation": "класс",
+          "definition": "(sociology, countable) A social grouping, based on job, wealth, etc. In Britain, society is commonly split into three main classes: upper class, middle class and working class.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "класс",
+          "definition": "(uncountable) The division of society into classes.",
+          "example": "Jane Austen's works deal with class in 18th-century England."
+        },
+        {
+          "pos": "существительное",
+          "translation": "класс",
+          "definition": "(uncountable) Admirable behavior; elegance.",
+          "example": "Apologizing for losing your temper, even though you were badly provoked, showed real class."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/class",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "taste",
+      "topic": "dictionary",
+      "english": "taste",
+      "translation": "вкус",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "вкус",
+          "definition": "One of the sensations produced by the tongue in response to certain chemicals; the quality of giving this sensation.",
+          "example": "He had a strange taste in his mouth."
+        },
+        {
+          "pos": "существительное",
+          "translation": "вкус",
+          "definition": "The sense that consists in the perception and interpretation of this sensation.",
+          "example": "His taste was impaired by an illness."
+        },
+        {
+          "pos": "существительное",
+          "translation": "вкус",
+          "definition": "(countable and uncountable) A person's implicit set of preferences, especially esthetic, though also culinary, sartorial, etc.",
+          "example": "Dr. Parker has good taste in wine."
+        },
+        {
+          "pos": "существительное",
+          "translation": "скло́нность",
+          "definition": "Personal preference; liking; predilection.",
+          "example": "I have developed a taste for fine wine."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/taste",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "breakfast",
+      "topic": "dictionary",
+      "english": "breakfast",
+      "translation": "за́втрак",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "за́втрак",
+          "definition": "The first meal of the day, usually eaten in the morning.",
+          "example": "You should put more protein in her breakfast so she will grow."
+        },
+        {
+          "pos": "глагол",
+          "translation": "за́втракать, поза́втракать",
+          "definition": "(intransitive) To eat the morning meal.",
+          "example": "May 14, 1689, Matthew Prior, epistle to Fleetwood Shephard Esq.\nFirst, sir, I read, and then I breakfast."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/breakfast",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "father",
+      "topic": "dictionary",
+      "english": "father",
+      "translation": "оте́ц, па́па, ба́тя, ба́тюшка, ба́тька",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "оте́ц, па́па, ба́тя, ба́тюшка, ба́тька",
+          "definition": "A male parent, especially of a human; a male who parents a child (which he has sired, adopted, fostered, etc.).",
+          "example": "My father was a strong influence on me."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/father",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "racket",
+      "topic": "dictionary",
+      "english": "racket",
+      "translation": "раке́тка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "раке́тка",
+          "definition": "(countable, sports) An implement with a handle connected to a round frame strung with wire, sinew, or plastic cords, and used to hit a ball, such as in tennis or a shuttlecock in badminton.",
+          "example": "He bought a new tennis racket two days ago."
+        },
+        {
+          "pos": "существительное",
+          "translation": "шум, гам, гро́хот, гул",
+          "definition": "A loud noise.",
+          "example": "Power tools work quickly, but they sure make a racket."
+        },
+        {
+          "pos": "существительное",
+          "translation": "моше́нничество, жу́льничество, афе́ра, рэ́кет",
+          "definition": "An illegal scheme for profit; a fraud or swindle; or both coinstantiated.",
+          "example": "prostitution and gambling controlled by rackets"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/racket",
           "license": "CC BY-SA 4.0"
         },
         {
