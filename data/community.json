@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "cards": [
     {
       "key": "10553437",
@@ -4009,6 +4009,475 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/racket",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "7060180",
+      "topic": "community",
+      "english": "Do you believe that good always triumphs over evil?",
+      "translation": "Ты веришь, что добро всегда побеждает зло?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 7060180",
+          "url": "https://tatoeba.org/en/sentences/show/7060180",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7074335",
+          "url": "https://tatoeba.org/en/sentences/show/7074335",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3132831",
+      "topic": "community",
+      "english": "What do you think's going to happen?",
+      "translation": "Что, по-твоему, будет?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3132831",
+          "url": "https://tatoeba.org/en/sentences/show/3132831",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7365024",
+          "url": "https://tatoeba.org/en/sentences/show/7365024",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "254262",
+      "topic": "community",
+      "english": "I suggested that the meeting be put off.",
+      "translation": "Я предложил перенести собрание.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 254262",
+          "url": "https://tatoeba.org/en/sentences/show/254262",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 1733858",
+          "url": "https://tatoeba.org/en/sentences/show/1733858",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "315459",
+      "topic": "community",
+      "english": "She is a teacher.",
+      "translation": "Она преподавательница.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · lukaszpp · 315459",
+          "url": "https://tatoeba.org/en/sentences/show/315459",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Avelesy · 1440188",
+          "url": "https://tatoeba.org/en/sentences/show/1440188",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3905350",
+      "topic": "community",
+      "english": "What do you think I told him?",
+      "translation": "Что, по-твоему, я ему сказал?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3905350",
+          "url": "https://tatoeba.org/en/sentences/show/3905350",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5226330",
+          "url": "https://tatoeba.org/en/sentences/show/5226330",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6647748",
+      "topic": "community",
+      "english": "Tom says he'll be at the meeting tomorrow.",
+      "translation": "Том говорит, что будет завтра на собрании.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6647748",
+          "url": "https://tatoeba.org/en/sentences/show/6647748",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7828371",
+          "url": "https://tatoeba.org/en/sentences/show/7828371",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6530854",
+      "topic": "community",
+      "english": "I'd like to stay home tonight.",
+      "translation": "Я хотел бы остаться сегодня вечером дома.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6530854",
+          "url": "https://tatoeba.org/en/sentences/show/6530854",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7256437",
+          "url": "https://tatoeba.org/en/sentences/show/7256437",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3670763",
+      "topic": "community",
+      "english": "What do you think I'm thinking right now?",
+      "translation": "Как ты думаешь, о чём я сейчас думаю?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 3670763",
+          "url": "https://tatoeba.org/en/sentences/show/3670763",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 10137573",
+          "url": "https://tatoeba.org/en/sentences/show/10137573",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4694973",
+      "topic": "community",
+      "english": "The meeting is taking place next Sunday.",
+      "translation": "Собрание состоится в следующее воскресенье.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · PvtMarc · 4694973",
+          "url": "https://tatoeba.org/en/sentences/show/4694973",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4689883",
+          "url": "https://tatoeba.org/en/sentences/show/4689883",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8017966",
+      "topic": "community",
+      "english": "Tom apparently used to be a plumber.",
+      "translation": "Том, по-видимому, был сантехником.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8017966",
+          "url": "https://tatoeba.org/en/sentences/show/8017966",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Smoky · 8017987",
+          "url": "https://tatoeba.org/en/sentences/show/8017987",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5731788",
+      "topic": "community",
+      "english": "What do you think of our list?",
+      "translation": "Как тебе наш список?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 5731788",
+          "url": "https://tatoeba.org/en/sentences/show/5731788",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8683810",
+          "url": "https://tatoeba.org/en/sentences/show/8683810",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6630783",
+      "topic": "community",
+      "english": "Will you come to the meeting?",
+      "translation": "Ты придёшь на собрание?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 6630783",
+          "url": "https://tatoeba.org/en/sentences/show/6630783",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3893854",
+          "url": "https://tatoeba.org/en/sentences/show/3893854",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "teacher",
+      "topic": "dictionary",
+      "english": "teacher",
+      "translation": "учи́тель, учи́тельница, преподава́тель, преподава́тельница, наста́вник",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "учи́тель, учи́тельница, преподава́тель, преподава́тельница, наста́вник",
+          "definition": "A person who teaches, especially one employed in a school; preceptor.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/teacher",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "last",
+      "topic": "dictionary",
+      "english": "last",
+      "translation": "после́дний, коне́чный, заверша́ющий, заключи́тельный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "после́дний, коне́чный, заверша́ющий, заключи́тельный",
+          "definition": "Final, ultimate, coming after all others of its kind.",
+          "example": "Will try to fix it by myself for now: as a last resort, we can always take it to a grease monkey."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "после́дний, про́шлый, предыду́щий, неда́вний, мину́вший",
+          "definition": "Most recent, latest, last so far.",
+          "example": "The last time I saw him, he was married."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "после́дний",
+          "definition": "Farthest of all from a given quality, character, or condition; most unlikely, or least preferable.",
+          "example": "He is the last person to be accused of theft."
+        },
+        {
+          "pos": "наречие",
+          "translation": "по́сле всех, в конце́",
+          "definition": "(sequence) after everything else; finally",
+          "example": "As I arrived last of all, I'll go last to add the butter last."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/last",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "believe",
+      "topic": "dictionary",
+      "english": "believe",
+      "translation": "ве́рить, пове́рить",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "ве́рить, пове́рить",
+          "definition": "(transitive) To accept as true, particularly without absolute certainty (i.e., as opposed to knowing).",
+          "example": "If you believe the numbers, you'll agree we need change."
+        },
+        {
+          "pos": "глагол",
+          "translation": "ве́рить, пове́рить, ве́ровать",
+          "definition": "(intransitive) To have religious faith; to believe in a greater truth.",
+          "example": "After that night in the church, I believed."
+        },
+        {
+          "pos": "глагол",
+          "translation": "ве́рить в",
+          "definition": "To ascribe existence to.",
+          "example": "Do you believe in God / the Easter Bunny / ghosts?"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/believe",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "evil",
+      "topic": "dictionary",
+      "english": "evil",
+      "translation": "злой",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "злой",
+          "definition": "Intending to harm; malevolent.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "поро́чный",
+          "definition": "Morally corrupt.",
+          "example": "If something is evil, it is never mandatory."
+        },
+        {
+          "pos": "существительное",
+          "translation": "зло, ли́хо, ху́до",
+          "definition": "Moral badness; wickedness; malevolence; the forces or behaviors that are the opposite or enemy of good.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/evil",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "happen",
+      "topic": "dictionary",
+      "english": "happen",
+      "translation": "происходи́ть, произойти́, случа́ться, случи́ться, состоя́ться",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "происходи́ть, произойти́, случа́ться, случи́ться, состоя́ться",
+          "definition": "(intransitive) To occur or take place.",
+          "example": "Let me tell you how it happened."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/happen",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "stay",
+      "topic": "dictionary",
+      "english": "stay",
+      "translation": "остава́ться, оста́ться, остана́вливаться, останови́ться",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "остава́ться, оста́ться, остана́вливаться, останови́ться",
+          "definition": "(intransitive) To remain in a particular place, especially for a definite or short period of time; sojourn; abide.",
+          "example": "We stayed in Hawaii for a week.  I can only stay for an hour."
+        },
+        {
+          "pos": "глагол",
+          "translation": "остава́ться, оста́ться",
+          "definition": "(intransitive, copulative) To continue to have a particular quality.",
+          "example": "Wear gloves so your hands stay warm."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/stay",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "topic": "dictionary",
+      "english": "list",
+      "translation": "кро́мка, кайма́, каёмка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "кро́мка, кайма́, каёмка",
+          "definition": "A strip of fabric, especially from the edge of a piece of cloth.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "вноси́ть в спи́сок, составля́ть спи́сок, регистри́ровать",
+          "definition": "(transitive) To create or recite a list.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "крени́ться, накрени́ться, накрени́ть",
+          "definition": "(transitive, nautical) To cause (something) to tilt to one side.",
+          "example": "The steady wind listed the ship."
+        },
+        {
+          "pos": "глагол",
+          "translation": "крени́ться, накрени́ться",
+          "definition": "(intransitive, nautical) To tilt to one side.",
+          "example": "The ship listed to port."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/list",
           "license": "CC BY-SA 4.0"
         },
         {
