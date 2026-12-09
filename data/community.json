@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "cards": [
     {
       "key": "10553437",
@@ -4478,6 +4478,482 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/list",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "248223",
+      "topic": "community",
+      "english": "We go to the movies together once in a while.",
+      "translation": "Иногда мы вместе ходим в кино.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 248223",
+          "url": "https://tatoeba.org/en/sentences/show/248223",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wayawa · 1395536",
+          "url": "https://tatoeba.org/en/sentences/show/1395536",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4666569",
+      "topic": "community",
+      "english": "Tom is coming next week.",
+      "translation": "Том приезжает на следующей неделе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4666569",
+          "url": "https://tatoeba.org/en/sentences/show/4666569",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4674053",
+          "url": "https://tatoeba.org/en/sentences/show/4674053",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1839560",
+      "topic": "community",
+      "english": "Thank you very much.",
+      "translation": "Большое спасибо!",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 1839560",
+          "url": "https://tatoeba.org/en/sentences/show/1839560",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Dorenda · 401105",
+          "url": "https://tatoeba.org/en/sentences/show/401105",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2547263",
+      "topic": "community",
+      "english": "I'll make some dinner.",
+      "translation": "Я приготовлю чего-нибудь на ужин.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2547263",
+          "url": "https://tatoeba.org/en/sentences/show/2547263",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7755122",
+          "url": "https://tatoeba.org/en/sentences/show/7755122",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6918815",
+      "topic": "community",
+      "english": "Tom is going to have a party next week.",
+      "translation": "Том собирается устроить вечеринку на следующей неделе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6918815",
+          "url": "https://tatoeba.org/en/sentences/show/6918815",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Serg_K1ng · 12236183",
+          "url": "https://tatoeba.org/en/sentences/show/12236183",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5072016",
+      "topic": "community",
+      "english": "Thank you for your letters.",
+      "translation": "Спасибо тебе за письма.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5072016",
+          "url": "https://tatoeba.org/en/sentences/show/5072016",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5107903",
+          "url": "https://tatoeba.org/en/sentences/show/5107903",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2408641",
+      "topic": "community",
+      "english": "I think you'd better leave now.",
+      "translation": "Я думаю, что тебе лучше сейчас уйти.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2408641",
+          "url": "https://tatoeba.org/en/sentences/show/2408641",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Selena777 · 2455184",
+          "url": "https://tatoeba.org/en/sentences/show/2455184",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "325053",
+      "topic": "community",
+      "english": "I am going to a concert next week.",
+      "translation": "На следующей неделе я иду на концерт.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 325053",
+          "url": "https://tatoeba.org/en/sentences/show/325053",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 2769728",
+          "url": "https://tatoeba.org/en/sentences/show/2769728",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5485247",
+      "topic": "community",
+      "english": "Did you say thank you?",
+      "translation": "Ты сказал спасибо?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 5485247",
+          "url": "https://tatoeba.org/en/sentences/show/5485247",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5485250",
+          "url": "https://tatoeba.org/en/sentences/show/5485250",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7824281",
+      "topic": "community",
+      "english": "Tom is my youngest son.",
+      "translation": "Том - мой младший сын.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7824281",
+          "url": "https://tatoeba.org/en/sentences/show/7824281",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13445542",
+          "url": "https://tatoeba.org/en/sentences/show/13445542",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3818642",
+      "topic": "community",
+      "english": "We'll be back here next week.",
+      "translation": "Мы вернёмся сюда на следующей неделе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3818642",
+          "url": "https://tatoeba.org/en/sentences/show/3818642",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3976602",
+          "url": "https://tatoeba.org/en/sentences/show/3976602",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3736120",
+      "topic": "community",
+      "english": "Thank you for all you've done for us.",
+      "translation": "Спасибо за всё, что ты для нас сделал.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3736120",
+          "url": "https://tatoeba.org/en/sentences/show/3736120",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5296940",
+          "url": "https://tatoeba.org/en/sentences/show/5296940",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "thank",
+      "topic": "dictionary",
+      "english": "thank",
+      "translation": "благодари́ть, поблагодари́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "благодари́ть, поблагодари́ть",
+          "definition": "To express appreciation or gratitude toward (someone or something).",
+          "example": "She thanked him for the lift."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/thank",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "nice",
+      "topic": "dictionary",
+      "english": "nice",
+      "translation": "ми́лый, прия́тный, хоро́ший",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "ми́лый, прия́тный, хоро́ший",
+          "definition": "(chiefly informal) Pleasant, satisfactory, complimentary.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "то́нкий",
+          "definition": "Showing or requiring great precision or sensitive discernment; subtle.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/nice",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "detailed",
+      "topic": "dictionary",
+      "english": "detailed",
+      "translation": "подро́бный, дета́льный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "подро́бный, дета́льный",
+          "definition": "Characterized by attention to detail and thoroughness of treatment.",
+          "example": "highly detailed"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/detailed",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "help",
+      "topic": "dictionary",
+      "english": "help",
+      "translation": "по́мощь",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "по́мощь",
+          "definition": "(uncountable) Action given to provide assistance; aid.",
+          "example": "I need some help with my homework."
+        },
+        {
+          "pos": "глагол",
+          "translation": "помога́ть, помо́чь",
+          "definition": "(transitive) To contribute in some way to.",
+          "example": "The white paint on the walls helps make the room look brighter."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/help",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "invitation",
+      "topic": "dictionary",
+      "english": "invitation",
+      "translation": "приглаше́ние",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "приглаше́ние",
+          "definition": "The act of inviting; solicitation; the requesting of a person's company.",
+          "example": "an invitation to a party, to a dinner, or to visit a friend"
+        },
+        {
+          "pos": "существительное",
+          "translation": "приглаше́ние, зама́нивание, завлека́ние",
+          "definition": "Allurement; enticement.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/invitation",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "together",
+      "topic": "dictionary",
+      "english": "together",
+      "translation": "вме́сте, сообща́, совме́стно",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "вме́сте, сообща́, совме́стно",
+          "definition": "At the same time, in the same place; in close association or proximity.",
+          "example": "We went to school together."
+        },
+        {
+          "pos": "наречие",
+          "translation": "вме́сте",
+          "definition": "Into one place; into a single thing; combined.",
+          "example": "He put all the parts together."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/together",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "once",
+      "topic": "dictionary",
+      "english": "once",
+      "translation": "оди́н раз, одна́жды",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "оди́н раз, одна́жды",
+          "definition": "(frequency) One and only one time.",
+          "example": "I have only once eaten pizza."
+        },
+        {
+          "pos": "наречие",
+          "translation": "когда́-то, ра́ньше, ра́нее",
+          "definition": "(temporal location) Formerly; during some period in the past.",
+          "example": "He was once the most handsome man around."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/once",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "move",
+      "topic": "dictionary",
+      "english": "move",
+      "translation": "дви́гаться",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "дви́гаться",
+          "definition": "(intransitive) To change place or posture; to go, in any manner, from one place or position to another.",
+          "example": "A ship moves rapidly."
+        },
+        {
+          "pos": "глагол",
+          "translation": "де́йствовать",
+          "definition": "(intransitive) To act; to take action; to begin to act",
+          "example": "to move in a matter"
+        },
+        {
+          "pos": "глагол",
+          "translation": "переезжа́ть, перее́хать",
+          "definition": "(intransitive) To change residence, for example from one house, town, or state, to another; to go and live at another place; similarly to change the location of another establishment such as a business. See also move out and move in.",
+          "example": "I decided to move to the country for a more peaceful life."
+        },
+        {
+          "pos": "глагол",
+          "translation": "сбыва́ть, сбыть",
+          "definition": "(transitive, business) To sell or market (especially physical inventory or illicit drugs).",
+          "example": "This business will fail if it can't move the inventory quickly."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/move",
           "license": "CC BY-SA 4.0"
         },
         {
