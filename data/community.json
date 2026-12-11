@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "cards": [
     {
       "key": "10553437",
@@ -4954,6 +4954,420 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/move",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "9418882",
+      "topic": "community",
+      "english": "I had no idea that he was your husband.",
+      "translation": "Я понятия не имел, что он твой муж.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · shekitten · 9418882",
+          "url": "https://tatoeba.org/en/sentences/show/9418882",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9418876",
+          "url": "https://tatoeba.org/en/sentences/show/9418876",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6349883",
+      "topic": "community",
+      "english": "Have you ever swum in this lake?",
+      "translation": "Ты когда-нибудь купался в этом озере?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6349883",
+          "url": "https://tatoeba.org/en/sentences/show/6349883",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6624420",
+          "url": "https://tatoeba.org/en/sentences/show/6624420",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3731356",
+      "topic": "community",
+      "english": "It depends on how much money you have.",
+      "translation": "Это зависит от того, какой суммой вы располагаете.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 3731356",
+          "url": "https://tatoeba.org/en/sentences/show/3731356",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4935271",
+          "url": "https://tatoeba.org/en/sentences/show/4935271",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8764019",
+      "topic": "community",
+      "english": "In my heart of hearts I know it's true.",
+      "translation": "В глубине души я знаю, что это правда.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · deniko · 8764019",
+          "url": "https://tatoeba.org/en/sentences/show/8764019",
+          "license": "CC0 1.0"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 11498890",
+          "url": "https://tatoeba.org/en/sentences/show/11498890",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1717541",
+      "topic": "community",
+      "english": "Have you ever changed your password?",
+      "translation": "Ты когда-нибудь меня пароль?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Amastan · 1717541",
+          "url": "https://tatoeba.org/en/sentences/show/1717541",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7857564",
+          "url": "https://tatoeba.org/en/sentences/show/7857564",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10510957",
+      "topic": "community",
+      "english": "It depends on your point of view.",
+      "translation": "Это зависит от вашей точки зрения.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 10510957",
+          "url": "https://tatoeba.org/en/sentences/show/10510957",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 10518614",
+          "url": "https://tatoeba.org/en/sentences/show/10518614",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6532164",
+      "topic": "community",
+      "english": "Tom always helps Mary.",
+      "translation": "Том всегда помогает Мэри.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6532164",
+          "url": "https://tatoeba.org/en/sentences/show/6532164",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8566511",
+          "url": "https://tatoeba.org/en/sentences/show/8566511",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "69073",
+      "topic": "community",
+      "english": "Have you ever been to Tokyo?",
+      "translation": "Ты был когда-нить в Токио?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 69073",
+          "url": "https://tatoeba.org/en/sentences/show/69073",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · timsa · 467215",
+          "url": "https://tatoeba.org/en/sentences/show/467215",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "436545",
+      "topic": "community",
+      "english": "I don't know. It depends on the price.",
+      "translation": "Я не знаю. Это зависит от цены.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · lukaszpp · 436545",
+          "url": "https://tatoeba.org/en/sentences/show/436545",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Vokabre · 609606",
+          "url": "https://tatoeba.org/en/sentences/show/609606",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10268684",
+      "topic": "community",
+      "english": "What newspaper does he read?",
+      "translation": "Какую газету он читает?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 10268684",
+          "url": "https://tatoeba.org/en/sentences/show/10268684",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · lovermann · 8363744",
+          "url": "https://tatoeba.org/en/sentences/show/8363744",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "327391",
+      "topic": "community",
+      "english": "Have you ever been in a long distance relationship?",
+      "translation": "У тебя когда-нибудь были отношения на большом расстоянии?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 327391",
+          "url": "https://tatoeba.org/en/sentences/show/327391",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3928877",
+          "url": "https://tatoeba.org/en/sentences/show/3928877",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7923525",
+      "topic": "community",
+      "english": "It depends on how much money you have available.",
+      "translation": "Это зависит от того, какой суммой вы располагаете.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 7923525",
+          "url": "https://tatoeba.org/en/sentences/show/7923525",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4935271",
+          "url": "https://tatoeba.org/en/sentences/show/4935271",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "price",
+      "topic": "dictionary",
+      "english": "price",
+      "translation": "цена́, сто́имость",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "цена́, сто́имость",
+          "definition": "The cost required to gain possession of something.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "цена́",
+          "definition": "The cost of an action or deed.",
+          "example": "I paid a high price for my folly."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/price",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "written",
+      "topic": "dictionary",
+      "english": "written",
+      "translation": "пи́сьменный, напи́санный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "пи́сьменный, напи́санный",
+          "definition": "Of, relating, or characteristic of writing (i.e., of that which has been written).",
+          "example": "Written language is a way of representing spoken language."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/written",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "never",
+      "topic": "dictionary",
+      "english": "never",
+      "translation": "никогда́",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "никогда́",
+          "definition": "At no time; on no occasion; in no circumstance.",
+          "example": "I finally finished, and I never do wanna do it again."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/never",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "newspaper",
+      "topic": "dictionary",
+      "english": "newspaper",
+      "translation": "газе́та",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "газе́та",
+          "definition": "(countable) A publication, usually published daily or weekly, containing news and other articles. Traditionally a print publication typically printed on cheap, low-quality paper; today usually digital and often also available in print.",
+          "example": "Many major newspapers are paywalled because they need the revenue."
+        },
+        {
+          "pos": "существительное",
+          "translation": "газе́та",
+          "definition": "(countable, metonymic) The news organization that produces such a publication.",
+          "example": "Holonyms: press, news media, media"
+        },
+        {
+          "pos": "существительное",
+          "translation": "газе́тная бума́га",
+          "definition": "(uncountable, countable) A quantity of or one of the types of paper on which newspapers are printed.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/newspaper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "relationship",
+      "topic": "dictionary",
+      "english": "relationship",
+      "translation": "отноше́ние, взаимоотноше́ние, взаимосвя́зь, каса́тельство, связь",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "отноше́ние, взаимоотноше́ние, взаимосвя́зь, каса́тельство, связь",
+          "definition": "A connection or association; the condition of being related.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "родство́",
+          "definition": "Kinship; being related by blood or marriage.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/relationship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "available",
+      "topic": "dictionary",
+      "english": "available",
+      "translation": "досту́пный, нали́чный, в распоряже́нии, в нали́чии, подходя́щий",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "досту́пный, нали́чный, в распоряже́нии, в нали́чии, подходя́щий",
+          "definition": "Such as one may avail oneself of; capable of being used for the accomplishment of a purpose.",
+          "example": "We have an available candidate."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "досту́пный, нали́чный, в распоряже́нии, в нали́чии",
+          "definition": "Readily obtainable.",
+          "example": "The list shows the available products in the store."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "действи́тельный, правомо́чный",
+          "definition": "(law) Valid.",
+          "example": "This is an available plea."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/available",
           "license": "CC BY-SA 4.0"
         },
         {
