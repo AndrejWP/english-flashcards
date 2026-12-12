@@ -5777,6 +5777,389 @@
           "url": "https://freedictionaryapi.com/"
         }
       ]
+    },
+    {
+      "key": "14154463",
+      "topic": "community",
+      "english": "Are things getting better?",
+      "translation": "Всё налаживается?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · rul · 14154463",
+          "url": "https://tatoeba.org/en/sentences/show/14154463",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 14154478",
+          "url": "https://tatoeba.org/en/sentences/show/14154478",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2951572",
+      "topic": "community",
+      "english": "Can we meet somewhere?",
+      "translation": "Мы можем где-нибудь встретиться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2951572",
+          "url": "https://tatoeba.org/en/sentences/show/2951572",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5142544",
+          "url": "https://tatoeba.org/en/sentences/show/5142544",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10776167",
+      "topic": "community",
+      "english": "You thought I didn't see you, didn't you?",
+      "translation": "Ты что, думал, я тебя не вижу?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 10776167",
+          "url": "https://tatoeba.org/en/sentences/show/10776167",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 10776172",
+          "url": "https://tatoeba.org/en/sentences/show/10776172",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "14154326",
+      "topic": "community",
+      "english": "My dog is fat.",
+      "translation": "Моя собака толстая.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · rul · 14154326",
+          "url": "https://tatoeba.org/en/sentences/show/14154326",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 14154604",
+          "url": "https://tatoeba.org/en/sentences/show/14154604",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3476775",
+      "topic": "community",
+      "english": "See you in the morning.",
+      "translation": "До утра!",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 3476775",
+          "url": "https://tatoeba.org/en/sentences/show/3476775",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Karok · 4990759",
+          "url": "https://tatoeba.org/en/sentences/show/4990759",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "14154155",
+      "topic": "community",
+      "english": "Tom drives a Jeep.",
+      "translation": "Том ездит на джипе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · rul · 14154155",
+          "url": "https://tatoeba.org/en/sentences/show/14154155",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 14154331",
+          "url": "https://tatoeba.org/en/sentences/show/14154331",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "32557",
+      "topic": "community",
+      "english": "See you next week!",
+      "translation": "Увидимся на следующей неделе!",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 32557",
+          "url": "https://tatoeba.org/en/sentences/show/32557",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · vilnat · 513909",
+          "url": "https://tatoeba.org/en/sentences/show/513909",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "14153484",
+      "topic": "community",
+      "english": "He is a cosmonaut.",
+      "translation": "Он космонавт.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · menaud · 14153484",
+          "url": "https://tatoeba.org/en/sentences/show/14153484",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10555449",
+          "url": "https://tatoeba.org/en/sentences/show/10555449",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "453072",
+      "topic": "community",
+      "english": "Goodbye. See you tomorrow.",
+      "translation": "До свидания, до завтра.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 453072",
+          "url": "https://tatoeba.org/en/sentences/show/453072",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · al_ex_an_der · 426569",
+          "url": "https://tatoeba.org/en/sentences/show/426569",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "14153483",
+      "topic": "community",
+      "english": "He's a cosmonaut.",
+      "translation": "Он космонавт.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · menaud · 14153483",
+          "url": "https://tatoeba.org/en/sentences/show/14153483",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10555449",
+          "url": "https://tatoeba.org/en/sentences/show/10555449",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6531836",
+      "topic": "community",
+      "english": "I might see you tomorrow.",
+      "translation": "Мы, может быть, с тобой завтра увидимся.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6531836",
+          "url": "https://tatoeba.org/en/sentences/show/6531836",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 11758455",
+          "url": "https://tatoeba.org/en/sentences/show/11758455",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "14153009",
+      "topic": "community",
+      "english": "I drive a tractor.",
+      "translation": "Я вожу трактор.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · frpzzd · 14153009",
+          "url": "https://tatoeba.org/en/sentences/show/14153009",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10313967",
+          "url": "https://tatoeba.org/en/sentences/show/10313967",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "cosmonaut",
+      "topic": "dictionary",
+      "english": "cosmonaut",
+      "translation": "космона́вт",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "космона́вт",
+          "definition": "An astronaut, especially a Russian or Soviet one.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/cosmonaut",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        },
+        {
+          "name": "Tatoeba · menaud · 14153484",
+          "url": "https://tatoeba.org/en/sentences/show/14153484",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · 10555449",
+          "url": "https://tatoeba.org/en/sentences/show/10555449",
+          "license": "CC BY 2.0 FR"
+        }
+      ],
+      "example": "He is a cosmonaut.",
+      "note": "Перевод примера из Tatoeba — Он космонавт."
+    },
+    {
+      "key": "goodbye",
+      "topic": "dictionary",
+      "english": "goodbye",
+      "translation": "проща́ние",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "проща́ние",
+          "definition": "An utterance of goodbye, the wishing of farewell to someone.",
+          "example": "They made their good-byes."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/goodbye",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "reliable",
+      "topic": "dictionary",
+      "english": "reliable",
+      "translation": "надёжный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "надёжный",
+          "definition": "Suitable or fit to be relied on; worthy of dependence, reliance or trust; dependable, trustworthy",
+          "example": "the best means, and the most reliable pledge, of a higher object"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/reliable",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "chocolate",
+      "topic": "dictionary",
+      "english": "chocolate",
+      "translation": "шокола́д",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "шокола́д",
+          "definition": "(chiefly uncountable) A food made from ground roasted cocoa beans.",
+          "example": "Chocolate is a very popular treat."
+        },
+        {
+          "pos": "существительное",
+          "translation": "шокола́дка, шокола́дная конфе́та",
+          "definition": "(countable) A single, small piece of confectionery made from chocolate.",
+          "example": "He bought her some chocolates as a gift. She ate one chocolate and threw the rest away."
+        },
+        {
+          "pos": "существительное",
+          "translation": "шокола́дный",
+          "definition": "(uncountable) A dark, reddish-brown colour/color, like that of chocolate (also called chocolate brown).",
+          "example": "As he cooked it the whole thing turned a rich, deep chocolate."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "шокола́дный",
+          "definition": "Made of or containing chocolate.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/chocolate",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "often",
+      "topic": "dictionary",
+      "english": "often",
+      "translation": "ча́сто, зачасту́ю, часте́нько",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "ча́сто, зачасту́ю, часте́нько",
+          "definition": "Frequently; many times on different occasions.",
+          "example": "I often walk to work when the weather is nice."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/often",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
     }
   ]
 }
