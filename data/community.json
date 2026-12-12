@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "cards": [
     {
       "key": "10553437",
@@ -5368,6 +5368,408 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/available",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "7172757",
+      "topic": "community",
+      "english": "I thought that Tom was alone.",
+      "translation": "Я думал, Том один.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7172757",
+          "url": "https://tatoeba.org/en/sentences/show/7172757",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7148266",
+          "url": "https://tatoeba.org/en/sentences/show/7148266",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3467762",
+      "topic": "community",
+      "english": "Can we meet tomorrow?",
+      "translation": "Мы можем встретиться завтра?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 3467762",
+          "url": "https://tatoeba.org/en/sentences/show/3467762",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 5124832",
+          "url": "https://tatoeba.org/en/sentences/show/5124832",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "31504",
+      "topic": "community",
+      "english": "We hope to see you again.",
+      "translation": "Надеемся снова вас увидеть.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 31504",
+          "url": "https://tatoeba.org/en/sentences/show/31504",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4959449",
+          "url": "https://tatoeba.org/en/sentences/show/4959449",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11283272",
+      "topic": "community",
+      "english": "Why do you think I should do this?",
+      "translation": "Почему, по-твоему, я должен это сделать?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · DJ_Saidez · 11283272",
+          "url": "https://tatoeba.org/en/sentences/show/11283272",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Ooneykcall · 12339635",
+          "url": "https://tatoeba.org/en/sentences/show/12339635",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6622492",
+      "topic": "community",
+      "english": "I'll see you on Tuesday. I mean tomorrow.",
+      "translation": "Ну, до вторника. То есть до завтра.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Eccles17 · 6622492",
+          "url": "https://tatoeba.org/en/sentences/show/6622492",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6622631",
+          "url": "https://tatoeba.org/en/sentences/show/6622631",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2956442",
+      "topic": "community",
+      "english": "Tom did something stupid.",
+      "translation": "Том сделал глупость.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2956442",
+          "url": "https://tatoeba.org/en/sentences/show/2956442",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 8638334",
+          "url": "https://tatoeba.org/en/sentences/show/8638334",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10626064",
+      "topic": "community",
+      "english": "Can we meet tomorrow morning at nine?",
+      "translation": "Мы можем встретиться завтра в девять утра?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 10626064",
+          "url": "https://tatoeba.org/en/sentences/show/10626064",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13909831",
+          "url": "https://tatoeba.org/en/sentences/show/13909831",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4501970",
+      "topic": "community",
+      "english": "See you in October.",
+      "translation": "Увидимся в октябре.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4501970",
+          "url": "https://tatoeba.org/en/sentences/show/4501970",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4685445",
+          "url": "https://tatoeba.org/en/sentences/show/4685445",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3904823",
+      "topic": "community",
+      "english": "We all want him to be happy.",
+      "translation": "Мы все хотим, чтобы он был счастлив.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3904823",
+          "url": "https://tatoeba.org/en/sentences/show/3904823",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3946548",
+          "url": "https://tatoeba.org/en/sentences/show/3946548",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8511540",
+      "topic": "community",
+      "english": "Can we meet at the park?",
+      "translation": "Мы можем встретиться в парке?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8511540",
+          "url": "https://tatoeba.org/en/sentences/show/8511540",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 11724214",
+          "url": "https://tatoeba.org/en/sentences/show/11724214",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11543014",
+      "topic": "community",
+      "english": "I'd hate to see you leave.",
+      "translation": "Мне бы очень не хотелось, чтобы ты ушла.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 11543014",
+          "url": "https://tatoeba.org/en/sentences/show/11543014",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 11544704",
+          "url": "https://tatoeba.org/en/sentences/show/11544704",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3573992",
+      "topic": "community",
+      "english": "Thanks for taking care of all of this.",
+      "translation": "Спасибо, что позаботились обо всём этом.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3573992",
+          "url": "https://tatoeba.org/en/sentences/show/3573992",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 13998122",
+          "url": "https://tatoeba.org/en/sentences/show/13998122",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "thought",
+      "topic": "dictionary",
+      "english": "thought",
+      "translation": "мысль, ду́ма, иде́я",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "мысль, ду́ма, иде́я",
+          "definition": "(countable) A representation created in the mind without the use of one's faculties of vision, sound, smell, touch, or taste; an instance of thinking.",
+          "example": "The greatest weapon against stress is our ability to choose one thought over another."
+        },
+        {
+          "pos": "существительное",
+          "translation": "мысль, мышле́ние, рассужде́ние, размышле́ние",
+          "definition": "(uncountable) The operation by which mental activity arise or are manipulated; the process of thinking; the agency by which thinking is accomplished.",
+          "example": "Without freedom of thought there can be no such thing as wisdom, and no such thing as public liberty without freedom of speech."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/thought",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "alone",
+      "topic": "dictionary",
+      "english": "alone",
+      "translation": "оди́н, сам",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "оди́н, сам",
+          "definition": "By oneself, solitary.",
+          "example": "I can't ask for help because I am alone."
+        },
+        {
+          "pos": "наречие",
+          "translation": "сам, оди́н, самостоя́тельно, без посторо́нней по́мощи, в одино́чку",
+          "definition": "Without outside help.",
+          "example": "The job was too hard for me to do alone."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/alone",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "nine",
+      "topic": "dictionary",
+      "english": "nine",
+      "translation": "девя́тка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "девя́тка",
+          "definition": "The digit or figure 9.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "девя́тка",
+          "definition": "(card games) A playing card with nine pips.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/nine",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "seldom",
+      "topic": "dictionary",
+      "english": "seldom",
+      "translation": "ре́дко, и́зредка",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "ре́дко, и́зредка",
+          "definition": "Infrequently, rarely.",
+          "example": "They seldom come here now."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/seldom",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "cheese",
+      "topic": "dictionary",
+      "english": "cheese",
+      "translation": "сыр, творо́г, тво́рог",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "сыр, творо́г, тво́рог",
+          "definition": "(uncountable) A dairy product made from curdled or cultured milk.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "сыр",
+          "definition": "(countable) Any particular variety of cheese.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/cheese",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "beautiful",
+      "topic": "dictionary",
+      "english": "beautiful",
+      "translation": "краси́вый, прекра́сный, приго́жий, ле́пый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "краси́вый, прекра́сный, приго́жий, ле́пый",
+          "definition": "Possessing beauty, impressing the eye; attractive.",
+          "example": "Anyone who has ever met her thought she was absolutely beautiful."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/beautiful",
           "license": "CC BY-SA 4.0"
         },
         {
