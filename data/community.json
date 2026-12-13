@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "cards": [
     {
       "key": "10553437",
@@ -6153,6 +6153,511 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/often",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "4665096",
+      "topic": "community",
+      "english": "How much did this bicycle cost?",
+      "translation": "Сколько стоил этот велосипед?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4665096",
+          "url": "https://tatoeba.org/en/sentences/show/4665096",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4681255",
+          "url": "https://tatoeba.org/en/sentences/show/4681255",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6425416",
+      "topic": "community",
+      "english": "Mary poured herself a cup of tea.",
+      "translation": "Мэри налила себе чашку чая.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CF · 6425416",
+          "url": "https://tatoeba.org/en/sentences/show/6425416",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12620270",
+          "url": "https://tatoeba.org/en/sentences/show/12620270",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9966510",
+      "topic": "community",
+      "english": "How long has Tom been working as a French teacher?",
+      "translation": "Как долго Том работает учителем французского?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9966510",
+          "url": "https://tatoeba.org/en/sentences/show/9966510",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · BW · 9966513",
+          "url": "https://tatoeba.org/en/sentences/show/9966513",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13584747",
+      "topic": "community",
+      "english": "How can we free ourselves of this?",
+      "translation": "Как нам от этого освободиться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Native77 · 13584747",
+          "url": "https://tatoeba.org/en/sentences/show/13584747",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13589105",
+          "url": "https://tatoeba.org/en/sentences/show/13589105",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "64197",
+      "topic": "community",
+      "english": "Will you have a cup of tea?",
+      "translation": "Выпьешь чашечку чая?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 64197",
+          "url": "https://tatoeba.org/en/sentences/show/64197",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4465124",
+          "url": "https://tatoeba.org/en/sentences/show/4465124",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1090109",
+      "topic": "community",
+      "english": "How long will this cold weather last?",
+      "translation": "Сколько будет держаться эта холодная погода?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · mookeee · 1090109",
+          "url": "https://tatoeba.org/en/sentences/show/1090109",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Ooneykcall · 13570657",
+          "url": "https://tatoeba.org/en/sentences/show/13570657",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7886577",
+      "topic": "community",
+      "english": "And whose fault is that?",
+      "translation": "И кто же в этом виноват?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 7886577",
+          "url": "https://tatoeba.org/en/sentences/show/7886577",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 8158085",
+          "url": "https://tatoeba.org/en/sentences/show/8158085",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "296335",
+      "topic": "community",
+      "english": "He ordered a cup of tea.",
+      "translation": "Он заказал чашку чая.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 296335",
+          "url": "https://tatoeba.org/en/sentences/show/296335",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Balamax · 2017259",
+          "url": "https://tatoeba.org/en/sentences/show/2017259",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13730323",
+      "topic": "community",
+      "english": "I don't know how long it will last.",
+      "translation": "Я не знаю, как долго это будет продолжаться.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · glossboss · 13730323",
+          "url": "https://tatoeba.org/en/sentences/show/13730323",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Selena777 · 3043551",
+          "url": "https://tatoeba.org/en/sentences/show/3043551",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9259837",
+      "topic": "community",
+      "english": "Leave the cat alone.",
+      "translation": "Оставьте кошку в покое.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9259837",
+          "url": "https://tatoeba.org/en/sentences/show/9259837",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6467979",
+          "url": "https://tatoeba.org/en/sentences/show/6467979",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "314141",
+      "topic": "community",
+      "english": "She poured me a cup of tea.",
+      "translation": "Она налила мне чашку чая.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Swift · 314141",
+          "url": "https://tatoeba.org/en/sentences/show/314141",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · megaton · 1266124",
+          "url": "https://tatoeba.org/en/sentences/show/1266124",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6439543",
+      "topic": "community",
+      "english": "How long did the game last?",
+      "translation": "Сколько продолжалась игра?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6439543",
+          "url": "https://tatoeba.org/en/sentences/show/6439543",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6459125",
+          "url": "https://tatoeba.org/en/sentences/show/6459125",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "live",
+      "topic": "dictionary",
+      "english": "live",
+      "translation": "жить, прожи́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "жить, прожи́ть",
+          "definition": "(intransitive) To be alive; to have life.",
+          "example": "He's not expected to live for more than a few months."
+        },
+        {
+          "pos": "глагол",
+          "translation": "жить, прожива́ть",
+          "definition": "(intransitive) To have permanent residence somewhere, to inhabit, to reside.",
+          "example": "I live at 2a Acacia Avenue.  At that time I'd been living in a camper for about six months."
+        },
+        {
+          "pos": "глагол",
+          "translation": "жить",
+          "definition": "(intransitive, hyperbolic) To cope.",
+          "example": "You'll just have to live with it!  I can't live in a world without you."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "живо́й",
+          "definition": "(only used attributively) Having life; that is alive.",
+          "example": "The post office will not ship live animals."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/live",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "bicycle",
+      "topic": "dictionary",
+      "english": "bicycle",
+      "translation": "велосипе́д, ве́лик",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "велосипе́д, ве́лик",
+          "definition": "A vehicle that has two primary wheels, one behind the other, a steering handle, and a saddle seat or seats and is usually propelled by the action of a rider’s feet upon pedals.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "велосипе́д, ве́лик",
+          "definition": "(by extension, sometimes proscribed) Any similar vehicle powered by human pedaling or steered with a handlebar, regardless of the number of wheels.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/bicycle",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "working",
+      "topic": "dictionary",
+      "english": "working",
+      "translation": "действие, функционирование",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "действие, функционирование",
+          "definition": "(usually in the plural) Operation; action.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "действие, оперирование, обработка, способ",
+          "definition": "Method of operation.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "ферментация",
+          "definition": "Fermentation.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "работоспособный, рабо́чий",
+          "definition": "That is or are functioning.",
+          "example": "a working ventilator"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/working",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "free",
+      "topic": "dictionary",
+      "english": "free",
+      "translation": "свобо́дный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "свобо́дный",
+          "definition": "(social) Unconstrained.",
+          "example": "He was given free rein to do whatever he wanted."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "свобо́дный, во́льный",
+          "definition": "Not imprisoned or enslaved.",
+          "example": "Free Blacks"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "свобо́дный",
+          "definition": "Without obligations.",
+          "example": "free time"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "свобо́дный",
+          "definition": "(abstract) Unconstrained.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/free",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "cold",
+      "topic": "dictionary",
+      "english": "cold",
+      "translation": "холо́дный, студёный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "холо́дный, студёный",
+          "definition": "(of a thing) Having a low temperature.",
+          "example": "A cold wind whistled through the trees."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "холо́дный, неприве́тливый",
+          "definition": "Unfriendly; emotionally distant or unfeeling.",
+          "example": "She shot me a cold glance before turning her back."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "непригото́вленный",
+          "definition": "Completely unprepared; without introduction.",
+          "example": "He was assigned cold calls for the first three months."
+        },
+        {
+          "pos": "существительное",
+          "translation": "хо́лод, сту́жа",
+          "definition": "(uncountable) A condition of low temperature.",
+          "example": "Come in, out of the cold."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/cold",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "weather",
+      "topic": "dictionary",
+      "english": "weather",
+      "translation": "пого́да",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "пого́да",
+          "definition": "The short-term state of the atmosphere at a specific time and place, including the temperature, relative humidity, cloud cover, precipitation, wind, etc.",
+          "example": "What's the weather like today?"
+        },
+        {
+          "pos": "существительное",
+          "translation": "непого́да, нена́стье",
+          "definition": "Unpleasant or destructive atmospheric conditions, and their effects.",
+          "example": "Wooden garden furniture must be well oiled as it is continuously exposed to weather."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/weather",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "stiff",
+      "topic": "dictionary",
+      "english": "stiff",
+      "translation": "жёсткий, неги́бкий, твёрдый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "жёсткий, неги́бкий, твёрдый",
+          "definition": "(of an object) Rigid; hard to bend; inflexible.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "холо́дный, чо́порный",
+          "definition": "(of a person) Formal in behavior; unrelaxed.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "стро́гий, суро́вый",
+          "definition": "(colloquial) Harsh, severe.",
+          "example": "He was eventually caught, and given a stiff fine."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "окостене́вший, одеревене́лый",
+          "definition": "(of muscles or parts of the body) Painful or more rigid than usual as a result of excessive or unaccustomed exercise.",
+          "example": "My legs are stiff after climbing that hill yesterday."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/stiff",
           "license": "CC BY-SA 4.0"
         },
         {
