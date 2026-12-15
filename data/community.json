@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "cards": [
     {
       "key": "10553437",
@@ -6658,6 +6658,444 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/stiff",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "2235912",
+      "topic": "community",
+      "english": "That's Tom's house.",
+      "translation": "Это дом Тома.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2235912",
+          "url": "https://tatoeba.org/en/sentences/show/2235912",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 2689102",
+          "url": "https://tatoeba.org/en/sentences/show/2689102",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "22491",
+      "topic": "community",
+      "english": "The meeting is scheduled for 10 a.m.",
+      "translation": "Встреча намечена на десять утра.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 22491",
+          "url": "https://tatoeba.org/en/sentences/show/22491",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Ooneykcall · 3279721",
+          "url": "https://tatoeba.org/en/sentences/show/3279721",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "256675",
+      "topic": "community",
+      "english": "I met him on my way to school.",
+      "translation": "Я встретил его по пути в школу.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 256675",
+          "url": "https://tatoeba.org/en/sentences/show/256675",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 445609",
+          "url": "https://tatoeba.org/en/sentences/show/445609",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6949765",
+      "topic": "community",
+      "english": "Each of them were successful in life.",
+      "translation": "Каждый из них преуспел в жизни.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · kaiperkins271 · 6949765",
+          "url": "https://tatoeba.org/en/sentences/show/6949765",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13255534",
+          "url": "https://tatoeba.org/en/sentences/show/13255534",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "51766",
+      "topic": "community",
+      "english": "Not all the students attended the meeting.",
+      "translation": "Не все студенты присутствовали на встрече.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 51766",
+          "url": "https://tatoeba.org/en/sentences/show/51766",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4023522",
+          "url": "https://tatoeba.org/en/sentences/show/4023522",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3467785",
+      "topic": "community",
+      "english": "Tell him I'm on my way.",
+      "translation": "Скажи ему, что я еду.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 3467785",
+          "url": "https://tatoeba.org/en/sentences/show/3467785",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3467958",
+          "url": "https://tatoeba.org/en/sentences/show/3467958",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3738038",
+      "topic": "community",
+      "english": "What are we all doing?",
+      "translation": "Что мы все делаем?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3738038",
+          "url": "https://tatoeba.org/en/sentences/show/3738038",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4691251",
+          "url": "https://tatoeba.org/en/sentences/show/4691251",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "22475",
+      "topic": "community",
+      "english": "The meeting is to be held next week.",
+      "translation": "Встреча должна состояться на следующей неделе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 22475",
+          "url": "https://tatoeba.org/en/sentences/show/22475",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · diana_brain · 6055466",
+          "url": "https://tatoeba.org/en/sentences/show/6055466",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9288980",
+      "topic": "community",
+      "english": "I got lost on my way home.",
+      "translation": "Я заблудился по пути домой.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · DJ_Saidez · 9288980",
+          "url": "https://tatoeba.org/en/sentences/show/9288980",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 14013830",
+          "url": "https://tatoeba.org/en/sentences/show/14013830",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "12204723",
+      "topic": "community",
+      "english": "Hamsters are nocturnal animals.",
+      "translation": "Хомяки - ночные животные.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Miktsoanit · 12204723",
+          "url": "https://tatoeba.org/en/sentences/show/12204723",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12204775",
+          "url": "https://tatoeba.org/en/sentences/show/12204775",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "22573",
+      "topic": "community",
+      "english": "The meeting started at ten.",
+      "translation": "Встреча началась в десять.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 22573",
+          "url": "https://tatoeba.org/en/sentences/show/22573",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Avelesy · 1441204",
+          "url": "https://tatoeba.org/en/sentences/show/1441204",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "20422",
+      "topic": "community",
+      "english": "I met him on my way home.",
+      "translation": "Я встретил его по дороге домой.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 20422",
+          "url": "https://tatoeba.org/en/sentences/show/20422",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · heccele · 1566643",
+          "url": "https://tatoeba.org/en/sentences/show/1566643",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "supermarket",
+      "topic": "dictionary",
+      "english": "supermarket",
+      "translation": "суперма́ркет, универса́м, универма́г, магази́н",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "суперма́ркет, универса́м, универма́г, магази́н",
+          "definition": "A large self-service store that sells groceries and, usually, medications, household goods, and/or clothing.",
+          "example": "I went to the supermarket to buy some food."
+        },
+        {
+          "pos": "существительное",
+          "translation": "суперма́ркет, универса́м, универма́г, магази́н",
+          "definition": "A chain of such stores.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/supermarket",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "remember",
+      "topic": "dictionary",
+      "english": "remember",
+      "translation": "по́мнить, вспомина́ть, вспо́мнить",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "по́мнить, вспомина́ть, вспо́мнить",
+          "definition": "To recall from one's memory; to have an image in one's memory.",
+          "example": "Remember me? I live in your building."
+        },
+        {
+          "pos": "глагол",
+          "translation": "запомина́ть, запо́мнить, не забыва́ть, не забы́ть",
+          "definition": "To memorize; to put something into memory.",
+          "example": "Please remember this formula!"
+        },
+        {
+          "pos": "глагол",
+          "translation": "по́мнить, не забыва́ть, не забы́ть",
+          "definition": "To not forget (to do something required)",
+          "example": "Remember to lock the door when you go out."
+        },
+        {
+          "pos": "глагол",
+          "translation": "помина́ть, помяну́ть",
+          "definition": "(transitive) To commemorate, to have a remembrance ceremony.",
+          "example": "Today we remember and honour those who have served."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/remember",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "successful",
+      "topic": "dictionary",
+      "english": "successful",
+      "translation": "успе́шный, благополу́чный, уда́чный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "успе́шный, благополу́чный, уда́чный",
+          "definition": "Resulting in success; assuring or promoting success; accomplishing what was proposed; having the desired effect.",
+          "example": "a successful use of medicine; a successful experiment; a successful enterprise"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/successful",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "topic": "dictionary",
+      "english": "life",
+      "translation": "жизнь, житие́, житьё",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "жизнь, житие́, житьё",
+          "definition": "(uncountable) The state of organisms preceding their death, characterized by biological processes such as metabolism and reproduction and distinguishing them from inanimate objects; the state of being alive and living.",
+          "example": "I want my kids to live a good life.  He gave up on life."
+        },
+        {
+          "pos": "существительное",
+          "translation": "жизнь, житие́, дни",
+          "definition": "A worthwhile existence.",
+          "example": "He gets up early in the morning, works all day long — even on weekends — and hardly sees his family. That's no life!  His life was ruined by drugs."
+        },
+        {
+          "pos": "существительное",
+          "translation": "пожи́зненный срок",
+          "definition": "(colloquial) A life sentence; a period of imprisonment that lasts until the convict's death (or, sometimes, parole).",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/life",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "nocturnal",
+      "topic": "dictionary",
+      "english": "nocturnal",
+      "translation": "ночно́й",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "ночно́й",
+          "definition": "Of a person, creature, group, or species, primarily active during the night.",
+          "example": "nocturnal birds"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "ночно́й",
+          "definition": "Of an occurrence, taking place at night, nightly.",
+          "example": "a suspicious nocturnal outing"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/nocturnal",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "master",
+      "topic": "dictionary",
+      "english": "master",
+      "translation": "хозя́ин, господи́н, влады́ка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "хозя́ин, господи́н, влады́ка",
+          "definition": "Someone who has control over something or someone.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "хозя́ин, владе́лец, повели́тель",
+          "definition": "The owner of an animal or slave.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "капита́н",
+          "definition": "(nautical) The captain of a merchant ship; a master mariner.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "работода́тель",
+          "definition": "Someone who employs others.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/master",
           "license": "CC BY-SA 4.0"
         },
         {
