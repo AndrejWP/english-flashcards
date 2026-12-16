@@ -7548,6 +7548,512 @@
           "url": "https://freedictionaryapi.com/"
         }
       ]
+    },
+    {
+      "key": "71427",
+      "topic": "community",
+      "english": "Either you or I am right.",
+      "translation": "Или ты прав, или я.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 71427",
+          "url": "https://tatoeba.org/en/sentences/show/71427",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 5626615",
+          "url": "https://tatoeba.org/en/sentences/show/5626615",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "64421",
+      "topic": "community",
+      "english": "Thank you very much for your letter.",
+      "translation": "Большое спасибо тебе за письмо.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 64421",
+          "url": "https://tatoeba.org/en/sentences/show/64421",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3460955",
+          "url": "https://tatoeba.org/en/sentences/show/3460955",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3912122",
+      "topic": "community",
+      "english": "I met her at the airport.",
+      "translation": "Я встретил её в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3912122",
+          "url": "https://tatoeba.org/en/sentences/show/3912122",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5258333",
+          "url": "https://tatoeba.org/en/sentences/show/5258333",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6354535",
+      "topic": "community",
+      "english": "Tom didn't want to go out.",
+      "translation": "Том не хотел выходить из дома.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6354535",
+          "url": "https://tatoeba.org/en/sentences/show/6354535",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6485738",
+          "url": "https://tatoeba.org/en/sentences/show/6485738",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "324609",
+      "topic": "community",
+      "english": "Thank you for inviting me to dinner.",
+      "translation": "Спасибо, что пригласил на ужин.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 324609",
+          "url": "https://tatoeba.org/en/sentences/show/324609",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · mrtaistoi · 4481210",
+          "url": "https://tatoeba.org/en/sentences/show/4481210",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4947888",
+      "topic": "community",
+      "english": "I dropped Tom off at the airport.",
+      "translation": "Я высадил Тома у аэропорта.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4947888",
+          "url": "https://tatoeba.org/en/sentences/show/4947888",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Karok · 4948173",
+          "url": "https://tatoeba.org/en/sentences/show/4948173",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "473957",
+      "topic": "community",
+      "english": "Folks, it's time I was leaving.",
+      "translation": "Ребята, мне пора.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · blay_paul · 473957",
+          "url": "https://tatoeba.org/en/sentences/show/473957",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Dorenda · 402545",
+          "url": "https://tatoeba.org/en/sentences/show/402545",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "54430",
+      "topic": "community",
+      "english": "Thank you for inviting me.",
+      "translation": "Спасибо за приглашение.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 54430",
+          "url": "https://tatoeba.org/en/sentences/show/54430",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · aleph · 1006919",
+          "url": "https://tatoeba.org/en/sentences/show/1006919",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9418618",
+      "topic": "community",
+      "english": "Did you weigh yourself yesterday?",
+      "translation": "Ты вчера взвешивался?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9418618",
+          "url": "https://tatoeba.org/en/sentences/show/9418618",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9418778",
+          "url": "https://tatoeba.org/en/sentences/show/9418778",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2545163",
+      "topic": "community",
+      "english": "Tom never says thank you.",
+      "translation": "Том никогда не говорит спасибо.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2545163",
+          "url": "https://tatoeba.org/en/sentences/show/2545163",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 4183761",
+          "url": "https://tatoeba.org/en/sentences/show/4183761",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "18219",
+      "topic": "community",
+      "english": "They shook hands when they met at the airport.",
+      "translation": "Встретившись в аэропорту, они пожали друг другу руки.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 18219",
+          "url": "https://tatoeba.org/en/sentences/show/18219",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3044064",
+          "url": "https://tatoeba.org/en/sentences/show/3044064",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2753437",
+      "topic": "community",
+      "english": "Tom is a good employee.",
+      "translation": "Том - хороший работник.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 2753437",
+          "url": "https://tatoeba.org/en/sentences/show/2753437",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3537872",
+          "url": "https://tatoeba.org/en/sentences/show/3537872",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "three",
+      "topic": "dictionary",
+      "english": "three",
+      "translation": "тро́йка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "тро́йка",
+          "definition": "The digit/figure 3.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/three",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "accident",
+      "topic": "dictionary",
+      "english": "accident",
+      "translation": "несча́стный слу́чай, ава́рия f technical, катастро́фа, ч. п., ДТП",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "несча́стный слу́чай, ава́рия f technical, катастро́фа, ч. п., ДТП",
+          "definition": "An unexpected event with negative consequences occurring without the intention of the one suffering the consequences, and (in the strict sense) not directly caused by humans.",
+          "example": "to die by an accident such as an act of God"
+        },
+        {
+          "pos": "существительное",
+          "translation": "слу́чай",
+          "definition": "Any chance event.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "слу́чай",
+          "definition": "(uncountable) Chance; random chance.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "слу́чай",
+          "definition": "Any property, fact, or relation that is the result of chance or is nonessential or nonsubstantive.",
+          "example": "Beauty is an accident."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/accident",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "letter",
+      "topic": "dictionary",
+      "english": "letter",
+      "translation": "бу́ква, ли́тера",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "бу́ква, ли́тера",
+          "definition": "A symbol in an alphabet.",
+          "example": "There are twenty-six letters in the English alphabet."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/letter",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "weigh",
+      "topic": "dictionary",
+      "english": "weigh",
+      "translation": "взве́шивать, взве́сить",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "взве́шивать, взве́сить",
+          "definition": "(transitive) To determine the weight of an object.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "взве́шивать, взве́сить",
+          "definition": "(transitive, figuratively) To determine the intrinsic value or merit of an object, to evaluate.",
+          "example": "You have been weighed in the balance and found wanting."
+        },
+        {
+          "pos": "глагол",
+          "translation": "взве́шивать, взве́сить",
+          "definition": "(transitive) To consider a subject.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "ве́сить",
+          "definition": "(intransitive, copulative, stative) To have a certain weight.",
+          "example": "I weigh ten and a half stone."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/weigh",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "employee",
+      "topic": "dictionary",
+      "english": "employee",
+      "translation": "рабо́тник, рабо́тница, слу́жащий, слу́жащая, сотру́дник",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "рабо́тник, рабо́тница, слу́жащий, слу́жащая, сотру́дник",
+          "definition": "A person who provides labor to a company or another person.",
+          "example": "One way to encourage your employees to work harder is by giving them incentives."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/employee",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "business",
+      "topic": "dictionary",
+      "english": "business",
+      "translation": "предприя́тие, би́знес, компа́ния, фи́рма",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "предприя́тие, би́знес, компа́ния, фи́рма",
+          "definition": "(countable) A specific commercial enterprise or establishment.",
+          "example": "I left my father's business."
+        },
+        {
+          "pos": "существительное",
+          "translation": "би́знес, де́ло",
+          "definition": "(uncountable) Commercial, industrial, or professional activity.",
+          "example": "He's such a poor cook, I can't believe he's still in business!"
+        },
+        {
+          "pos": "существительное",
+          "translation": "де́ло, заня́тие",
+          "definition": "(countable) A particular situation or activity.",
+          "example": "This UFO stuff is a mighty strange business."
+        },
+        {
+          "pos": "существительное",
+          "translation": "де́ло",
+          "definition": "(uncountable) Something involving one personally.",
+          "example": "That's none of your business."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/business",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "airline",
+      "topic": "dictionary",
+      "english": "airline",
+      "translation": "авиакомпа́ния, авиапредприя́тие, авиали́нии, авиафи́рма",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "авиакомпа́ния, авиапредприя́тие, авиали́нии, авиафи́рма",
+          "definition": "A company that flies airplanes to transport people and goods.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/airline",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        },
+        {
+          "name": "Tatoeba · Hybrid · 5323381",
+          "url": "https://tatoeba.org/en/sentences/show/5323381",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5325065",
+          "url": "https://tatoeba.org/en/sentences/show/5325065",
+          "license": "CC BY 2.0 FR"
+        }
+      ],
+      "example": "The airline lost my bags.",
+      "note": "Перевод примера из Tatoeba — Авиакомпания потеряла мой багаж."
+    },
+    {
+      "key": "mainly",
+      "topic": "dictionary",
+      "english": "mainly",
+      "translation": "гла́вным о́бразом, в основно́м",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "гла́вным о́бразом, в основно́м",
+          "definition": "Of a person or thing being the driving force influencing the outcome of an event; chiefly; certainly for the most part.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/mainly",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        },
+        {
+          "name": "Tatoeba · araneo · 13640411",
+          "url": "https://tatoeba.org/en/sentences/show/13640411",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12558242",
+          "url": "https://tatoeba.org/en/sentences/show/12558242",
+          "license": "CC BY 2.0 FR"
+        }
+      ],
+      "example": "I mainly translate from French.",
+      "note": "Перевод примера из Tatoeba — Я в основном перевожу с французского."
     }
   ]
 }
