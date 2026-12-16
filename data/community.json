@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "cards": [
     {
       "key": "10553437",
@@ -7096,6 +7096,451 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/master",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "10764117",
+      "topic": "community",
+      "english": "Sorry that I made you wait for so long.",
+      "translation": "Прости, что заставил тебя так долго ждать.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 10764117",
+          "url": "https://tatoeba.org/en/sentences/show/10764117",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4565840",
+          "url": "https://tatoeba.org/en/sentences/show/4565840",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6237168",
+      "topic": "community",
+      "english": "I wanted to thank you for helping me do that.",
+      "translation": "Я хотел поблагодарить тебя за то, что ты помог мне это сделать.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6237168",
+          "url": "https://tatoeba.org/en/sentences/show/6237168",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7145588",
+          "url": "https://tatoeba.org/en/sentences/show/7145588",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7796688",
+      "topic": "community",
+      "english": "I'm going to pick Tom up at the airport.",
+      "translation": "Я встречу Тома в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7796688",
+          "url": "https://tatoeba.org/en/sentences/show/7796688",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7797346",
+          "url": "https://tatoeba.org/en/sentences/show/7797346",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6268344",
+      "topic": "community",
+      "english": "Didn't you know Tom was Mary's husband?",
+      "translation": "Ты не знал, что Том - муж Мэри?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6268344",
+          "url": "https://tatoeba.org/en/sentences/show/6268344",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7974446",
+          "url": "https://tatoeba.org/en/sentences/show/7974446",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3096378",
+      "topic": "community",
+      "english": "Thank you for coming with me.",
+      "translation": "Спасибо, что пошёл со мной.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3096378",
+          "url": "https://tatoeba.org/en/sentences/show/3096378",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13244802",
+          "url": "https://tatoeba.org/en/sentences/show/13244802",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "833346",
+      "topic": "community",
+      "english": "I met him by chance at the airport yesterday.",
+      "translation": "Я вчера случайно встретил его в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Swift · 833346",
+          "url": "https://tatoeba.org/en/sentences/show/833346",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Ooneykcall · 4158549",
+          "url": "https://tatoeba.org/en/sentences/show/4158549",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2074273",
+      "topic": "community",
+      "english": "There was nothing left in the fridge.",
+      "translation": "В холодильнике не осталось ничего.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · _undertoad · 2074273",
+          "url": "https://tatoeba.org/en/sentences/show/2074273",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · NoKo · 2067851",
+          "url": "https://tatoeba.org/en/sentences/show/2067851",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3783393",
+      "topic": "community",
+      "english": "Thank you very much for the useful advice.",
+      "translation": "Большое спасибо за полезный совет.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · popball · 3783393",
+          "url": "https://tatoeba.org/en/sentences/show/3783393",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 3781095",
+          "url": "https://tatoeba.org/en/sentences/show/3781095",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4946243",
+      "topic": "community",
+      "english": "I dropped them off at the airport.",
+      "translation": "Я их высадил у аэропорта.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · raggione · 4946243",
+          "url": "https://tatoeba.org/en/sentences/show/4946243",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Karok · 4946579",
+          "url": "https://tatoeba.org/en/sentences/show/4946579",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5343690",
+      "topic": "community",
+      "english": "Tom is a morning person.",
+      "translation": "Том - жаворонок.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · lolawesome65 · 5343690",
+          "url": "https://tatoeba.org/en/sentences/show/5343690",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6299681",
+          "url": "https://tatoeba.org/en/sentences/show/6299681",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2646534",
+      "topic": "community",
+      "english": "Thank you for waiting.",
+      "translation": "Спасибо тебе за ожидание.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2646534",
+          "url": "https://tatoeba.org/en/sentences/show/2646534",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 2800357",
+          "url": "https://tatoeba.org/en/sentences/show/2800357",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7540957",
+      "topic": "community",
+      "english": "Tom isn't going to meet Mary at the airport.",
+      "translation": "Том не будет встречать Мэри в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7540957",
+          "url": "https://tatoeba.org/en/sentences/show/7540957",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7603428",
+          "url": "https://tatoeba.org/en/sentences/show/7603428",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "useful",
+      "topic": "dictionary",
+      "english": "useful",
+      "translation": "поле́зный, приго́дный, практи́чный, нели́шний",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "поле́зный, приго́дный, практи́чный, нели́шний",
+          "definition": "Having a practical or beneficial use.",
+          "example": "prove useful"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/useful",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "chance",
+      "topic": "dictionary",
+      "english": "chance",
+      "translation": "возмо́жность, шанс",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "возмо́жность, шанс",
+          "definition": "(countable) An opportunity or possibility.",
+          "example": "We had the chance to meet the president last week: we have a good/strong chance of making / to make a profit."
+        },
+        {
+          "pos": "существительное",
+          "translation": "случа́йность",
+          "definition": "(uncountable) Random occurrence; luck.",
+          "example": "Why leave it to chance when a few simple steps will secure the desired outcome?"
+        },
+        {
+          "pos": "существительное",
+          "translation": "вероя́тность, шанс, возмо́жность",
+          "definition": "(countable) The probability of something happening.",
+          "example": "There is a 30 percent chance of rain tomorrow."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/chance",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "advice",
+      "topic": "dictionary",
+      "english": "advice",
+      "translation": "сове́т, рекоменда́ция, наставле́ние",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "сове́т, рекоменда́ция, наставле́ние",
+          "definition": "(uncountable) An opinion offered to guide behavior in an effort to be helpful.",
+          "example": "She was offered various pieces of advice on what to do."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/advice",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "person",
+      "topic": "dictionary",
+      "english": "person",
+      "translation": "челове́к, ли́чность, осо́ба, персо́на, индиви́дуум",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "челове́к, ли́чность, осо́ба, персо́на, индиви́дуум",
+          "definition": "An individual who has been granted personhood; usually a human being.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "челове́к, ли́чность, осо́ба, персо́на, индиви́дуум",
+          "definition": "A character or part, as in a play; a specific kind or manifestation of individual character, whether in real life, or in literary or dramatic representation; an assumed character.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "челове́к, ли́чность, осо́ба, персо́на, индиви́дуум",
+          "definition": "(law) Any individual or formal organization with standing before the courts.",
+          "example": "At common law a corporation or a trust is legally a person."
+        },
+        {
+          "pos": "существительное",
+          "translation": "челове́к, ли́чность, осо́ба, персо́на, индиви́дуум",
+          "definition": "(biology) A shoot or bud of a plant; a polyp or zooid of the compound Hydrozoa, Anthozoa, etc.; also, an individual, in the narrowest sense, among the higher animals.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/person",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "explanation",
+      "topic": "dictionary",
+      "english": "explanation",
+      "translation": "объясне́ние, разъясне́ние, растолко́вывание",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "объясне́ние, разъясне́ние, растолко́вывание",
+          "definition": "The act or process of explaining.",
+          "example": "The explanation was long and drawn-out."
+        },
+        {
+          "pos": "существительное",
+          "translation": "объясне́ние",
+          "definition": "Something that explains or makes understandable.",
+          "example": "An explanation for the UFO sightings was easily found."
+        },
+        {
+          "pos": "существительное",
+          "translation": "оправда́ние",
+          "definition": "A resolution of disputed points pursuant to discussion; a mutual clarification of disputed points; reconciliation.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/explanation",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "scared",
+      "topic": "dictionary",
+      "english": "scared",
+      "translation": "напу́ганный, испу́ганный, боя́щийся",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "напу́ганный, испу́ганный, боя́щийся",
+          "definition": "Feeling fear; afraid, frightened.",
+          "example": "I’m scared I’ll miss the train."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/scared",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "enough",
+      "topic": "dictionary",
+      "english": "enough",
+      "translation": "доста́точно, дово́льно",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "доста́точно, дово́льно",
+          "definition": "Sufficiently.",
+          "example": "Those pears aren't ripe enough for the children to eat (them)."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/enough",
           "license": "CC BY-SA 4.0"
         },
         {
