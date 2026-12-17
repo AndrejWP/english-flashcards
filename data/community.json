@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "cards": [
     {
       "key": "10553437",
@@ -8054,6 +8054,419 @@
       ],
       "example": "I mainly translate from French.",
       "note": "Перевод примера из Tatoeba — Я в основном перевожу с французского."
+    },
+    {
+      "key": "8299569",
+      "topic": "community",
+      "english": "Who did Tom see?",
+      "translation": "Кого Том видел?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Ergulis · 8299569",
+          "url": "https://tatoeba.org/en/sentences/show/8299569",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4375100",
+          "url": "https://tatoeba.org/en/sentences/show/4375100",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "645741",
+      "topic": "community",
+      "english": "Don't judge a man by the way he looks.",
+      "translation": "Не суди о человеке по его внешности.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 645741",
+          "url": "https://tatoeba.org/en/sentences/show/645741",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · megaton · 1274835",
+          "url": "https://tatoeba.org/en/sentences/show/1274835",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8015527",
+      "topic": "community",
+      "english": "I want you to help me wash the windows.",
+      "translation": "Я хочу, чтобы ты помог мне помыть окна.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8015527",
+          "url": "https://tatoeba.org/en/sentences/show/8015527",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 8017023",
+          "url": "https://tatoeba.org/en/sentences/show/8017023",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1069876",
+      "topic": "community",
+      "english": "Wild animals live in forests.",
+      "translation": "Дикие звери живут в лесах.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · goksun · 1069876",
+          "url": "https://tatoeba.org/en/sentences/show/1069876",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8656549",
+          "url": "https://tatoeba.org/en/sentences/show/8656549",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "38050",
+      "topic": "community",
+      "english": "By the way, where are you from?",
+      "translation": "Кстати, откуда ты?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Zifre · 38050",
+          "url": "https://tatoeba.org/en/sentences/show/38050",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · katjka · 467068",
+          "url": "https://tatoeba.org/en/sentences/show/467068",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13855499",
+      "topic": "community",
+      "english": "Quick, come and help me.",
+      "translation": "Быстро, иди помоги мне.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · tieguy · 13855499",
+          "url": "https://tatoeba.org/en/sentences/show/13855499",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12432223",
+          "url": "https://tatoeba.org/en/sentences/show/12432223",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9928725",
+      "topic": "community",
+      "english": "Both of the boys were tired.",
+      "translation": "Оба мальчика были уставшими.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9928725",
+          "url": "https://tatoeba.org/en/sentences/show/9928725",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · soweli_Elepanto · 10552426",
+          "url": "https://tatoeba.org/en/sentences/show/10552426",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4328931",
+      "topic": "community",
+      "english": "By the way, he's already at the office.",
+      "translation": "Кстати, он уже в офисе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 4328931",
+          "url": "https://tatoeba.org/en/sentences/show/4328931",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5663496",
+          "url": "https://tatoeba.org/en/sentences/show/5663496",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1951842",
+      "topic": "community",
+      "english": "You can't help me.",
+      "translation": "Ты не можешь мне помочь.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 1951842",
+          "url": "https://tatoeba.org/en/sentences/show/1951842",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 2305080",
+          "url": "https://tatoeba.org/en/sentences/show/2305080",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8511552",
+      "topic": "community",
+      "english": "Between the head and the torso is the neck.",
+      "translation": "Между головой и туловищем — шея.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 8511552",
+          "url": "https://tatoeba.org/en/sentences/show/8511552",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · al_ex_an_der · 2263471",
+          "url": "https://tatoeba.org/en/sentences/show/2263471",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5663239",
+      "topic": "community",
+      "english": "I'm Mary by the way and this is Tom.",
+      "translation": "Кстати, я Мэри, а это Том.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 5663239",
+          "url": "https://tatoeba.org/en/sentences/show/5663239",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5663313",
+          "url": "https://tatoeba.org/en/sentences/show/5663313",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10553424",
+      "topic": "community",
+      "english": "Help me push it out of the way.",
+      "translation": "Помоги мне его отодвинуть.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 10553424",
+          "url": "https://tatoeba.org/en/sentences/show/10553424",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 10293849",
+          "url": "https://tatoeba.org/en/sentences/show/10293849",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "quick",
+      "topic": "dictionary",
+      "english": "quick",
+      "translation": "бы́стрый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "бы́стрый",
+          "definition": "Moving with speed, rapidity or swiftness, or capable of doing so; rapid; fast.",
+          "example": "I ran to the station – but I wasn't quick enough."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "ско́рый",
+          "definition": "Occurring in a short time; happening or done rapidly.",
+          "example": "That was a quick meal."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "вспы́льчивый, темпераментный",
+          "definition": "(of people or tempers) Easily aroused to anger; quick-tempered.",
+          "example": "She has a very quick temper."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/quick",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "head",
+      "topic": "dictionary",
+      "english": "head",
+      "translation": "голова́, глава́, башка́",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "голова́, глава́, башка́",
+          "definition": "(countable) The part of the body of an animal or human which contains the brain, mouth, and main sense organs.",
+          "example": "Be careful when you pet that dog on the head; it may bite."
+        },
+        {
+          "pos": "существительное",
+          "translation": "глава́",
+          "definition": "(figurative, metonymic) An individual person.",
+          "example": "Admission is three dollars a head."
+        },
+        {
+          "pos": "существительное",
+          "translation": "голова́, поголо́вье",
+          "definition": "(plural head) A single animal; measure word for livestock and game.",
+          "example": "200 head of cattle and 50 head of horses"
+        },
+        {
+          "pos": "существительное",
+          "translation": "глава́",
+          "definition": "The end of a table.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/head",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "torso",
+      "topic": "dictionary",
+      "english": "torso",
+      "translation": "ту́ловище, торс, ко́рпус, ту́лово",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "ту́ловище, торс, ко́рпус, ту́лово",
+          "definition": "The main part of the (human) body that extends from the neck to the groin, excluding the head and limbs.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/torso",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        },
+        {
+          "name": "Tatoeba · AlanF_US · 8511552",
+          "url": "https://tatoeba.org/en/sentences/show/8511552",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · al_ex_an_der · 2263471",
+          "url": "https://tatoeba.org/en/sentences/show/2263471",
+          "license": "CC BY 2.0 FR"
+        }
+      ],
+      "example": "Between the head and the torso is the neck.",
+      "note": "Перевод примера из Tatoeba — Между головой и туловищем — шея."
+    },
+    {
+      "key": "sofa",
+      "topic": "dictionary",
+      "english": "sofa",
+      "translation": "софа́, дива́н, куше́тка, тахта́, канапе́",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "софа́, дива́н, куше́тка, тахта́, канапе́",
+          "definition": "(furniture) An upholstered seat with a raised back and one or two raised ends, long enough to comfortably accommodate two or more people.",
+          "example": "He bought a big sofa two days before his relatives arrived."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/sofa",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "hand",
+      "topic": "dictionary",
+      "english": "hand",
+      "translation": "рука́, кисть руки́",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "рука́, кисть руки́",
+          "definition": "The part of the forelimb below the forearm or wrist in humans and other primates, and the corresponding part in many other animals.",
+          "example": "Her hands are really strong."
+        },
+        {
+          "pos": "существительное",
+          "translation": "горсть",
+          "definition": "That which is, or may be, held in a hand at once.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "по́черк",
+          "definition": "Handwriting; style of penmanship.",
+          "example": "a good hand"
+        },
+        {
+          "pos": "глагол",
+          "translation": "передава́ть, вруча́ть",
+          "definition": "(ditransitive) To give, pass or transmit with the hand, literally or figuratively.",
+          "example": "He handed them the letter. She handed me an opportunity."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/hand",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
     }
   ]
 }
