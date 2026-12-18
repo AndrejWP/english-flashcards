@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "cards": [
     {
       "key": "10553437",
@@ -8460,6 +8460,463 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/hand",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "6270176",
+      "topic": "community",
+      "english": "The cops are everywhere.",
+      "translation": "Копы повсюду.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6270176",
+          "url": "https://tatoeba.org/en/sentences/show/6270176",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Inego · 3256023",
+          "url": "https://tatoeba.org/en/sentences/show/3256023",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "12316134",
+      "topic": "community",
+      "english": "I think it depends on the context.",
+      "translation": "Думаю, это зависит от контекста.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · doemaar14 · 12316134",
+          "url": "https://tatoeba.org/en/sentences/show/12316134",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · soweli_Elepanto · 6533246",
+          "url": "https://tatoeba.org/en/sentences/show/6533246",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3819757",
+      "topic": "community",
+      "english": "How could you allow this?",
+      "translation": "Как вы могли это допустить?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3819757",
+          "url": "https://tatoeba.org/en/sentences/show/3819757",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 5100085",
+          "url": "https://tatoeba.org/en/sentences/show/5100085",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4565922",
+      "topic": "community",
+      "english": "I acted like I didn't know him.",
+      "translation": "Я вёл себя так, будто не знаю его.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 4565922",
+          "url": "https://tatoeba.org/en/sentences/show/4565922",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7139897",
+          "url": "https://tatoeba.org/en/sentences/show/7139897",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3096330",
+      "topic": "community",
+      "english": "Could you come in here, please.",
+      "translation": "Не могли бы вы войти, пожалуйста.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3096330",
+          "url": "https://tatoeba.org/en/sentences/show/3096330",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3527485",
+          "url": "https://tatoeba.org/en/sentences/show/3527485",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2264137",
+      "topic": "community",
+      "english": "Add it to my bill.",
+      "translation": "Прибавьте это к моему счёту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sharptoothed · 2264137",
+          "url": "https://tatoeba.org/en/sentences/show/2264137",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 2264138",
+          "url": "https://tatoeba.org/en/sentences/show/2264138",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2213079",
+      "topic": "community",
+      "english": "It depends on the size of the chair.",
+      "translation": "Это зависит от размера стула.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 2213079",
+          "url": "https://tatoeba.org/en/sentences/show/2213079",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3001400",
+          "url": "https://tatoeba.org/en/sentences/show/3001400",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2966113",
+      "topic": "community",
+      "english": "Could you take a photo of me?",
+      "translation": "Вы не могли бы меня сфотографировать?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · patgfisher · 2966113",
+          "url": "https://tatoeba.org/en/sentences/show/2966113",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 2966116",
+          "url": "https://tatoeba.org/en/sentences/show/2966116",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "12312040",
+      "topic": "community",
+      "english": "Does Tom still work with you?",
+      "translation": "Том ещё с тобой работает?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 12312040",
+          "url": "https://tatoeba.org/en/sentences/show/12312040",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 13939478",
+          "url": "https://tatoeba.org/en/sentences/show/13939478",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7786194",
+      "topic": "community",
+      "english": "I'm not sure. It depends.",
+      "translation": "Я точно не знаю. Зависит от обстоятельств.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · shekitten · 7786194",
+          "url": "https://tatoeba.org/en/sentences/show/7786194",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12827493",
+          "url": "https://tatoeba.org/en/sentences/show/12827493",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2646092",
+      "topic": "community",
+      "english": "Could you do that, Tom?",
+      "translation": "Ты бы смог это сделать, Том?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2646092",
+          "url": "https://tatoeba.org/en/sentences/show/2646092",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5504270",
+          "url": "https://tatoeba.org/en/sentences/show/5504270",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3916073",
+      "topic": "community",
+      "english": "Why should I give her money?",
+      "translation": "Почему я должен давать ей деньги?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3916073",
+          "url": "https://tatoeba.org/en/sentences/show/3916073",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7271424",
+          "url": "https://tatoeba.org/en/sentences/show/7271424",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "allow",
+      "topic": "dictionary",
+      "english": "allow",
+      "translation": "позволя́ть, позво́лить, разреша́ть, разреши́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "позволя́ть, позво́лить, разреша́ть, разреши́ть",
+          "definition": "(ditransitive) To let one have as a suitable share of something.",
+          "example": "to allow a servant his liberty; to allow a free passage; to allow one day for rest"
+        },
+        {
+          "pos": "глагол",
+          "translation": "позволя́ть, позво́лить, разреша́ть, разреши́ть",
+          "definition": "(transitive, catenative) To permit, to give permission to.",
+          "example": "I will allow my son to be absent."
+        },
+        {
+          "pos": "глагол",
+          "translation": "позволя́ть, позво́лить, допуска́ть, допусти́ть",
+          "definition": "To not bar or obstruct.",
+          "example": "Although I don't consent to their holding such meetings, I will allow them for the time being."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/allow",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "size",
+      "topic": "dictionary",
+      "english": "size",
+      "translation": "разме́р, величина́, объём",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "разме́р, величина́, объём",
+          "definition": "The dimensions or magnitude of a thing; how big something is.",
+          "example": "The size of the building seemed to have increased since I was last there."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/size",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "chair",
+      "topic": "dictionary",
+      "english": "chair",
+      "translation": "стул",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "стул",
+          "definition": "An item of furniture used to sit on or in, comprising a seat, legs or wheels, back, and sometimes arm rests, for use by one person.",
+          "example": "All I need to weather a snowstorm is hot coffee, a warm fire, a good book and a comfortable chair."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/chair",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "door",
+      "topic": "dictionary",
+      "english": "door",
+      "translation": "дверь, две́ри",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "дверь, две́ри",
+          "definition": "(architecture) A portal of entry into a building, room, or vehicle, typically consisting of a rigid plane movable on a hinge. It may have a handle to help open and close, a latch to hold it closed, and a lock that ensures it cannot be opened without a key.",
+          "example": "bathroom door, bedroom door, doorkey, exterior door, interior door"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/door",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "orange",
+      "topic": "dictionary",
+      "english": "orange",
+      "translation": "апельси́новое де́рево, апельси́н",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "апельси́новое де́рево, апельси́н",
+          "definition": "(countable) An evergreen tree of the genus Citrus such as Citrus sinensis which yields oranges (the fruit).",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "апельси́новое де́рево, апельси́н, ора́нжевый цвет, ора́нжевый",
+          "definition": "(countable) Any round citrus fruit with a yellow-red colour when ripe and a sour-sweet taste; the fruit of the orange tree.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "апельси́новое де́рево, апельси́н, ора́нжевый цвет, ора́нжевый",
+          "definition": "(uncountable) The colour of a ripe fruit of an orange tree, midway between red and yellow.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "ора́нжевый цвет, ора́нжевый",
+          "definition": "An orange-coloured and orange-flavoured cordial.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/orange",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "luck",
+      "topic": "dictionary",
+      "english": "luck",
+      "translation": "уда́ча, везе́ние, сча́стье",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "уда́ча, везе́ние, сча́стье",
+          "definition": "Something that happens to someone by chance, a chance occurrence.",
+          "example": "The raffle is just a matter of luck."
+        },
+        {
+          "pos": "существительное",
+          "translation": "успе́х",
+          "definition": "A superstitious feeling that brings fortune or success.",
+          "example": "He blew on the dice for luck."
+        },
+        {
+          "pos": "существительное",
+          "translation": "успе́х",
+          "definition": "Success.",
+          "example": "I tried for ages to find a pair of blue suede shoes, but didn't have any luck."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/luck",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "small",
+      "topic": "dictionary",
+      "english": "small",
+      "translation": "ма́ленький, ма́лый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "ма́ленький, ма́лый",
+          "definition": "Not large or big; insignificant; few in number.",
+          "example": "A small serving of ice cream."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "ма́ленький, молодо́й",
+          "definition": "(figuratively, not comparable) Young, as a child.",
+          "example": "Remember when the children were small?"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "ма́ленький, ма́лый",
+          "definition": "Evincing little worth or ability; not large-minded; paltry; mean.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/small",
           "license": "CC BY-SA 4.0"
         },
         {
