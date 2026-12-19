@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "cards": [
     {
       "key": "10553437",
@@ -8917,6 +8917,476 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/small",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "2538713",
+      "topic": "community",
+      "english": "I'm going to figure this out eventually.",
+      "translation": "Я разберусь с этим в конечном счёте.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2538713",
+          "url": "https://tatoeba.org/en/sentences/show/2538713",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · wess · 7109660",
+          "url": "https://tatoeba.org/en/sentences/show/7109660",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1825318",
+      "topic": "community",
+      "english": "Where can I see you?",
+      "translation": "Где мы можем увидеться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Amastan · 1825318",
+          "url": "https://tatoeba.org/en/sentences/show/1825318",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marllboro06 · 4455132",
+          "url": "https://tatoeba.org/en/sentences/show/4455132",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5077426",
+      "topic": "community",
+      "english": "Tom's father's name is John.",
+      "translation": "Отца Тома зовут Джон.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5077426",
+          "url": "https://tatoeba.org/en/sentences/show/5077426",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 5077983",
+          "url": "https://tatoeba.org/en/sentences/show/5077983",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8949214",
+      "topic": "community",
+      "english": "Boy am I glad to see you guys.",
+      "translation": "Как же я рад вас видеть!",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8949214",
+          "url": "https://tatoeba.org/en/sentences/show/8949214",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7496898",
+          "url": "https://tatoeba.org/en/sentences/show/7496898",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8957509",
+      "topic": "community",
+      "english": "How did you get to the train station?",
+      "translation": "Как ты добрался до вокзала?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8957509",
+          "url": "https://tatoeba.org/en/sentences/show/8957509",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8958556",
+          "url": "https://tatoeba.org/en/sentences/show/8958556",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2335890",
+      "topic": "community",
+      "english": "I fell into a hole.",
+      "translation": "Я упал в яму.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2335890",
+          "url": "https://tatoeba.org/en/sentences/show/2335890",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3117806",
+          "url": "https://tatoeba.org/en/sentences/show/3117806",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5811759",
+      "topic": "community",
+      "english": "I hope to see you again sometime.",
+      "translation": "Надеюсь увидеть тебя когда-нибудь снова.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5811759",
+          "url": "https://tatoeba.org/en/sentences/show/5811759",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Fin · 5816346",
+          "url": "https://tatoeba.org/en/sentences/show/5816346",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2644855",
+      "topic": "community",
+      "english": "Tom met Mary at the door.",
+      "translation": "Том встретил Мэри в дверях.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2644855",
+          "url": "https://tatoeba.org/en/sentences/show/2644855",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 5742295",
+          "url": "https://tatoeba.org/en/sentences/show/5742295",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10142007",
+      "topic": "community",
+      "english": "See you on Thursday.",
+      "translation": "До четверга!",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CN · 10142007",
+          "url": "https://tatoeba.org/en/sentences/show/10142007",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3254410",
+          "url": "https://tatoeba.org/en/sentences/show/3254410",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "12363131",
+      "topic": "community",
+      "english": "Do you know how to get to the train station?",
+      "translation": "Вы знаете, как добраться до вокзала?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · carlosalberto · 12363131",
+          "url": "https://tatoeba.org/en/sentences/show/12363131",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · carlosalberto · 12363138",
+          "url": "https://tatoeba.org/en/sentences/show/12363138",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1940444",
+      "topic": "community",
+      "english": "He who drinks, will drink.",
+      "translation": "Кто пьёт, тот и будет пить.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · _undertoad · 1940444",
+          "url": "https://tatoeba.org/en/sentences/show/1940444",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3476323",
+          "url": "https://tatoeba.org/en/sentences/show/3476323",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5491537",
+      "topic": "community",
+      "english": "Tom has come to see you.",
+      "translation": "Том пришёл тебя повидать.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5491537",
+          "url": "https://tatoeba.org/en/sentences/show/5491537",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5491916",
+          "url": "https://tatoeba.org/en/sentences/show/5491916",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "figure",
+      "topic": "dictionary",
+      "english": "figure",
+      "translation": "рису́нок",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "рису́нок",
+          "definition": "A drawing or diagram conveying information.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "рису́нок",
+          "definition": "The representation of any form, as by drawing, painting, modelling, carving, embroidering, etc.; especially, a representation of the human body.",
+          "example": "a figure in bronze; a figure cut in marble"
+        },
+        {
+          "pos": "существительное",
+          "translation": "фигу́ра, фо́рма",
+          "definition": "A human figure, which dress or corset must fit to; the shape of a human body.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "ци́фра, число́",
+          "definition": "A numeral.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/figure",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "eventually",
+      "topic": "dictionary",
+      "english": "eventually",
+      "translation": "в конце́ концо́в, в коне́чном счёте, в ито́ге",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "в конце́ концо́в, в коне́чном счёте, в ито́ге",
+          "definition": "In the end; at some later time, especially after a long time, a series of problems, struggles, delays or setbacks.",
+          "example": "Everyone's true colors will be revealed eventually."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/eventually",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "fell",
+      "topic": "dictionary",
+      "english": "fell",
+      "translation": "вали́ть, повали́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "вали́ть, повали́ть",
+          "definition": "(transitive) To make something fall, especially a tree.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/fell",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "sometime",
+      "topic": "dictionary",
+      "english": "sometime",
+      "translation": "когда́-то, когда́-нибудь",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "когда́-то, когда́-нибудь",
+          "definition": "At an indefinite but stated time in the past or future.",
+          "example": "I'll see you at the pub sometime this evening."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "бы́вший, пре́жний",
+          "definition": "Former, erstwhile; at some previous time.",
+          "example": "my sometime friend and mentor"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/sometime",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "restaurant",
+      "topic": "dictionary",
+      "english": "restaurant",
+      "translation": "рестора́н",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "рестора́н",
+          "definition": "An eating establishment in which diners are served food, usually by waiters at their tables but sometimes (as in a fast food restaurant) at a counter.",
+          "example": "That Italian restaurant serves some of the best food I've ever had in my life."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/restaurant",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "today",
+      "topic": "dictionary",
+      "english": "today",
+      "translation": "сего́дня",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "сего́дня",
+          "definition": "On the current day or date.",
+          "example": "I want this done today."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/today",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "pain",
+      "topic": "dictionary",
+      "english": "pain",
+      "translation": "боль",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "боль",
+          "definition": "(countable and uncountable) An ache or bodily suffering, or an instance of this; an unpleasant sensation, resulting from a derangement of functions, disease, or injury by violence; hurt.",
+          "example": "The greatest difficulty lies in treating patients with chronic pain."
+        },
+        {
+          "pos": "существительное",
+          "translation": "боль, страда́ние, му́ка",
+          "definition": "(uncountable) The condition or fact of suffering or anguish especially mental, as opposed to pleasure; torment; distress",
+          "example": "In the final analysis, pain is a fact of life."
+        },
+        {
+          "pos": "существительное",
+          "translation": "зану́да, геморро́й, су́щее наказа́ние",
+          "definition": "(countable, from pain in the neck) An annoying person or thing.",
+          "example": "Your mother is a right pain."
+        },
+        {
+          "pos": "глагол",
+          "translation": "причиня́ть боль, причини́ть боль",
+          "definition": "(transitive) To hurt; to put to bodily uneasiness or anguish; to afflict with uneasy sensations of any degree of intensity; to torment; to torture.",
+          "example": "The wound pained him."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/pain",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "beforehand",
+      "topic": "dictionary",
+      "english": "beforehand",
+      "translation": "зара́нее, заблаговре́менно, вперёд, наперёд, преждевре́менно",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "зара́нее, заблаговре́менно, вперёд, наперёд, преждевре́менно",
+          "definition": "At an earlier or preceding time.",
+          "example": "Will it be possible to have access to the room beforehand so that we can set up chairs?"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/beforehand",
           "license": "CC BY-SA 4.0"
         },
         {
