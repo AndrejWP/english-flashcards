@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "cards": [
     {
       "key": "10553437",
@@ -9387,6 +9387,433 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/beforehand",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "13436338",
+      "topic": "community",
+      "english": "Why aren't you picking up the phone?",
+      "translation": "Почему ты не берёшь трубку?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · rul · 13436338",
+          "url": "https://tatoeba.org/en/sentences/show/13436338",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3889268",
+          "url": "https://tatoeba.org/en/sentences/show/3889268",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9195840",
+      "topic": "community",
+      "english": "How long has Tom been away?",
+      "translation": "Давно Тома нет?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9195840",
+          "url": "https://tatoeba.org/en/sentences/show/9195840",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7857970",
+          "url": "https://tatoeba.org/en/sentences/show/7857970",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6383298",
+      "topic": "community",
+      "english": "Would you mind leaving me alone?",
+      "translation": "Ты не мог бы оставить меня одного?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 6383298",
+          "url": "https://tatoeba.org/en/sentences/show/6383298",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6383759",
+          "url": "https://tatoeba.org/en/sentences/show/6383759",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2218076",
+      "topic": "community",
+      "english": "You're always smiling.",
+      "translation": "Ты всегда улыбаешься.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2218076",
+          "url": "https://tatoeba.org/en/sentences/show/2218076",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Balamax · 3345990",
+          "url": "https://tatoeba.org/en/sentences/show/3345990",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5848319",
+      "topic": "community",
+      "english": "How long are you planning on being in Boston?",
+      "translation": "Как долго вы планируете пробыть в Бостоне?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5848319",
+          "url": "https://tatoeba.org/en/sentences/show/5848319",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5977911",
+          "url": "https://tatoeba.org/en/sentences/show/5977911",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3905355",
+      "topic": "community",
+      "english": "Would you mind if I told them?",
+      "translation": "Ты не против, если я им скажу?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3905355",
+          "url": "https://tatoeba.org/en/sentences/show/3905355",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5226372",
+          "url": "https://tatoeba.org/en/sentences/show/5226372",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2644608",
+      "topic": "community",
+      "english": "You're not busy, are you?",
+      "translation": "Ты ведь не занят?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2644608",
+          "url": "https://tatoeba.org/en/sentences/show/2644608",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wayawa · 1395491",
+          "url": "https://tatoeba.org/en/sentences/show/1395491",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "44151",
+      "topic": "community",
+      "english": "How long is that story?",
+      "translation": "Насколько длинная эта история?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 44151",
+          "url": "https://tatoeba.org/en/sentences/show/44151",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3032762",
+          "url": "https://tatoeba.org/en/sentences/show/3032762",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3882609",
+      "topic": "community",
+      "english": "Would you mind if I helped?",
+      "translation": "Вы не против, если я помогу?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Jenn · 3882609",
+          "url": "https://tatoeba.org/en/sentences/show/3882609",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 3966706",
+          "url": "https://tatoeba.org/en/sentences/show/3966706",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6251583",
+      "topic": "community",
+      "english": "Did you remind Tom to do that?",
+      "translation": "Ты напомнил Тому, чтобы он это сделал?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6251583",
+          "url": "https://tatoeba.org/en/sentences/show/6251583",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9322610",
+          "url": "https://tatoeba.org/en/sentences/show/9322610",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6528185",
+      "topic": "community",
+      "english": "How long have Tom and Mary been together?",
+      "translation": "Сколько Том и Мэри уже вместе?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6528185",
+          "url": "https://tatoeba.org/en/sentences/show/6528185",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6939859",
+          "url": "https://tatoeba.org/en/sentences/show/6939859",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4011560",
+      "topic": "community",
+      "english": "Would you mind if we join you?",
+      "translation": "Вы не против, если мы к вам присоединимся?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4011560",
+          "url": "https://tatoeba.org/en/sentences/show/4011560",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · scriptin · 11952369",
+          "url": "https://tatoeba.org/en/sentences/show/11952369",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "early",
+      "topic": "dictionary",
+      "english": "early",
+      "translation": "ра́нний",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "ра́нний",
+          "definition": "At a time in advance of the usual or expected event.",
+          "example": "at eleven, we went for an early lunch; she began reading at an early age; his mother suffered an early death"
+        },
+        {
+          "pos": "наречие",
+          "translation": "ра́но",
+          "definition": "At a time before expected; sooner than usual.",
+          "example": "We finished the project an hour sooner than scheduled, so we left early."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/early",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "remind",
+      "topic": "dictionary",
+      "english": "remind",
+      "translation": "напомина́ть, напо́мнить",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "напомина́ть, напо́мнить",
+          "definition": "(transitive) To cause one to experience a memory (of someone or something); to bring to the notice or consideration (of a person).",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/remind",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "studying",
+      "topic": "dictionary",
+      "english": "studying",
+      "translation": "изуче́ние, учёба, уче́ние, обуче́ние, иссле́дование",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "изуче́ние, учёба, уче́ние, обуче́ние, иссле́дование",
+          "definition": "The action of the verb to study.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/studying",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "purpose",
+      "topic": "dictionary",
+      "english": "purpose",
+      "translation": "цель, предназначе́ние",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "цель, предназначе́ние",
+          "definition": "The end for which something is done, is made or exists.",
+          "example": "What is the purpose of your visit?"
+        },
+        {
+          "pos": "существительное",
+          "translation": "реши́мость, реши́тельность, упо́рство",
+          "definition": "Resolution; determination.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/purpose",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "gastritis",
+      "topic": "dictionary",
+      "english": "gastritis",
+      "translation": "гастри́т",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "гастри́т",
+          "definition": "(pathology, medicine) Inflammation of the lining of the stomach, characterised by nausea, loss of appetite, and upper abdominal discomfort or pain.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/gastritis",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        },
+        {
+          "name": "Tatoeba · shekitten · 11271768",
+          "url": "https://tatoeba.org/en/sentences/show/11271768",
+          "license": "CC0 1.0"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 11271770",
+          "url": "https://tatoeba.org/en/sentences/show/11271770",
+          "license": "CC BY 2.0 FR"
+        }
+      ],
+      "example": "I've got gastritis, I think.",
+      "note": "Перевод примера из Tatoeba — По-моему, у меня гастрит."
+    },
+    {
+      "key": "hospital",
+      "topic": "dictionary",
+      "english": "hospital",
+      "translation": "больни́ца, го́спиталь, кли́ника, лече́бница",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "больни́ца, го́спиталь, кли́ника, лече́бница",
+          "definition": "A large medical facility, usually in a building with multiple floors, where seriously ill or injured patients are given extensive medical or surgical treatment.",
+          "example": "Luckily an ambulance arrived quickly and he was rushed to hospital."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/hospital",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "sleepy",
+      "topic": "dictionary",
+      "english": "sleepy",
+      "translation": "со́нный, сонли́вый, за́спанный, дремли́вый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "со́нный, сонли́вый, за́спанный, дремли́вый",
+          "definition": "Tired; feeling the need for sleep.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/sleepy",
           "license": "CC BY-SA 4.0"
         },
         {
