@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "cards": [
     {
       "key": "10553437",
@@ -9814,6 +9814,469 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/sleepy",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "3972540",
+      "topic": "community",
+      "english": "Have you ever sat in a helicopter?",
+      "translation": "Ты когда-нибудь сидел в вертолёте?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 3972540",
+          "url": "https://tatoeba.org/en/sentences/show/3972540",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 7576810",
+          "url": "https://tatoeba.org/en/sentences/show/7576810",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2184257",
+      "topic": "community",
+      "english": "Do you mind if I take off my sweater?",
+      "translation": "Ничего, если я сниму свитер?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 2184257",
+          "url": "https://tatoeba.org/en/sentences/show/2184257",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3520472",
+          "url": "https://tatoeba.org/en/sentences/show/3520472",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5557913",
+      "topic": "community",
+      "english": "We look forward to your feedback.",
+      "translation": "Мы с нетерпением ждём ваших отзывов.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5557913",
+          "url": "https://tatoeba.org/en/sentences/show/5557913",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5557999",
+          "url": "https://tatoeba.org/en/sentences/show/5557999",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6530349",
+      "topic": "community",
+      "english": "I'm not going to buy this shirt.",
+      "translation": "Я не собираюсь покупать эту рубашку.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6530349",
+          "url": "https://tatoeba.org/en/sentences/show/6530349",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6897793",
+          "url": "https://tatoeba.org/en/sentences/show/6897793",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2192242",
+      "topic": "community",
+      "english": "Do you mind if I sit here?",
+      "translation": "Не возражаете, если я сяду здесь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · acbarbosa · 2192242",
+          "url": "https://tatoeba.org/en/sentences/show/2192242",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 2835817",
+          "url": "https://tatoeba.org/en/sentences/show/2835817",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "64000",
+      "topic": "community",
+      "english": "I look forward to hearing from you.",
+      "translation": "С нетерпением жду от вас новости.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 64000",
+          "url": "https://tatoeba.org/en/sentences/show/64000",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · zmoo · 374365",
+          "url": "https://tatoeba.org/en/sentences/show/374365",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1779830",
+      "topic": "community",
+      "english": "It's perfectly legal.",
+      "translation": "Это совершенно законно.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Spamster · 1779830",
+          "url": "https://tatoeba.org/en/sentences/show/1779830",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 2339942",
+          "url": "https://tatoeba.org/en/sentences/show/2339942",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2951752",
+      "topic": "community",
+      "english": "Do you mind if I leave early?",
+      "translation": "Ты не против, если я уйду пораньше?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2951752",
+          "url": "https://tatoeba.org/en/sentences/show/2951752",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Gal · 3874750",
+          "url": "https://tatoeba.org/en/sentences/show/3874750",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6575246",
+      "topic": "community",
+      "english": "I look forward to speaking with you.",
+      "translation": "Мне не терпится с тобой поговорить.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Eccles17 · 6575246",
+          "url": "https://tatoeba.org/en/sentences/show/6575246",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 10470536",
+          "url": "https://tatoeba.org/en/sentences/show/10470536",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6678766",
+      "topic": "community",
+      "english": "We should've told Tom the truth.",
+      "translation": "Нам надо было сказать Тому правду.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6678766",
+          "url": "https://tatoeba.org/en/sentences/show/6678766",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 14121664",
+          "url": "https://tatoeba.org/en/sentences/show/14121664",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4015156",
+      "topic": "community",
+      "english": "Do you mind if we come in?",
+      "translation": "Вы не возражаете, если мы войдём?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4015156",
+          "url": "https://tatoeba.org/en/sentences/show/4015156",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12262994",
+          "url": "https://tatoeba.org/en/sentences/show/12262994",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9049510",
+      "topic": "community",
+      "english": "Tom was able to get what he wanted.",
+      "translation": "Том смог получить то, что хотел.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9049510",
+          "url": "https://tatoeba.org/en/sentences/show/9049510",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9138843",
+          "url": "https://tatoeba.org/en/sentences/show/9138843",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "perfectly",
+      "topic": "dictionary",
+      "english": "perfectly",
+      "translation": "отли́чно, прекра́сно, безупре́чно, в соверше́нстве, безукори́зненно",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "отли́чно, прекра́сно, безупре́чно, в соверше́нстве, безукори́зненно",
+          "definition": "With perfection.",
+          "example": "They completed the first series perfectly."
+        },
+        {
+          "pos": "наречие",
+          "translation": "соверше́нно, по́лностью, целико́м, абсолю́тно",
+          "definition": "Wholly, completely, totally.",
+          "example": "Their performance was perfectly fine."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/perfectly",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "helicopter",
+      "topic": "dictionary",
+      "english": "helicopter",
+      "translation": "вертолёт, геликопте́р, гелико́птер",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "вертолёт, геликопте́р, гелико́птер",
+          "definition": "(aircraft) An aircraft that is borne along by one or more sets of long rotating blades which allow it to hover, move in any direction including reverse, or land; and typically having a smaller set of blades on its tail to stabilize the aircraft.",
+          "example": "We flew over the city in a helicopter."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/helicopter",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "shirt",
+      "topic": "dictionary",
+      "english": "shirt",
+      "translation": "руба́шка, соро́чка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "руба́шка, соро́чка",
+          "definition": "(clothing) An article of clothing that is worn on the upper part of the body, often with sleeves that cover some or all of the arms.",
+          "example": "He went to the mall to find a decent shirt for his interview."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/shirt",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "hearing",
+      "topic": "dictionary",
+      "english": "hearing",
+      "translation": "слы́шащий",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "слы́шащий",
+          "definition": "Able to hear, as opposed to deaf.",
+          "example": "Deaf people often must deal with hearing people."
+        },
+        {
+          "pos": "существительное",
+          "translation": "слух",
+          "definition": "(uncountable) The sense used to perceive sound.",
+          "example": "My hearing isn't what it used to be, but I still heard that noise."
+        },
+        {
+          "pos": "существительное",
+          "translation": "слух",
+          "definition": "(countable) The act by which something is heard; the act of perceiving by sound or the auditory sense.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "слуша́ние, разбира́тельство",
+          "definition": "(uncountable) A proceeding at which discussions are heard.",
+          "example": "There will be a public hearing to discuss the new traffic light."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/hearing",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "legal",
+      "topic": "dictionary",
+      "english": "legal",
+      "translation": "юриди́ческий, правово́й",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "юриди́ческий, правово́й",
+          "definition": "Relating to the law or to lawyers.",
+          "example": "legal profession"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "правоме́рный, зако́нный",
+          "definition": "Having its basis in the law.",
+          "example": "legal precedent"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/legal",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "truth",
+      "topic": "dictionary",
+      "english": "truth",
+      "translation": "пра́вда, и́стина",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "пра́вда, и́стина",
+          "definition": "True facts, genuine depiction or statements of reality.",
+          "example": "The truth is that our leaders knew a lot more than they were letting on."
+        },
+        {
+          "pos": "существительное",
+          "translation": "пра́вда, и́стина",
+          "definition": "Conformity to fact or reality; correctness, accuracy.",
+          "example": "There was some truth in his statement that he had no other choice."
+        },
+        {
+          "pos": "существительное",
+          "translation": "ве́рность",
+          "definition": "The state or quality of being true to someone or something.",
+          "example": "Truth to one's own feelings is all-important in life."
+        },
+        {
+          "pos": "существительное",
+          "translation": "реа́льность, действи́тельность",
+          "definition": "That which is real, in a deeper sense; spiritual or ‘genuine’ reality.",
+          "example": "The truth is what is."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/truth",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "invite",
+      "topic": "dictionary",
+      "english": "invite",
+      "translation": "приглаша́ть, пригласи́ть, звать, позва́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "приглаша́ть, пригласи́ть, звать, позва́ть",
+          "definition": "(transitive) To ask for the presence or participation of someone or something.",
+          "example": "We invited our friends round for dinner."
+        },
+        {
+          "pos": "глагол",
+          "translation": "проси́ть, попроси́ть",
+          "definition": "(transitive) To request formally.",
+          "example": "I invite you all to be seated."
+        },
+        {
+          "pos": "существительное",
+          "translation": "приглаше́ние",
+          "definition": "(informal) An invitation.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/invite",
           "license": "CC BY-SA 4.0"
         },
         {
