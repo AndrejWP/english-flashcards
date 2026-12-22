@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "cards": [
     {
       "key": "10553437",
@@ -10277,6 +10277,500 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/invite",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "7384553",
+      "topic": "community",
+      "english": "She asked me to help her do that.",
+      "translation": "Она попросила меня помочь ей это сделать.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 7384553",
+          "url": "https://tatoeba.org/en/sentences/show/7384553",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7940460",
+          "url": "https://tatoeba.org/en/sentences/show/7940460",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3912083",
+      "topic": "community",
+      "english": "I met her on my way here.",
+      "translation": "Я встретил её по пути сюда.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3912083",
+          "url": "https://tatoeba.org/en/sentences/show/3912083",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6385186",
+          "url": "https://tatoeba.org/en/sentences/show/6385186",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9271587",
+      "topic": "community",
+      "english": "Tom didn't ask me to do that.",
+      "translation": "Том не просил меня об этом.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9271587",
+          "url": "https://tatoeba.org/en/sentences/show/9271587",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7215795",
+          "url": "https://tatoeba.org/en/sentences/show/7215795",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4011793",
+      "topic": "community",
+      "english": "I met Tom on my way home yesterday.",
+      "translation": "Я вчера по дороге домой встретил Тома.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4011793",
+          "url": "https://tatoeba.org/en/sentences/show/4011793",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7924627",
+          "url": "https://tatoeba.org/en/sentences/show/7924627",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1293083",
+      "topic": "community",
+      "english": "Take your time when you eat meals.",
+      "translation": "Ешь не спеша.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 1293083",
+          "url": "https://tatoeba.org/en/sentences/show/1293083",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 1832629",
+          "url": "https://tatoeba.org/en/sentences/show/1832629",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9838064",
+      "topic": "community",
+      "english": "Does anyone have a logical explanation for this?",
+      "translation": "У кого-нибудь есть этому логическое объяснение?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9838064",
+          "url": "https://tatoeba.org/en/sentences/show/9838064",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13759900",
+          "url": "https://tatoeba.org/en/sentences/show/13759900",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "20442",
+      "topic": "community",
+      "english": "I was caught in a shower on my way home.",
+      "translation": "Я попал под ливень по дороге домой.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 20442",
+          "url": "https://tatoeba.org/en/sentences/show/20442",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6366138",
+          "url": "https://tatoeba.org/en/sentences/show/6366138",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10176223",
+      "topic": "community",
+      "english": "Take your time. It's not urgent.",
+      "translation": "Можешь не торопиться, это не срочно.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 10176223",
+          "url": "https://tatoeba.org/en/sentences/show/10176223",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 10183117",
+          "url": "https://tatoeba.org/en/sentences/show/10183117",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "258785",
+      "topic": "community",
+      "english": "I want to buy a new camera.",
+      "translation": "Я хочу купить новый фотоаппарат.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 258785",
+          "url": "https://tatoeba.org/en/sentences/show/258785",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Olya · 2586823",
+          "url": "https://tatoeba.org/en/sentences/show/2586823",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3573749",
+      "topic": "community",
+      "english": "I'm on my way home from work.",
+      "translation": "Я еду с работы домой.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3573749",
+          "url": "https://tatoeba.org/en/sentences/show/3573749",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4429455",
+          "url": "https://tatoeba.org/en/sentences/show/4429455",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6221213",
+      "topic": "community",
+      "english": "Tom is living in Boston now.",
+      "translation": "Том сейчас живёт в Бостоне.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6221213",
+          "url": "https://tatoeba.org/en/sentences/show/6221213",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3542827",
+          "url": "https://tatoeba.org/en/sentences/show/3542827",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5445615",
+      "topic": "community",
+      "english": "I'm on my way to the station.",
+      "translation": "Я иду на станцию.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5445615",
+          "url": "https://tatoeba.org/en/sentences/show/5445615",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5369925",
+          "url": "https://tatoeba.org/en/sentences/show/5369925",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "stop",
+      "topic": "dictionary",
+      "english": "stop",
+      "translation": "остана́вливаться, останови́ться",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "остана́вливаться, останови́ться",
+          "definition": "(intransitive) To cease moving.",
+          "example": "I stopped at the traffic lights."
+        },
+        {
+          "pos": "глагол",
+          "translation": "остана́вливаться, останови́ться",
+          "definition": "(transitive) To cause (something) to cease moving or progressing.",
+          "example": "The sight of the armed men stopped him in his tracks."
+        },
+        {
+          "pos": "существительное",
+          "translation": "остано́вка",
+          "definition": "An action of stopping; interruption of travel.",
+          "example": "That stop was not planned."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/stop",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "logical",
+      "topic": "dictionary",
+      "english": "logical",
+      "translation": "логи́ческий",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "логи́ческий",
+          "definition": "(not comparable) In agreement with the principles of logic.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "логи́чный",
+          "definition": "Reasonable.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "логи́ческий",
+          "definition": "(not comparable) Of or pertaining to logic.",
+          "example": "It's not logical, it's God!"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/logical",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "urgent",
+      "topic": "dictionary",
+      "english": "urgent",
+      "translation": "сро́чный, э́кстренный, неотло́жный, спе́шный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "сро́чный, э́кстренный, неотло́жный, спе́шный",
+          "definition": "Requiring immediate attention.",
+          "example": "An urgent appeal was sent out for assistance."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/urgent",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "rush",
+      "topic": "dictionary",
+      "english": "rush",
+      "translation": "бросо́к",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "бросо́к",
+          "definition": "A sudden forward motion.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "спе́шка, го́нка, ажиота́ж",
+          "definition": "General haste.",
+          "example": "Many errors were made in the rush to finish."
+        },
+        {
+          "pos": "существительное",
+          "translation": "напо́р",
+          "definition": "A rapid, noisy flow.",
+          "example": "a rush of water; a rush of footsteps"
+        },
+        {
+          "pos": "глагол",
+          "translation": "спеши́ть, поспеши́ть, торопи́ться, поторопи́ться",
+          "definition": "(transitive or intransitive) To hurry; to perform a task with great haste, often not properly or without thinking carefully.",
+          "example": "rush one's dinner; rush off an email response"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/rush",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "topic": "dictionary",
+      "english": "answer",
+      "translation": "отве́т, о́тповедь",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "отве́т, о́тповедь",
+          "definition": "A response or reply; something said or done in reaction to a statement or question.",
+          "example": "Her answer to his proposal was a slap in the face."
+        },
+        {
+          "pos": "существительное",
+          "translation": "реше́ние, отве́т",
+          "definition": "A solution to a problem.",
+          "example": "There is no simple answer to corruption."
+        },
+        {
+          "pos": "существительное",
+          "translation": "отве́т, о́тповедь",
+          "definition": "(law) A document filed in response to a complaint, responding to each point raised in the complaint and raising counterpoints.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "отвеча́ть, отве́тить",
+          "definition": "(ambitransitive) To make a reply or response to.",
+          "example": "He answered the question."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/answer",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "marathon",
+      "topic": "dictionary",
+      "english": "marathon",
+      "translation": "марафо́н",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "марафо́н",
+          "definition": "A 42.195-kilometre (26-mile-385-yard) road race.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "марафо́н",
+          "definition": "(figuratively, by extension) Any extended or sustained activity.",
+          "example": "He had a cleaning marathon the night before his girlfriend came over."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/marathon",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "sprint",
+      "topic": "dictionary",
+      "english": "sprint",
+      "translation": "спринт",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "спринт",
+          "definition": "A short race at top speed.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/sprint",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "museum",
+      "topic": "dictionary",
+      "english": "museum",
+      "translation": "музе́й",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "музе́й",
+          "definition": "A building or institution dedicated to the acquisition, conservation, study, exhibition, and educational interpretation of objects having scientific, historical, cultural or artistic value.",
+          "example": "visit the history museum"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/museum",
           "license": "CC BY-SA 4.0"
         },
         {
