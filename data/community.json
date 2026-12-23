@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "cards": [
     {
       "key": "10553437",
@@ -10771,6 +10771,376 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/museum",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "2346812",
+      "topic": "community",
+      "english": "I will cook dinner tomorrow evening.",
+      "translation": "Завтра вечером я приготовлю ужин.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · pnnaeem · 2346812",
+          "url": "https://tatoeba.org/en/sentences/show/2346812",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8132306",
+          "url": "https://tatoeba.org/en/sentences/show/8132306",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5641701",
+      "topic": "community",
+      "english": "Tom is waiting at the airport.",
+      "translation": "Том ждёт в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5641701",
+          "url": "https://tatoeba.org/en/sentences/show/5641701",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5642265",
+          "url": "https://tatoeba.org/en/sentences/show/5642265",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3023207",
+      "topic": "community",
+      "english": "What do you think of Boston?",
+      "translation": "Что ты думаешь о Бостоне?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3023207",
+          "url": "https://tatoeba.org/en/sentences/show/3023207",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4682440",
+          "url": "https://tatoeba.org/en/sentences/show/4682440",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8514034",
+      "topic": "community",
+      "english": "He had to wait for her.",
+      "translation": "Ему пришлось её ждать.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 8514034",
+          "url": "https://tatoeba.org/en/sentences/show/8514034",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8930421",
+          "url": "https://tatoeba.org/en/sentences/show/8930421",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4400952",
+      "topic": "community",
+      "english": "Planes land at the airport.",
+      "translation": "Самолёты приземляются в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 4400952",
+          "url": "https://tatoeba.org/en/sentences/show/4400952",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Selena777 · 4401753",
+          "url": "https://tatoeba.org/en/sentences/show/4401753",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11249191",
+      "topic": "community",
+      "english": "What do you think of contemporary art?",
+      "translation": "Как ты относишься к современному искусству?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 11249191",
+          "url": "https://tatoeba.org/en/sentences/show/11249191",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8444898",
+          "url": "https://tatoeba.org/en/sentences/show/8444898",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8631052",
+      "topic": "community",
+      "english": "Do you think Tom knows already?",
+      "translation": "Как ты думаешь, Том уже знает?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Ooneykcall · 8631052",
+          "url": "https://tatoeba.org/en/sentences/show/8631052",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Ooneykcall · 8631053",
+          "url": "https://tatoeba.org/en/sentences/show/8631053",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13296910",
+      "topic": "community",
+      "english": "What do you think is going on by now?",
+      "translation": "Как вы думаете, что сейчас происходит?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · carlosalberto · 13296910",
+          "url": "https://tatoeba.org/en/sentences/show/13296910",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · carlosalberto · 13296930",
+          "url": "https://tatoeba.org/en/sentences/show/13296930",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8955328",
+      "topic": "community",
+      "english": "I'll call you on Sunday.",
+      "translation": "Я позвоню тебе в воскресенье.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Nylez · 8955328",
+          "url": "https://tatoeba.org/en/sentences/show/8955328",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · afyodor · 895514",
+          "url": "https://tatoeba.org/en/sentences/show/895514",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10034120",
+      "topic": "community",
+      "english": "We met each other at the airport.",
+      "translation": "Мы встретились в аэропорту.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ddnktr · 10034120",
+          "url": "https://tatoeba.org/en/sentences/show/10034120",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4535905",
+          "url": "https://tatoeba.org/en/sentences/show/4535905",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2892543",
+      "topic": "community",
+      "english": "What do you think happened?",
+      "translation": "Как ты думаешь, что случилось?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2892543",
+          "url": "https://tatoeba.org/en/sentences/show/2892543",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3015842",
+          "url": "https://tatoeba.org/en/sentences/show/3015842",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6132639",
+      "topic": "community",
+      "english": "Sami got in his van and left.",
+      "translation": "Сами сел в свой фургон и уехал.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · OsoHombre · 6132639",
+          "url": "https://tatoeba.org/en/sentences/show/6132639",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 6549403",
+          "url": "https://tatoeba.org/en/sentences/show/6549403",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "cook",
+      "topic": "dictionary",
+      "english": "cook",
+      "translation": "по́вар, повари́ха, кок, стряпу́ха, куха́рка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "по́вар, повари́ха, кок, стряпу́ха, куха́рка",
+          "definition": "(cooking) A person who prepares food.",
+          "example": "I'm a terrible cook, so I eat a lot of frozen dinners."
+        },
+        {
+          "pos": "глагол",
+          "translation": "гото́вить, пригото́вить, вари́ть, свари́ть, стря́пать",
+          "definition": "(ambitransitive, generally) To prepare food for eating, typically by heating it, combining it with other ingredients, seasoning it, preparing it for serving, etc.",
+          "example": "I'm cooking bangers and mash."
+        },
+        {
+          "pos": "глагол",
+          "translation": "гото́виться",
+          "definition": "(transitive, slang) To cause to be cooked, i.e. to put in a hopeless situation.",
+          "example": "This new labor law is really cooking working-class people."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/cook",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "contemporary",
+      "topic": "dictionary",
+      "english": "contemporary",
+      "translation": "совреме́нный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "совреме́нный",
+          "definition": "From the same time period, coexistent in time; contemporaneous.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "совреме́нный",
+          "definition": "Modern, of the present age (shorthand for ‘contemporary with the present’).",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/contemporary",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "future",
+      "topic": "dictionary",
+      "english": "future",
+      "translation": "бу́дущее, гряду́щее",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "бу́дущее, гряду́щее",
+          "definition": "The time ahead; those moments yet to be experienced.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "бу́дущее",
+          "definition": "Something that will happen in moments yet to come.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "бу́дущий, гряду́щий",
+          "definition": "Having to do with or occurring in the future.",
+          "example": "Future generations will either laugh or cry at our stupidity."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/future",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "collection",
+      "topic": "dictionary",
+      "english": "collection",
+      "translation": "колле́кция, собра́ние, сбо́рник",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "колле́кция, собра́ние, сбо́рник",
+          "definition": "A set of items or amount of material procured, gathered or presented together.",
+          "example": "The attic contains a remarkable collection of antiques, oddities, and random junk."
+        },
+        {
+          "pos": "существительное",
+          "translation": "коллекциони́рование, собира́ние",
+          "definition": "The activity of collecting.",
+          "example": "Collection of trash will occur every Thursday."
+        },
+        {
+          "pos": "существительное",
+          "translation": "сбор",
+          "definition": "A gathering of money for charitable or other purposes, as by passing a contribution box for donations.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/collection",
           "license": "CC BY-SA 4.0"
         },
         {
