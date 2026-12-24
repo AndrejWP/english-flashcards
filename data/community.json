@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "cards": [
     {
       "key": "10553437",
@@ -11141,6 +11141,500 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/collection",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "4663789",
+      "topic": "community",
+      "english": "Don't be so hard on Tom. He meant well.",
+      "translation": "Не будь с Томом так суров. Он хотел как лучше.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4663789",
+          "url": "https://tatoeba.org/en/sentences/show/4663789",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4697602",
+          "url": "https://tatoeba.org/en/sentences/show/4697602",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "735343",
+      "topic": "community",
+      "english": "Taro, are you able to help me?",
+      "translation": "Таро, ты можешь мне помочь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Ronaldonl · 735343",
+          "url": "https://tatoeba.org/en/sentences/show/735343",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · astru · 3555426",
+          "url": "https://tatoeba.org/en/sentences/show/3555426",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1570052",
+      "topic": "community",
+      "english": "I am planning to go to Europe next week.",
+      "translation": "Я планирую поехать в Европу на следующей неделе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 1570052",
+          "url": "https://tatoeba.org/en/sentences/show/1570052",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Avelesy · 1569931",
+          "url": "https://tatoeba.org/en/sentences/show/1569931",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13829399",
+      "topic": "community",
+      "english": "They're looking at their beautiful roses.",
+      "translation": "Они смотрят на свои прекрасные розы.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · tieguy · 13829399",
+          "url": "https://tatoeba.org/en/sentences/show/13829399",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 14124882",
+          "url": "https://tatoeba.org/en/sentences/show/14124882",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6356907",
+      "topic": "community",
+      "english": "Can you still help me?",
+      "translation": "Ты ещё можешь мне помочь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6356907",
+          "url": "https://tatoeba.org/en/sentences/show/6356907",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6443605",
+          "url": "https://tatoeba.org/en/sentences/show/6443605",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2540358",
+      "topic": "community",
+      "english": "Tom will be out of town next week.",
+      "translation": "Тома на следующей неделе не будет в городе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2540358",
+          "url": "https://tatoeba.org/en/sentences/show/2540358",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 5277627",
+          "url": "https://tatoeba.org/en/sentences/show/5277627",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8480529",
+      "topic": "community",
+      "english": "Who'll tell him?",
+      "translation": "Кто ему скажет?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 8480529",
+          "url": "https://tatoeba.org/en/sentences/show/8480529",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7254456",
+          "url": "https://tatoeba.org/en/sentences/show/7254456",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "262435",
+      "topic": "community",
+      "english": "I have no one to help me.",
+      "translation": "У меня нет никого, кто бы мне помог.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 262435",
+          "url": "https://tatoeba.org/en/sentences/show/262435",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wayawa · 1408396",
+          "url": "https://tatoeba.org/en/sentences/show/1408396",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6879234",
+      "topic": "community",
+      "english": "I'm ready for next week.",
+      "translation": "Я готов к следующей неделе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6879234",
+          "url": "https://tatoeba.org/en/sentences/show/6879234",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 9637447",
+          "url": "https://tatoeba.org/en/sentences/show/9637447",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8948871",
+      "topic": "community",
+      "english": "Tom won't ever forgive us.",
+      "translation": "Том никогда нас не простит.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8948871",
+          "url": "https://tatoeba.org/en/sentences/show/8948871",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7556061",
+          "url": "https://tatoeba.org/en/sentences/show/7556061",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3594668",
+      "topic": "community",
+      "english": "I want you to help me this afternoon.",
+      "translation": "Я хочу, чтобы ты помог мне сегодня после обеда.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3594668",
+          "url": "https://tatoeba.org/en/sentences/show/3594668",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12533448",
+          "url": "https://tatoeba.org/en/sentences/show/12533448",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10541720",
+      "topic": "community",
+      "english": "Tom is going to leave for Australia next week.",
+      "translation": "Том на следующей неделе уедет в Австралию.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 10541720",
+          "url": "https://tatoeba.org/en/sentences/show/10541720",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12257603",
+          "url": "https://tatoeba.org/en/sentences/show/12257603",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "trip",
+      "topic": "dictionary",
+      "english": "trip",
+      "translation": "пое́здка, путеше́ствие, экску́рсия",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "пое́здка, путеше́ствие, экску́рсия",
+          "definition": "A journey; an excursion or jaunt.",
+          "example": "beach trip, camping trip, fishing trip, school trip, shopping trip"
+        },
+        {
+          "pos": "существительное",
+          "translation": "кайф, балдёж, прихо́д",
+          "definition": "(colloquial) A period of time in which one experiences drug-induced reverie or hallucinations.",
+          "example": "He had a strange trip after taking LSD."
+        },
+        {
+          "pos": "существительное",
+          "translation": "спотыка́ние",
+          "definition": "A stumble or misstep.",
+          "example": "He was injured due to a trip down the stairs."
+        },
+        {
+          "pos": "глагол",
+          "translation": "спотыка́ться, споткну́ться, запина́ться, запну́ться",
+          "definition": "(intransitive) To fall over or stumble over an object as a result of striking it with one's foot",
+          "example": "Be careful not to trip on those tree roots. You tripped over the cat and fell downstairs just last week."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/trip",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "taro",
+      "topic": "dictionary",
+      "english": "taro",
+      "translation": "та́ро",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "та́ро",
+          "definition": "Colocasia esculenta, raised as a food primarily for its corm, which distantly resembles potato.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/taro",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "ready",
+      "topic": "dictionary",
+      "english": "ready",
+      "translation": "гото́вый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "гото́вый",
+          "definition": "Prepared for immediate action or use.",
+          "example": "I made ready to set out on my journey."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/ready",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "walk",
+      "topic": "dictionary",
+      "english": "walk",
+      "translation": "ходи́ть, идти́, шага́ть, идти́ пешко́м, гуля́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "ходи́ть, идти́, шага́ть, идти́ пешко́м, гуля́ть",
+          "definition": "(intransitive) To move on the feet by alternately setting each foot (or pair or group of feet: in the case of some non-human animals with four or more feet) forward, with at least one foot on the ground at all times. Compare run.",
+          "example": "To walk briskly for an hour every day is to keep fit."
+        },
+        {
+          "pos": "глагол",
+          "translation": "ходи́ть, идти́, пойти́, проходить, пройти",
+          "definition": "(transitive) To travel (a distance) by walking.",
+          "example": "I walk two miles to school every day."
+        },
+        {
+          "pos": "глагол",
+          "translation": "выгу́ливать, вы́гулять",
+          "definition": "(transitive) To take for a walk or accompany on a walk.",
+          "example": "I walk the dog every morning."
+        },
+        {
+          "pos": "глагол",
+          "translation": "ходить",
+          "definition": "(transitive) To traverse by walking (or analogous gradual movement).",
+          "example": "I walked the streets aimlessly."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/walk",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "wrong",
+      "topic": "dictionary",
+      "english": "wrong",
+      "translation": "непра́вильный, неве́рный, оши́бочный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "непра́вильный, неве́рный, оши́бочный",
+          "definition": "Incorrect or untrue.",
+          "example": "Some of your answers were correct, and some were wrong."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "непра́вильный, неве́рный, оши́бочный",
+          "definition": "Asserting something incorrect or untrue.",
+          "example": "You're wrong: he's not Superman at all."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "плохо́й, нехоро́ший, безнравственный, аморальный",
+          "definition": "Immoral, not good, bad.",
+          "example": "It is wrong to lie."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "несоотве́тствующий, непра́вильный",
+          "definition": "Improper; unfit; unsuitable.",
+          "example": "A bikini is the wrong thing to wear on a cold day."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/wrong",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "naked",
+      "topic": "dictionary",
+      "english": "naked",
+      "translation": "го́лый, наго́й, обнажённый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "го́лый, наго́й, обнажённый",
+          "definition": "Bare, not covered by clothing.",
+          "example": "He was as naked as the day he was born."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/naked",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "license",
+      "topic": "dictionary",
+      "english": "license",
+      "translation": "лице́нзия, удостовере́ние, разреше́ние",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "лице́нзия, удостовере́ние, разреше́ние",
+          "definition": "A legal document giving official permission to do something; a permit.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "своево́лие",
+          "definition": "Excessive freedom; lack of due restraint.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/license",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "birthday",
+      "topic": "dictionary",
+      "english": "birthday",
+      "translation": "день рожде́ния, дню́ха, имени́ны",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "день рожде́ния, дню́ха, имени́ны",
+          "definition": "The anniversary of the day on which someone is born.",
+          "example": "When's your birthday? Mine's on April 1."
+        },
+        {
+          "pos": "существительное",
+          "translation": "день рожде́ния, дню́ха, имени́ны",
+          "definition": "The anniversary of the day on which something is created.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/birthday",
           "license": "CC BY-SA 4.0"
         },
         {
