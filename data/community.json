@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "cards": [
     {
       "key": "10553437",
@@ -11635,6 +11635,500 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/birthday",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "12356233",
+      "topic": "community",
+      "english": "Where did you buy the coffee?",
+      "translation": "Где ты купил кофе?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 12356233",
+          "url": "https://tatoeba.org/en/sentences/show/12356233",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · nina99nv · 6937343",
+          "url": "https://tatoeba.org/en/sentences/show/6937343",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "34095",
+      "topic": "community",
+      "english": "Could you gift wrap it?",
+      "translation": "Вы можете завернуть подарок?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 34095",
+          "url": "https://tatoeba.org/en/sentences/show/34095",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 446627",
+          "url": "https://tatoeba.org/en/sentences/show/446627",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "251092",
+      "topic": "community",
+      "english": "My car broke down on the way.",
+      "translation": "Моя машина сломалась по дороге.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 251092",
+          "url": "https://tatoeba.org/en/sentences/show/251092",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 408707",
+          "url": "https://tatoeba.org/en/sentences/show/408707",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8827307",
+      "topic": "community",
+      "english": "I gave Tom a piece of paper and a pencil.",
+      "translation": "Я дал Тому бумагу и карандаш.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8827307",
+          "url": "https://tatoeba.org/en/sentences/show/8827307",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8827471",
+          "url": "https://tatoeba.org/en/sentences/show/8827471",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9308707",
+      "topic": "community",
+      "english": "Could you show me how to use this?",
+      "translation": "Ты не мог бы показать мне, как этим пользоваться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9308707",
+          "url": "https://tatoeba.org/en/sentences/show/9308707",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9314347",
+          "url": "https://tatoeba.org/en/sentences/show/9314347",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11922362",
+      "topic": "community",
+      "english": "My cold is on the way out.",
+      "translation": "Моя простуда проходит.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 11922362",
+          "url": "https://tatoeba.org/en/sentences/show/11922362",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 13669658",
+          "url": "https://tatoeba.org/en/sentences/show/13669658",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9013891",
+      "topic": "community",
+      "english": "A lot of fish died.",
+      "translation": "Много рыбы погибло.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9013891",
+          "url": "https://tatoeba.org/en/sentences/show/9013891",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Biga · 1395704",
+          "url": "https://tatoeba.org/en/sentences/show/1395704",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4600604",
+      "topic": "community",
+      "english": "Could you dust the table?",
+      "translation": "Ты не мог бы вытереть пыль со стола?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 4600604",
+          "url": "https://tatoeba.org/en/sentences/show/4600604",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12432852",
+          "url": "https://tatoeba.org/en/sentences/show/12432852",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4663497",
+      "topic": "community",
+      "english": "Yesterday I met Tom on the way to school.",
+      "translation": "Вчера по дороге в школу я встретил Тома.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4663497",
+          "url": "https://tatoeba.org/en/sentences/show/4663497",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4707122",
+          "url": "https://tatoeba.org/en/sentences/show/4707122",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3183342",
+      "topic": "community",
+      "english": "Tom speaks with a lisp.",
+      "translation": "Том шепелявит.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3183342",
+          "url": "https://tatoeba.org/en/sentences/show/3183342",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 4090381",
+          "url": "https://tatoeba.org/en/sentences/show/4090381",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3133560",
+      "topic": "community",
+      "english": "How could you let something like that happen?",
+      "translation": "Как ты мог такое допустить?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3133560",
+          "url": "https://tatoeba.org/en/sentences/show/3133560",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 11327117",
+          "url": "https://tatoeba.org/en/sentences/show/11327117",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "278896",
+      "topic": "community",
+      "english": "The weatherman says there is a storm on the way.",
+      "translation": "Метеоролог говорит, что надвигается шторм.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 278896",
+          "url": "https://tatoeba.org/en/sentences/show/278896",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4086661",
+          "url": "https://tatoeba.org/en/sentences/show/4086661",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "coffee",
+      "topic": "dictionary",
+      "english": "coffee",
+      "translation": "ко́фе, кофе́йное зерно́, кофе́йное де́рево",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "ко́фе, кофе́йное зерно́, кофе́йное де́рево",
+          "definition": "(uncountable) A beverage made by infusing the beans of the coffee plant in hot water.",
+          "example": "He and his friends used to order coffee whenever they went out."
+        },
+        {
+          "pos": "существительное",
+          "translation": "ко́фе",
+          "definition": "(countable) A serving of this beverage.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "кофе́йное зерно́, кофе́йное де́рево, ко́фе",
+          "definition": "The seeds of the plant used to make coffee, called ‘beans’ due to their shape.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "кофе́йное де́рево, ко́фе",
+          "definition": "A tropical plant of the genus Coffea.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/coffee",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "gift",
+      "topic": "dictionary",
+      "english": "gift",
+      "translation": "пода́рок, дар, презе́нт, гости́нец",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "пода́рок, дар, презе́нт, гости́нец",
+          "definition": "Something given to another voluntarily, without charge.",
+          "example": "She gave him a cell phone as a birthday gift."
+        },
+        {
+          "pos": "существительное",
+          "translation": "дар, тала́нт, одарённость",
+          "definition": "A talent or natural ability.",
+          "example": "She had a gift for playing the flute."
+        },
+        {
+          "pos": "глагол",
+          "translation": "дари́ть, подари́ть",
+          "definition": "(transitive) To give as a gift or donation.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/gift",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "piece",
+      "topic": "dictionary",
+      "english": "piece",
+      "translation": "кусо́к, часть",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "кусо́к, часть",
+          "definition": "A part of a larger whole, usually in such a form that it is able to be separated from other parts.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "шту́ка",
+          "definition": "A single item belonging to a class of similar items.",
+          "example": "a piece of machinery"
+        },
+        {
+          "pos": "существительное",
+          "translation": "произведе́ние, пье́са",
+          "definition": "An artistic creation, such as a painting, sculpture, musical composition, literary work, etc.",
+          "example": "period piece"
+        },
+        {
+          "pos": "существительное",
+          "translation": "статья́",
+          "definition": "An article published in the press.",
+          "example": "Today's paper has an interesting piece on medical research."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/piece",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "paper",
+      "topic": "dictionary",
+      "english": "paper",
+      "translation": "бума́га",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "бума́га",
+          "definition": "A sheet material typically used for writing on or printing on (or as a non-waterproof container), usually made by draining cellulose fibres from a suspension in water.",
+          "example": "Draw on the paper! Not on the walls!"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "бума́жный",
+          "definition": "Made of paper.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/paper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "fish",
+      "topic": "dictionary",
+      "english": "fish",
+      "translation": "ры́ба",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "ры́ба",
+          "definition": "(countable) A typically cold-blooded vertebrate animal that lives in water, moving with the help of fins and breathing with gills; any vertebrate that is not a tetrapod.",
+          "example": "Salmon is a fish."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/fish",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "lisp",
+      "topic": "dictionary",
+      "english": "lisp",
+      "translation": "шепеля́вость, шепеля́вение",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "шепеля́вость, шепеля́вение",
+          "definition": "The act or a habit of lisping.",
+          "example": "He used to have a terrible lisp before going to a speech therapist."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/lisp",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "storm",
+      "topic": "dictionary",
+      "english": "storm",
+      "translation": "бу́ря, гроза́, шторм, бура́н",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "бу́ря, гроза́, шторм, бура́н",
+          "definition": "Any disturbed state of the atmosphere causing destructive or unpleasant weather, especially one affecting the earth's surface involving strong winds (leading to high waves at sea) and usually lightning, thunder, and precipitation.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "штурмова́ть",
+          "definition": "To violently assault (a fortified position or stronghold, a building, etc.) with the aim of gaining control of it.",
+          "example": "the storming of the Bastille"
+        },
+        {
+          "pos": "существительное",
+          "translation": "штурм, при́ступ",
+          "definition": "(military) A violent assault on a fortified position or stronghold.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/storm",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "beard",
+      "topic": "dictionary",
+      "english": "beard",
+      "translation": "борода́, брада́",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "борода́, брада́",
+          "definition": "Facial hair on the chin, cheeks, jaw and neck.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/beard",
           "license": "CC BY-SA 4.0"
         },
         {
