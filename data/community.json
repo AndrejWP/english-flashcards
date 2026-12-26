@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "cards": [
     {
       "key": "10553437",
@@ -12129,6 +12129,470 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/beard",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "4398490",
+      "topic": "community",
+      "english": "We apologize for the error.",
+      "translation": "Мы приносим свои извинения за ошибку.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4398490",
+          "url": "https://tatoeba.org/en/sentences/show/4398490",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 6010563",
+          "url": "https://tatoeba.org/en/sentences/show/6010563",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "555167",
+      "topic": "community",
+      "english": "I parted with my friend at the train station.",
+      "translation": "Я попрощался с другом на вокзале.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · FeuDRenais2 · 555167",
+          "url": "https://tatoeba.org/en/sentences/show/555167",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · ae5s · 551346",
+          "url": "https://tatoeba.org/en/sentences/show/551346",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1717958",
+      "topic": "community",
+      "english": "Have you ever hung up washing?",
+      "translation": "Ты когда-нибудь вешал бельё?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Amastan · 1717958",
+          "url": "https://tatoeba.org/en/sentences/show/1717958",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8772187",
+          "url": "https://tatoeba.org/en/sentences/show/8772187",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "286145",
+      "topic": "community",
+      "english": "His words surprised me.",
+      "translation": "Его слова удивили меня.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 286145",
+          "url": "https://tatoeba.org/en/sentences/show/286145",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 2874058",
+          "url": "https://tatoeba.org/en/sentences/show/2874058",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "60703",
+      "topic": "community",
+      "english": "Does this bus go to the train station?",
+      "translation": "Этот автобус доедет до вокзала?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 60703",
+          "url": "https://tatoeba.org/en/sentences/show/60703",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 11656580",
+          "url": "https://tatoeba.org/en/sentences/show/11656580",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "12197928",
+      "topic": "community",
+      "english": "Have you ever actually loved anybody?",
+      "translation": "Ты вообще кого-нибудь когда-нибудь любил?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 12197928",
+          "url": "https://tatoeba.org/en/sentences/show/12197928",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12197935",
+          "url": "https://tatoeba.org/en/sentences/show/12197935",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "14050698",
+      "topic": "community",
+      "english": "The school is in the city.",
+      "translation": "Школа в городе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · rul · 14050698",
+          "url": "https://tatoeba.org/en/sentences/show/14050698",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 14053912",
+          "url": "https://tatoeba.org/en/sentences/show/14053912",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11612706",
+      "topic": "community",
+      "english": "My house is pretty far from the train station.",
+      "translation": "Мой дом довольно далеко от станции.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · tieguy · 11612706",
+          "url": "https://tatoeba.org/en/sentences/show/11612706",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 11612713",
+          "url": "https://tatoeba.org/en/sentences/show/11612713",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13149087",
+      "topic": "community",
+      "english": "Have you ever shot a crossbow?",
+      "translation": "Ты когда-нибудь стрелял из арбалета?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ddnktr · 13149087",
+          "url": "https://tatoeba.org/en/sentences/show/13149087",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 12915878",
+          "url": "https://tatoeba.org/en/sentences/show/12915878",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1588648",
+      "topic": "community",
+      "english": "He never breaks promises.",
+      "translation": "Он никогда не нарушает данных обещаний.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 1588648",
+          "url": "https://tatoeba.org/en/sentences/show/1588648",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · ABChessel · 1586006",
+          "url": "https://tatoeba.org/en/sentences/show/1586006",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2307541",
+      "topic": "community",
+      "english": "Let me off at the train station, please.",
+      "translation": "Высадите меня у вокзала, пожалуйста.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · erikspen · 2307541",
+          "url": "https://tatoeba.org/en/sentences/show/2307541",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · corvard · 2236066",
+          "url": "https://tatoeba.org/en/sentences/show/2236066",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3094848",
+      "topic": "community",
+      "english": "Have you ever made a pie before?",
+      "translation": "Ты когда-нибудь пёк пирог?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3094848",
+          "url": "https://tatoeba.org/en/sentences/show/3094848",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7094646",
+          "url": "https://tatoeba.org/en/sentences/show/7094646",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "apologize",
+      "topic": "dictionary",
+      "english": "apologize",
+      "translation": "извиня́ться, извини́ться",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "извиня́ться, извини́ться",
+          "definition": "(intransitive, often followed by “for”) To make an apology or excuse; to acknowledge some fault or offense, with expression of regret for it, by way of amends",
+          "example": "My correspondent apologized for not answering my letter."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/apologize",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "washing",
+      "topic": "dictionary",
+      "english": "washing",
+      "translation": "мытьё, сти́рка, мо́йка, промыва́ние, промы́вка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "мытьё, сти́рка, мо́йка, промыва́ние, промы́вка",
+          "definition": "(countable) The action of the verb to wash.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/washing",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "surprised",
+      "topic": "dictionary",
+      "english": "surprised",
+      "translation": "удивлённый, изумлённый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "удивлённый, изумлённый",
+          "definition": "Caused to feel surprise, amazement or wonder, or showing an emotion due to an unexpected event.",
+          "example": "genuinely surprised"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/surprised",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "actually",
+      "topic": "dictionary",
+      "english": "actually",
+      "translation": "действи́тельно, вообще́-то, на са́мом де́ле, факти́чески",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "действи́тельно, вообще́-то, на са́мом де́ле, факти́чески",
+          "definition": "(modal) In act or in fact; really; in truth; positively.",
+          "example": "His promises did not correspond with what he actually did."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/actually",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "city",
+      "topic": "dictionary",
+      "english": "city",
+      "translation": "го́род, град",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "го́род, град",
+          "definition": "A large settlement, bigger than a town; sometimes with a specific legal definition, depending on the place.",
+          "example": "São Paulo is the largest city in South America."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/city",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "shot",
+      "topic": "dictionary",
+      "english": "shot",
+      "translation": "измотанный, усталый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "измотанный, усталый",
+          "definition": "Tired, weary.",
+          "example": "I have to go to bed now; I’m shot."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "изношенный, обветшалый, потрепанный, убитый",
+          "definition": "(colloquial) Worn out or broken.",
+          "example": "The rear axle will have to be replaced. It’s shot."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "переливчатый, меняющий оттенок",
+          "definition": "(of material, especially silk) Woven from warp and weft strands of different colours, resulting in an iridescent appearance.",
+          "example": "The cloak was shot through with silver threads."
+        },
+        {
+          "pos": "существительное",
+          "translation": "вы́стрел",
+          "definition": "The result of launching a projectile or bullet.",
+          "example": "The shot was wide of the mark."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/shot",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "crossbow",
+      "topic": "dictionary",
+      "english": "crossbow",
+      "translation": "арбале́т, самостре́л",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "арбале́т, самостре́л",
+          "definition": "A mechanised weapon, based on the bow and arrow, that shoots bolts.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/crossbow",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "nose",
+      "topic": "dictionary",
+      "english": "nose",
+      "translation": "нос",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "нос",
+          "definition": "A protuberance on the face housing the nostrils, which are used to breathe or smell.",
+          "example": "She had a small nose between two sparkling blue eyes."
+        },
+        {
+          "pos": "существительное",
+          "translation": "нос, но́сик, носова́я часть",
+          "definition": "The tip of an object.",
+          "example": "the nose of a tea-kettle, a bellows, or a fighter plane"
+        },
+        {
+          "pos": "существительное",
+          "translation": "нюх, чутьё",
+          "definition": "The skill in recognising bouquet.",
+          "example": "It is essential that a winetaster develops a good nose."
+        },
+        {
+          "pos": "существительное",
+          "translation": "нюх, чутьё",
+          "definition": "(by extension) Skill at finding information.",
+          "example": "A successful tabloid reporter has a nose for gossip."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/nose",
           "license": "CC BY-SA 4.0"
         },
         {
