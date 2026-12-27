@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "cards": [
     {
       "key": "10553437",
@@ -12593,6 +12593,383 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/nose",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "3113708",
+      "topic": "community",
+      "english": "I didn't realize you were already here.",
+      "translation": "Я не понял, что вы уже здесь.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3113708",
+          "url": "https://tatoeba.org/en/sentences/show/3113708",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6382608",
+          "url": "https://tatoeba.org/en/sentences/show/6382608",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "249621",
+      "topic": "community",
+      "english": "Would you mind coming with me?",
+      "translation": "Ты не против пойти со мной?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 249621",
+          "url": "https://tatoeba.org/en/sentences/show/249621",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 1603119",
+          "url": "https://tatoeba.org/en/sentences/show/1603119",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5374944",
+      "topic": "community",
+      "english": "Tom is the guy Mary is dating.",
+      "translation": "Том - парень, с которым встречается Мэри.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5374944",
+          "url": "https://tatoeba.org/en/sentences/show/5374944",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5380851",
+          "url": "https://tatoeba.org/en/sentences/show/5380851",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6383297",
+      "topic": "community",
+      "english": "Would you mind closing the door behind you?",
+      "translation": "Ты не мог бы закрыть за собой дверь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 6383297",
+          "url": "https://tatoeba.org/en/sentences/show/6383297",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6383764",
+          "url": "https://tatoeba.org/en/sentences/show/6383764",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2643849",
+      "topic": "community",
+      "english": "We'll be there soon enough.",
+      "translation": "Мы будем там довольно скоро.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2643849",
+          "url": "https://tatoeba.org/en/sentences/show/2643849",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 4432951",
+          "url": "https://tatoeba.org/en/sentences/show/4432951",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1499389",
+      "topic": "community",
+      "english": "I said it in jest.",
+      "translation": "Я сказал это в шутку.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 1499389",
+          "url": "https://tatoeba.org/en/sentences/show/1499389",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · heccele · 1489694",
+          "url": "https://tatoeba.org/en/sentences/show/1489694",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "70589",
+      "topic": "community",
+      "english": "Would you mind if I used your car?",
+      "translation": "Не возражаешь, если я воспользуюсь твоей машиной?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 70589",
+          "url": "https://tatoeba.org/en/sentences/show/70589",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Lenin_1917 · 2210248",
+          "url": "https://tatoeba.org/en/sentences/show/2210248",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2046723",
+      "topic": "community",
+      "english": "Tom is busy right now.",
+      "translation": "Том сейчас занят.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2046723",
+          "url": "https://tatoeba.org/en/sentences/show/2046723",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4106486",
+          "url": "https://tatoeba.org/en/sentences/show/4106486",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6597979",
+      "topic": "community",
+      "english": "Would you mind walking the dog?",
+      "translation": "Ты собаку не выведешь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6597979",
+          "url": "https://tatoeba.org/en/sentences/show/6597979",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13014586",
+          "url": "https://tatoeba.org/en/sentences/show/13014586",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3402394",
+      "topic": "community",
+      "english": "Where can we meet you?",
+      "translation": "Где мы можем с тобой встретиться?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3402394",
+          "url": "https://tatoeba.org/en/sentences/show/3402394",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6333978",
+          "url": "https://tatoeba.org/en/sentences/show/6333978",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3170417",
+      "topic": "community",
+      "english": "I have never had any problems.",
+      "translation": "У меня никогда не было никаких проблем.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 3170417",
+          "url": "https://tatoeba.org/en/sentences/show/3170417",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 3232821",
+          "url": "https://tatoeba.org/en/sentences/show/3232821",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "38988",
+      "topic": "community",
+      "english": "Would you mind shutting the door?",
+      "translation": "Ты не мог бы закрыть дверь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 38988",
+          "url": "https://tatoeba.org/en/sentences/show/38988",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 5783301",
+          "url": "https://tatoeba.org/en/sentences/show/5783301",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "dating",
+      "topic": "dictionary",
+      "english": "dating",
+      "translation": "уха́живание, свида́ния",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "уха́живание, свида́ния",
+          "definition": "A form of romantic courtship typically between two individuals with the aim of assessing the other's suitability as a partner in an intimate relationship or as a spouse.",
+          "example": "Janet was surprised at how much casual dating had changed since she was last single."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/dating",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "jest",
+      "topic": "dictionary",
+      "english": "jest",
+      "translation": "шути́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "шути́ть",
+          "definition": "To tell a joke; to talk in a playful manner; to make fun of something or someone.",
+          "example": "Surely you jest!"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/jest",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "full",
+      "topic": "dictionary",
+      "english": "full",
+      "translation": "по́лный, напо́лненный, запо́лненный, перепо́лненный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "по́лный, напо́лненный, запо́лненный, перепо́лненный",
+          "definition": "Containing the maximum possible amount that can fit in the space available.",
+          "example": "The jugs were full to the point of overflowing."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "по́лный",
+          "definition": "Complete; with nothing omitted.",
+          "example": "Our book gives full treatment to the subject of angling."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "по́лный, це́лый",
+          "definition": "Total, entire.",
+          "example": "She had tattoos the full length of her arms. He was prosecuted to the full extent of the law."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "по́лный",
+          "definition": "Completely empowered, authorized or qualified (in some role); not limited.",
+          "example": "full member"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/full",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "potential",
+      "topic": "dictionary",
+      "english": "potential",
+      "translation": "потенциа́л, зада́тки",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "потенциа́л, зада́тки",
+          "definition": "A currently unrealized ability (with the most common adposition being to).",
+          "example": "Even from a young age it was clear that she had the potential to become a great musician."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "потенциа́льный, возмо́жный",
+          "definition": "Existing in possibility, not in actuality.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/potential",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "progress",
+      "topic": "dictionary",
+      "english": "progress",
+      "translation": "продвиже́ние",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "продвиже́ние",
+          "definition": "Movement or advancement through a series of events, or points in time; development through time.",
+          "example": "Testing for the new antidote is currently in progress."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/progress",
           "license": "CC BY-SA 4.0"
         },
         {
