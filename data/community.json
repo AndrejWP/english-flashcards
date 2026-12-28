@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "cards": [
     {
       "key": "10553437",
@@ -12970,6 +12970,518 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/progress",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "8947039",
+      "topic": "community",
+      "english": "We aren't planning to do that anymore.",
+      "translation": "Мы не планируем больше этим заниматься.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8947039",
+          "url": "https://tatoeba.org/en/sentences/show/8947039",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8953427",
+          "url": "https://tatoeba.org/en/sentences/show/8953427",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "276740",
+      "topic": "community",
+      "english": "I look forward to my birthday.",
+      "translation": "Жду не дождусь своего дня рождения.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 276740",
+          "url": "https://tatoeba.org/en/sentences/show/276740",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3675594",
+          "url": "https://tatoeba.org/en/sentences/show/3675594",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "33760",
+      "topic": "community",
+      "english": "Waiter, please give me a cup of tea.",
+      "translation": "Официант, принесите мне, пожалуйста, чашечку чая.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 33760",
+          "url": "https://tatoeba.org/en/sentences/show/33760",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · urusu_tom · 2368456",
+          "url": "https://tatoeba.org/en/sentences/show/2368456",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2494125",
+      "topic": "community",
+      "english": "It is an honor for us.",
+      "translation": "Это честь для нас.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Opiejay888 · 2494125",
+          "url": "https://tatoeba.org/en/sentences/show/2494125",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4957224",
+          "url": "https://tatoeba.org/en/sentences/show/4957224",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "12208001",
+      "topic": "community",
+      "english": "I drank a cup of tea with honey.",
+      "translation": "Я выпил чашку чая с мёдом.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 12208001",
+          "url": "https://tatoeba.org/en/sentences/show/12208001",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · al42and · 12211540",
+          "url": "https://tatoeba.org/en/sentences/show/12211540",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "513055",
+      "topic": "community",
+      "english": "I would like to ask two questions.",
+      "translation": "Я хотел бы задать два вопроса.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · darinmex · 513055",
+          "url": "https://tatoeba.org/en/sentences/show/513055",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Balamax · 1784145",
+          "url": "https://tatoeba.org/en/sentences/show/1784145",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "701826",
+      "topic": "community",
+      "english": "I look forward to meeting you.",
+      "translation": "Жду не дождусь встречи с вами.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Swift · 701826",
+          "url": "https://tatoeba.org/en/sentences/show/701826",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · urusu_tom · 2367039",
+          "url": "https://tatoeba.org/en/sentences/show/2367039",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10764132",
+      "topic": "community",
+      "english": "Bring me a cup of tea, please.",
+      "translation": "Принесите, пожалуйста, чашку чая.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · sundown · 10764132",
+          "url": "https://tatoeba.org/en/sentences/show/10764132",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Arkadeko · 837464",
+          "url": "https://tatoeba.org/en/sentences/show/837464",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6661882",
+      "topic": "community",
+      "english": "You're not yet old enough to drink.",
+      "translation": "Тебе ещё рано пить.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6661882",
+          "url": "https://tatoeba.org/en/sentences/show/6661882",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 9465675",
+          "url": "https://tatoeba.org/en/sentences/show/9465675",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "693738",
+      "topic": "community",
+      "english": "Can I have a cup of tea?",
+      "translation": "Можно мне чашечку чая?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ver · 693738",
+          "url": "https://tatoeba.org/en/sentences/show/693738",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Biga · 1607566",
+          "url": "https://tatoeba.org/en/sentences/show/1607566",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2023568",
+      "topic": "community",
+      "english": "I lived in the US from 2008 till 2011.",
+      "translation": "Я жил в США с 2008 по 2011 год.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · gleki · 2023568",
+          "url": "https://tatoeba.org/en/sentences/show/2023568",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 5223657",
+          "url": "https://tatoeba.org/en/sentences/show/5223657",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "1565471",
+      "topic": "community",
+      "english": "I look forward to it.",
+      "translation": "Жду с нетерпением.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 1565471",
+          "url": "https://tatoeba.org/en/sentences/show/1565471",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 2041203",
+          "url": "https://tatoeba.org/en/sentences/show/2041203",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "honey",
+      "topic": "dictionary",
+      "english": "honey",
+      "translation": "медо́вый",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "медо́вый",
+          "definition": "(uncountable) A sweet, viscous, gold-colored fluid produced from plant nectar by bees, and often consumed by humans.",
+          "example": "The honey in the pot should last for years."
+        },
+        {
+          "pos": "существительное",
+          "translation": "медо́вый",
+          "definition": "A spectrum of pale yellow to brownish-yellow color, like that of most types of (the sweet substance) honey.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "медо́вый",
+          "definition": "Involving or resembling honey.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/honey",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "till",
+      "topic": "dictionary",
+      "english": "till",
+      "translation": "ка́сса",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "ка́сса",
+          "definition": "(chiefly UK) A cash register.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "ка́сса, де́нежный m я́щик",
+          "definition": "A removable box within a cash register containing the money.",
+          "example": "Pull all the tills and lock them in the safe."
+        },
+        {
+          "pos": "существительное",
+          "translation": "ка́сса",
+          "definition": "The contents of a cash register, for example at the beginning or end of the day or of a cashier's shift.",
+          "example": "My count of my till was 30 dollars short."
+        },
+        {
+          "pos": "глагол",
+          "translation": "паха́ть",
+          "definition": "(transitive) To work or cultivate or plough (soil); to prepare for growing vegetation and crops.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/till",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "bass",
+      "topic": "dictionary",
+      "english": "bass",
+      "translation": "ба́совый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "ба́совый",
+          "definition": "Of sound, a voice or an instrument, low in pitch or frequency.",
+          "example": "The giant spoke in a deep, bass, rumbling voice that shook me to my boots."
+        },
+        {
+          "pos": "существительное",
+          "translation": "бас",
+          "definition": "A low spectrum of sound tones.",
+          "example": "Peter adjusted the equalizer on his audio equipment to emphasize the bass."
+        },
+        {
+          "pos": "существительное",
+          "translation": "ба́совый ключ",
+          "definition": "(music notation) The clef sign that indicates that the pitch of the notes is below middle C.",
+          "example": "The score had been written without the treble and bass, but it was easy to pick out which was which based on the location of the notes on the staff."
+        },
+        {
+          "pos": "существительное",
+          "translation": "о́кунь",
+          "definition": "The perch; any of various marine and freshwater fish resembling the perch, all within the order of Perciformes.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/bass",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "guitar",
+      "topic": "dictionary",
+      "english": "guitar",
+      "translation": "гита́ра",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "гита́ра",
+          "definition": "(music) A stringed musical instrument, of European origin, usually with a fretted fingerboard and six strings, played with the fingers or a plectrum (guitar pick).",
+          "example": "Learning to strum the guitar rhythmically is essential."
+        },
+        {
+          "pos": "существительное",
+          "translation": "гита́ра",
+          "definition": "(music) Any type of musical instrument of the lute family, characterized by a flat back, along with a neck whose upper surface is in the same plane as the soundboard, with strings along the neck and parallel to the soundboard.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/guitar",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "sweat",
+      "topic": "dictionary",
+      "english": "sweat",
+      "translation": "пот, испа́рина",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "пот, испа́рина",
+          "definition": "Fluid that exits the body through pores in the skin usually due to physical stress and/or high temperature for the purpose of regulating body temperature and removing certain compounds from the circulation.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "поте́ть, вспоте́ть, покрыва́ться испа́риной, па́риться",
+          "definition": "(intransitive) To emit sweat.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "вка́лывать, горба́титься, иша́чить, паха́ть, манту́лить",
+          "definition": "(intransitive, informal) To work hard.",
+          "example": "I've been sweating over my essay all day."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/sweat",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "crying",
+      "topic": "dictionary",
+      "english": "crying",
+      "translation": "пла́чущий",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "пла́чущий",
+          "definition": "That cries.",
+          "example": "The crying child on the street was evidently lost."
+        },
+        {
+          "pos": "существительное",
+          "translation": "плач",
+          "definition": "The act of one who cries; a weeping or shouting.",
+          "example": "Their constant cryings kept us awake!"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/crying",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "hardly",
+      "topic": "dictionary",
+      "english": "hardly",
+      "translation": "едва́, е́ле",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "едва́, е́ле",
+          "definition": "(degree) Barely, only just, almost not.",
+          "example": "They hardly ever watch television."
+        },
+        {
+          "pos": "наречие",
+          "translation": "ре́зко, жёстко, суро́во",
+          "definition": "(manner, dated) Harshly, severely; in a hard manner.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/hardly",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "fashion",
+      "topic": "dictionary",
+      "english": "fashion",
+      "translation": "мо́да",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "мо́да",
+          "definition": "(countable) A current (constantly changing) trend, favored for frivolous rather than practical, logical, or intellectual reasons.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "мо́да",
+          "definition": "(uncountable) Popular trends, especially in clothing; the industry that designs clothing and sometimes other related items.",
+          "example": "Check out the latest in fashion."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/fashion",
           "license": "CC BY-SA 4.0"
         },
         {
