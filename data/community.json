@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "cards": [
     {
       "key": "10553437",
@@ -13482,6 +13482,259 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/fashion",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "3907102",
+      "topic": "community",
+      "english": "You have to listen to him.",
+      "translation": "Ты должен его слушать.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3907102",
+          "url": "https://tatoeba.org/en/sentences/show/3907102",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6571070",
+          "url": "https://tatoeba.org/en/sentences/show/6571070",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2891878",
+      "topic": "community",
+      "english": "Take your time with it.",
+      "translation": "Не торопись с этим.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2891878",
+          "url": "https://tatoeba.org/en/sentences/show/2891878",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3142297",
+          "url": "https://tatoeba.org/en/sentences/show/3142297",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2197735",
+      "topic": "community",
+      "english": "Does anyone know what time it is?",
+      "translation": "Кто-нибудь знает, сколько времени?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · jdmcowan · 2197735",
+          "url": "https://tatoeba.org/en/sentences/show/2197735",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5232811",
+          "url": "https://tatoeba.org/en/sentences/show/5232811",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "60601",
+      "topic": "community",
+      "english": "How many floors does this building have?",
+      "translation": "Сколько этажей в этом здании?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 60601",
+          "url": "https://tatoeba.org/en/sentences/show/60601",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 5500992",
+          "url": "https://tatoeba.org/en/sentences/show/5500992",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "561128",
+      "topic": "community",
+      "english": "What time was it when you entered the building?",
+      "translation": "Сколько было времени, когда вы вошли в здание?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · kebukebu · 561128",
+          "url": "https://tatoeba.org/en/sentences/show/561128",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3557236",
+          "url": "https://tatoeba.org/en/sentences/show/3557236",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8515527",
+      "topic": "community",
+      "english": "She suddenly realized she loved him.",
+      "translation": "Она вдруг поняла, что любит его.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 8515527",
+          "url": "https://tatoeba.org/en/sentences/show/8515527",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13414377",
+          "url": "https://tatoeba.org/en/sentences/show/13414377",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6245410",
+      "topic": "community",
+      "english": "Do you remember what time you did that?",
+      "translation": "Ты помнишь, во сколько ты это сделал?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6245410",
+          "url": "https://tatoeba.org/en/sentences/show/6245410",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 10286761",
+          "url": "https://tatoeba.org/en/sentences/show/10286761",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7543007",
+      "topic": "community",
+      "english": "Tom will want to do that, I'm sure.",
+      "translation": "Том захочет это сделать, я уверен.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7543007",
+          "url": "https://tatoeba.org/en/sentences/show/7543007",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7579723",
+          "url": "https://tatoeba.org/en/sentences/show/7579723",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6126429",
+      "topic": "community",
+      "english": "What time did the concert begin?",
+      "translation": "Во сколько начался концерт?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6126429",
+          "url": "https://tatoeba.org/en/sentences/show/6126429",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7207854",
+          "url": "https://tatoeba.org/en/sentences/show/7207854",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3916434",
+      "topic": "community",
+      "english": "Who gave you all that money?",
+      "translation": "Кто дал тебе все эти деньги?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 3916434",
+          "url": "https://tatoeba.org/en/sentences/show/3916434",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7963888",
+          "url": "https://tatoeba.org/en/sentences/show/7963888",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "11239998",
+      "topic": "community",
+      "english": "Take your time in choosing.",
+      "translation": "Не спеши, выбирай спокойно.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · pip · 11239998",
+          "url": "https://tatoeba.org/en/sentences/show/11239998",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12611481",
+          "url": "https://tatoeba.org/en/sentences/show/12611481",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4016614",
+      "topic": "community",
+      "english": "What time is Tom coming?",
+      "translation": "Во сколько придёт Том?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4016614",
+          "url": "https://tatoeba.org/en/sentences/show/4016614",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Karok · 5132997",
+          "url": "https://tatoeba.org/en/sentences/show/5132997",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "suddenly",
+      "topic": "dictionary",
+      "english": "suddenly",
+      "translation": "вдруг, неожи́данно, внеза́пно, скоропостижно",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "вдруг, неожи́данно, внеза́пно, скоропостижно",
+          "definition": "Happening quickly and with little or no warning; in a sudden manner.",
+          "example": "Suddenly, the heavens opened and we all got drenched."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/suddenly",
           "license": "CC BY-SA 4.0"
         },
         {
