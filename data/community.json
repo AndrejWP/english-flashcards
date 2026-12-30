@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "cards": [
     {
       "key": "10553437",
@@ -13735,6 +13735,469 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/suddenly",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "6358510",
+      "topic": "community",
+      "english": "Tom said that Mary cried.",
+      "translation": "Том сказал, что Мэри плачет.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6358510",
+          "url": "https://tatoeba.org/en/sentences/show/6358510",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6395643",
+          "url": "https://tatoeba.org/en/sentences/show/6395643",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6892239",
+      "topic": "community",
+      "english": "What do you think about Esperanto?",
+      "translation": "Что ты думаешь об эсперанто?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · mailohilohi · 6892239",
+          "url": "https://tatoeba.org/en/sentences/show/6892239",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 6995765",
+          "url": "https://tatoeba.org/en/sentences/show/6995765",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5774509",
+      "topic": "community",
+      "english": "Ask Tom to attend the meeting.",
+      "translation": "Попроси Тома присутствовать на собрании.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5774509",
+          "url": "https://tatoeba.org/en/sentences/show/5774509",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Ooneykcall · 5776595",
+          "url": "https://tatoeba.org/en/sentences/show/5776595",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6249726",
+      "topic": "community",
+      "english": "Tom doesn't like to read on the train.",
+      "translation": "Том не любит читать в поезде.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6249726",
+          "url": "https://tatoeba.org/en/sentences/show/6249726",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6879884",
+          "url": "https://tatoeba.org/en/sentences/show/6879884",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3920636",
+      "topic": "community",
+      "english": "What do you think about her?",
+      "translation": "Что ты о ней думаешь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3920636",
+          "url": "https://tatoeba.org/en/sentences/show/3920636",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4007152",
+          "url": "https://tatoeba.org/en/sentences/show/4007152",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4664214",
+      "topic": "community",
+      "english": "Ask Tom if he'll attend the meeting.",
+      "translation": "Спроси у Тома, будет ли он на собрании.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 4664214",
+          "url": "https://tatoeba.org/en/sentences/show/4664214",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4686818",
+          "url": "https://tatoeba.org/en/sentences/show/4686818",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "265531",
+      "topic": "community",
+      "english": "What is the matter with your car?",
+      "translation": "Что с Вашим автомобилем?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 265531",
+          "url": "https://tatoeba.org/en/sentences/show/265531",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4689461",
+          "url": "https://tatoeba.org/en/sentences/show/4689461",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "4197704",
+      "topic": "community",
+      "english": "What do you think this sentence means?",
+      "translation": "Как ты думаешь, что это значит?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Tigrin · 4197704",
+          "url": "https://tatoeba.org/en/sentences/show/4197704",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3015834",
+          "url": "https://tatoeba.org/en/sentences/show/3015834",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3272363",
+      "topic": "community",
+      "english": "The meeting was cancelled.",
+      "translation": "Встреча была отменена.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 3272363",
+          "url": "https://tatoeba.org/en/sentences/show/3272363",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 3613809",
+          "url": "https://tatoeba.org/en/sentences/show/3613809",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "31346",
+      "topic": "community",
+      "english": "May I be excused?",
+      "translation": "Прошу меня извинить.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 31346",
+          "url": "https://tatoeba.org/en/sentences/show/31346",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Hellerick · 407871",
+          "url": "https://tatoeba.org/en/sentences/show/407871",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10061339",
+      "topic": "community",
+      "english": "And feminism? What do you think about feminism?",
+      "translation": "А феминизм? Что ты думаешь о феминизме?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · ddnktr · 10061339",
+          "url": "https://tatoeba.org/en/sentences/show/10061339",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 6536984",
+          "url": "https://tatoeba.org/en/sentences/show/6536984",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7398772",
+      "topic": "community",
+      "english": "He said he'd be at the meeting.",
+      "translation": "Он сказал, что будет на собрании.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 7398772",
+          "url": "https://tatoeba.org/en/sentences/show/7398772",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7924912",
+          "url": "https://tatoeba.org/en/sentences/show/7924912",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "real",
+      "topic": "dictionary",
+      "english": "real",
+      "translation": "настоя́щий, и́стинный, действи́тельный, реа́льный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "настоя́щий, и́стинный, действи́тельный, реа́льный",
+          "definition": "True, genuine, not merely nominal or apparent.",
+          "example": "City hall has its place, but this pub is the real heart of the town."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "настоя́щий",
+          "definition": "Genuine, not artificial, counterfeit, or fake.",
+          "example": "This is real leather."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "настоя́щий",
+          "definition": "Genuine, unfeigned, sincere.",
+          "example": "These are real tears!"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "недви́жимый",
+          "definition": "(law) Relating to immovable tangible property.",
+          "example": "real estate; real property"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/real",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "topic": "dictionary",
+      "english": "history",
+      "translation": "исто́рия",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "исто́рия",
+          "definition": "The aggregate of past events, both unrecorded and recorded.",
+          "example": "The history of mammals stretches back many millions of years."
+        },
+        {
+          "pos": "существительное",
+          "translation": "исто́рия, ле́топись",
+          "definition": "(countable) A record or narrative description of past events.",
+          "example": "I really enjoyed Shakespeare's tragedies more than his histories."
+        },
+        {
+          "pos": "существительное",
+          "translation": "про́шлое",
+          "definition": "(informal) Something that no longer exists or is no longer relevant.",
+          "example": "I told him that if he doesn't get his act together, he's history."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/history",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "cancel",
+      "topic": "dictionary",
+      "english": "cancel",
+      "translation": "зачёркивать, зачеркну́ть",
+      "senses": [
+        {
+          "pos": "глагол",
+          "translation": "зачёркивать, зачеркну́ть",
+          "definition": "(transitive) To cross out something with lines etc.",
+          "example": ""
+        },
+        {
+          "pos": "глагол",
+          "translation": "сокраща́ть, сократи́ть",
+          "definition": "(transitive, mathematics) To remove a common factor from both the numerator and denominator of a fraction, or from both sides of an equation.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/cancel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "different",
+      "topic": "dictionary",
+      "english": "different",
+      "translation": "друго́й, не тако́й как, ино́й",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "друго́й, не тако́й как, ино́й",
+          "definition": "Not the same; exhibiting a difference.",
+          "example": "— Is your grandpa any better?\n— No different. Still ill."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "ра́зный, разли́чный, друго́й, ино́й",
+          "definition": "Unlike most others; unusual.",
+          "example": "What do you think of my new hairdo? - Well, it's different."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/different",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "outside",
+      "topic": "dictionary",
+      "english": "outside",
+      "translation": "нару́жная часть",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "нару́жная часть",
+          "definition": "The part of something that faces out; the outer surface.",
+          "example": "He's repainting the outside of his house."
+        },
+        {
+          "pos": "наречие",
+          "translation": "на у́лице, на у́лицу",
+          "definition": "To or in the outdoors or outside; to or in an area that is beyond the scope, limits, or borders of a given place.",
+          "example": "I am going outside."
+        },
+        {
+          "pos": "наречие",
+          "translation": "на у́лице, на у́лицу",
+          "definition": "Outdoors.",
+          "example": "I slept outside last night."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/outside",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "solar",
+      "topic": "dictionary",
+      "english": "solar",
+      "translation": "со́лнечный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "со́лнечный",
+          "definition": "Of or pertaining to the sun; proceeding from the sun.",
+          "example": "solar light"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/solar",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "system",
+      "topic": "dictionary",
+      "english": "system",
+      "translation": "систе́ма",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "систе́ма",
+          "definition": "A group or set of related things that operate together as a complex whole.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "систе́ма",
+          "definition": "(countable, uncountable) A method or way of organizing or planning.",
+          "example": "Followers should have a system to follow that works in their interests, not against them."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/system",
           "license": "CC BY-SA 4.0"
         },
         {
