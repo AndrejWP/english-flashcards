@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "cards": [
     {
       "key": "10553437",
@@ -14198,6 +14198,358 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/system",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "4305068",
+      "topic": "community",
+      "english": "My mother thinks that caesarian sections are dangerous.",
+      "translation": "Моя мать считает кесарево сечение опасной процедурой.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Lepotdeterre · 4305068",
+          "url": "https://tatoeba.org/en/sentences/show/4305068",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · whatnot · 4305241",
+          "url": "https://tatoeba.org/en/sentences/show/4305241",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6824034",
+      "topic": "community",
+      "english": "Thank you for bringing it.",
+      "translation": "Спасибо, что принёс его.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6824034",
+          "url": "https://tatoeba.org/en/sentences/show/6824034",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 7994616",
+          "url": "https://tatoeba.org/en/sentences/show/7994616",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "314318",
+      "topic": "community",
+      "english": "I'm afraid she won't accept my explanation.",
+      "translation": "Боюсь, она не примет моё объяснение.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · kebukebu · 314318",
+          "url": "https://tatoeba.org/en/sentences/show/314318",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 10482360",
+          "url": "https://tatoeba.org/en/sentences/show/10482360",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "6247571",
+      "topic": "community",
+      "english": "Will you be in Boston next week, too?",
+      "translation": "Ты тоже будешь на следующей неделе в Бостоне?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 6247571",
+          "url": "https://tatoeba.org/en/sentences/show/6247571",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13960887",
+          "url": "https://tatoeba.org/en/sentences/show/13960887",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2646007",
+      "topic": "community",
+      "english": "Thank you for the help.",
+      "translation": "Спасибо тебе за помощь.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2646007",
+          "url": "https://tatoeba.org/en/sentences/show/2646007",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 2103801",
+          "url": "https://tatoeba.org/en/sentences/show/2103801",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2542298",
+      "topic": "community",
+      "english": "I've studied French for years.",
+      "translation": "Я изучал французский язык в течение многих лет.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2542298",
+          "url": "https://tatoeba.org/en/sentences/show/2542298",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · savella · 4340672",
+          "url": "https://tatoeba.org/en/sentences/show/4340672",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2039871",
+      "topic": "community",
+      "english": "I will write to you next week.",
+      "translation": "Я напишу тебе на следующей неделе.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · MarlonX19 · 2039871",
+          "url": "https://tatoeba.org/en/sentences/show/2039871",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3684487",
+          "url": "https://tatoeba.org/en/sentences/show/3684487",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "8565503",
+      "topic": "community",
+      "english": "Thank you for being by my side.",
+      "translation": "Спасибо, что ты на моей стороне.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8565503",
+          "url": "https://tatoeba.org/en/sentences/show/8565503",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 8565526",
+          "url": "https://tatoeba.org/en/sentences/show/8565526",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2007062",
+      "topic": "community",
+      "english": "You don't have to answer right away.",
+      "translation": "Можешь не отвечать сразу же.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2007062",
+          "url": "https://tatoeba.org/en/sentences/show/2007062",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 5722106",
+          "url": "https://tatoeba.org/en/sentences/show/5722106",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5068379",
+      "topic": "community",
+      "english": "I can't wait till next week.",
+      "translation": "Я не могу ждать до следующей недели.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5068379",
+          "url": "https://tatoeba.org/en/sentences/show/5068379",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 5108501",
+          "url": "https://tatoeba.org/en/sentences/show/5108501",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5247046",
+      "topic": "community",
+      "english": "I thank you for the warning.",
+      "translation": "Спасибо за предупреждение.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 5247046",
+          "url": "https://tatoeba.org/en/sentences/show/5247046",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3605953",
+          "url": "https://tatoeba.org/en/sentences/show/3605953",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "5670635",
+      "topic": "community",
+      "english": "Journalism is the first rough draft of history.",
+      "translation": "Газета — первый черновик истории.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · Hybrid · 5670635",
+          "url": "https://tatoeba.org/en/sentences/show/5670635",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 5675503",
+          "url": "https://tatoeba.org/en/sentences/show/5675503",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "probably",
+      "topic": "dictionary",
+      "english": "probably",
+      "translation": "вероя́тно, наве́рно",
+      "senses": [
+        {
+          "pos": "наречие",
+          "translation": "вероя́тно, наве́рно",
+          "definition": "In all likelihood.",
+          "example": "She probably has arrived by now."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/probably",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "moving",
+      "topic": "dictionary",
+      "english": "moving",
+      "translation": "дви́жущийся",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "дви́жущийся",
+          "definition": "(not comparable) That moves or move.",
+          "example": "moving pictures"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/moving",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "rough",
+      "topic": "dictionary",
+      "english": "rough",
+      "translation": "гру́бый, шерохова́тый, жёсткий",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "гру́бый, шерохова́тый, жёсткий",
+          "definition": "Not smooth; uneven.",
+          "example": "rough hands"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "приблизи́тельный, приме́рный, черново́й",
+          "definition": "Approximate; hasty or careless; not finished.",
+          "example": "a rough copy"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "бу́рный",
+          "definition": "Turbulent.",
+          "example": "rough sea"
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "суро́вый, тру́дный, тяжёлый",
+          "definition": "Difficult; trying.",
+          "example": "Being a teenager nowadays can be rough."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/rough",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "magazine",
+      "topic": "dictionary",
+      "english": "magazine",
+      "translation": "журна́л",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "журна́л",
+          "definition": "A nonacademic, periodical publication which consists of articles by multiple writers on some broad topic or theme.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "склад боеприпа́сов",
+          "definition": "(military) An ammunition storehouse.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/magazine",
           "license": "CC BY-SA 4.0"
         },
         {
