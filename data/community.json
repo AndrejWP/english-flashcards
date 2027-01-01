@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "cards": [
     {
       "key": "10553437",
@@ -14550,6 +14550,450 @@
         {
           "name": "Wiktionary",
           "url": "https://en.wiktionary.org/wiki/magazine",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "8123301",
+      "topic": "community",
+      "english": "Tom is in his room, getting changed.",
+      "translation": "Том переодевается у себя в комнате.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 8123301",
+          "url": "https://tatoeba.org/en/sentences/show/8123301",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Wezel · 8150819",
+          "url": "https://tatoeba.org/en/sentences/show/8150819",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3459913",
+      "topic": "community",
+      "english": "Should I drive on the way back?",
+      "translation": "Мне на обратном пути сесть за руль?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · AlanF_US · 3459913",
+          "url": "https://tatoeba.org/en/sentences/show/3459913",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Ooneykcall · 3462299",
+          "url": "https://tatoeba.org/en/sentences/show/3462299",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "38062",
+      "topic": "community",
+      "english": "By the way, how many kids are going?",
+      "translation": "Кстати, сколько детей идёт?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 38062",
+          "url": "https://tatoeba.org/en/sentences/show/38062",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · sharptoothed · 2429309",
+          "url": "https://tatoeba.org/en/sentences/show/2429309",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "13804493",
+      "topic": "community",
+      "english": "It's just an assumption.",
+      "translation": "Это всего лишь предположение.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CM · 13804493",
+          "url": "https://tatoeba.org/en/sentences/show/13804493",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 4578763",
+          "url": "https://tatoeba.org/en/sentences/show/4578763",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3911065",
+      "topic": "community",
+      "english": "We'll pick him up on the way.",
+      "translation": "Мы заедем за ним по дороге.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3911065",
+          "url": "https://tatoeba.org/en/sentences/show/3911065",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12313857",
+          "url": "https://tatoeba.org/en/sentences/show/12313857",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "38058",
+      "topic": "community",
+      "english": "By the way, where do you live?",
+      "translation": "Кстати, где ты живешь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 38058",
+          "url": "https://tatoeba.org/en/sentences/show/38058",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · Lenin_1917 · 2197727",
+          "url": "https://tatoeba.org/en/sentences/show/2197727",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "2891497",
+      "topic": "community",
+      "english": "It made Tom sad.",
+      "translation": "Это огорчило Тома.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 2891497",
+          "url": "https://tatoeba.org/en/sentences/show/2891497",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 3716743",
+          "url": "https://tatoeba.org/en/sentences/show/3716743",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "9821864",
+      "topic": "community",
+      "english": "You're now on the way to recovery.",
+      "translation": "Сейчас ты на пути к выздоровлению.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 9821864",
+          "url": "https://tatoeba.org/en/sentences/show/9821864",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 4542038",
+          "url": "https://tatoeba.org/en/sentences/show/4542038",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "7969555",
+      "topic": "community",
+      "english": "I was impressed by the way you did that.",
+      "translation": "Меня впечатлило, как ты это сделал.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CK · 7969555",
+          "url": "https://tatoeba.org/en/sentences/show/7969555",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · odexed · 7975047",
+          "url": "https://tatoeba.org/en/sentences/show/7975047",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "370708",
+      "topic": "community",
+      "english": "Where do you live?",
+      "translation": "Где ты живёшь?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · saeb · 370708",
+          "url": "https://tatoeba.org/en/sentences/show/370708",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · shanghainese · 692671",
+          "url": "https://tatoeba.org/en/sentences/show/692671",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "3911064",
+      "topic": "community",
+      "english": "We'll pick them up on the way.",
+      "translation": "Мы заедем за ними по дороге.",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · CH · 3911064",
+          "url": "https://tatoeba.org/en/sentences/show/3911064",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 12313858",
+          "url": "https://tatoeba.org/en/sentences/show/12313858",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "10610792",
+      "topic": "community",
+      "english": "How is your hand, by the way?",
+      "translation": "Кстати, как рука?",
+      "example": "",
+      "references": [
+        {
+          "name": "Tatoeba · felidad · 10610792",
+          "url": "https://tatoeba.org/en/sentences/show/10610792",
+          "license": "CC BY 2.0 FR"
+        },
+        {
+          "name": "Tatoeba · перевод · marafon · 13293835",
+          "url": "https://tatoeba.org/en/sentences/show/13293835",
+          "license": "CC BY 2.0 FR"
+        }
+      ]
+    },
+    {
+      "key": "room",
+      "topic": "dictionary",
+      "english": "room",
+      "translation": "ме́сто, простра́нство, просто́р",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "ме́сто, простра́нство, просто́р",
+          "definition": "(uncountable) Space for something, or to carry out an activity.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "ме́сто, простра́нство, просто́р",
+          "definition": "(uncountable, figuratively) Sufficient space for or to do something.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "ме́сто, простра́нство, просто́р",
+          "definition": "(nautical) A space between the timbers of a ship's frame.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "спальня",
+          "definition": "(countable, with possessive pronoun) (One's) bedroom.",
+          "example": "Go to your room!"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/room",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "assumption",
+      "topic": "dictionary",
+      "english": "assumption",
+      "translation": "приня́тие на себя́",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "приня́тие на себя́",
+          "definition": "The act of assuming, or taking to or upon oneself; the act of taking up or adopting.",
+          "example": "His assumption of secretarial duties was timely."
+        },
+        {
+          "pos": "существительное",
+          "translation": "предположе́ние",
+          "definition": "The act of taking for granted, or supposing a thing without proof; a supposition; an unwarrantable claim.",
+          "example": "Their assumption of his guilt disqualified them from jury duty."
+        },
+        {
+          "pos": "существительное",
+          "translation": "предположе́ние",
+          "definition": "The thing supposed; a postulate, or proposition assumed; a supposition.",
+          "example": ""
+        },
+        {
+          "pos": "существительное",
+          "translation": "посы́лка",
+          "definition": "(logic) The minor or second proposition in a categorical syllogism.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/assumption",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "impressed",
+      "topic": "dictionary",
+      "english": "impressed",
+      "translation": "впечатлённый, поражённый",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "впечатлённый, поражённый",
+          "definition": "Strongly affected, especially favourably.",
+          "example": "I was impressed with the cleanliness of the hotel."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/impressed",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "bookkeeper",
+      "topic": "dictionary",
+      "english": "bookkeeper",
+      "translation": "бухга́лтер, бухга́лтерша, счетово́д, счетово́дка",
+      "senses": [
+        {
+          "pos": "существительное",
+          "translation": "бухга́лтер, бухга́лтерша, счетово́д, счетово́дка",
+          "definition": "(accounting) A person responsible for keeping records or documents, such as of a business.",
+          "example": ""
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/bookkeeper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "silent",
+      "topic": "dictionary",
+      "english": "silent",
+      "translation": "ти́хий, молча́ть",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "ти́хий, молча́ть",
+          "definition": "Free from sound or noise; absolutely still; perfectly quiet.",
+          "example": "What was formerly performed by fleets and armies, by invasions, sieges, and battles, has been of late accomplished by more silent methods."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "молчали́вый, безмо́лвный",
+          "definition": "Not speaking; indisposed to talk; speechless; mute; taciturn; not loquacious; not talkative.",
+          "example": ""
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "непроизноси́мый, немо́й",
+          "definition": "(pronunciation) Not pronounced; having no sound; quiescent.",
+          "example": "The e is silent in fable."
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/silent",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "name": "FreeDictionaryAPI.com",
+          "url": "https://freedictionaryapi.com/"
+        }
+      ]
+    },
+    {
+      "key": "common",
+      "topic": "dictionary",
+      "english": "common",
+      "translation": "о́бщий, взаи́мный",
+      "senses": [
+        {
+          "pos": "прилагательное",
+          "translation": "о́бщий, взаи́мный",
+          "definition": "Mutual; shared by more than one.",
+          "example": "The two competitors have the common aim of winning the championship."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "обы́чный, обы́денный, повседне́вный, обыкнове́нный",
+          "definition": "Occurring or happening regularly or frequently; usual.",
+          "example": "It is common to find sharks off this coast."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "обы́чный, обы́денный, повседне́вный, обыкнове́нный, повсеме́стный",
+          "definition": "Found in large numbers or in a large quantity; usual.",
+          "example": "\"Commoner\" used to be commoner, but \"more common\" is now more common."
+        },
+        {
+          "pos": "прилагательное",
+          "translation": "просто́й, обыкнове́нный",
+          "definition": "Simple, ordinary or vulgar.",
+          "example": "the common folk"
+        }
+      ],
+      "references": [
+        {
+          "name": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/common",
           "license": "CC BY-SA 4.0"
         },
         {
